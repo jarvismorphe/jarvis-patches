@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.4** (`dev`) · **3 patches** across **3 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.5** (`dev`) · **4 patches** across **4 apps** · back to [README](README.md)
 
 ---
 
@@ -31,5 +31,15 @@
 | Patch | Details |
 |---|---|
 | **Remove ads** | Removes banner, app open, interstitial, and rewarded ads. |
+
+---
+
+## VPhoneOS: Android Emulator (com.yoyo.snake.rush)
+
+**Supported versions:** `5.3.2`
+
+| Patch | Details |
+|---|---|
+| **Unlock VIP features** | Unlocks VIP features and removes the VIP expiration check. |
 
 ---

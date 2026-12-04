@@ -1,3 +1,9 @@
+## [1.0.0-dev.5](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.4...v1.0.0-dev.5) (2026-12-04)
+
+### ✨ New Features
+
+* **patches:** add VPhoneOS: Android Emulator patch ([#563](https://github.com/jarvismorphe/jarvis-patches/issues/563)) ([26c72c4](https://github.com/jarvismorphe/jarvis-patches/commit/26c72c43346d8e2963cb6fd0e1c1743d2a2f47e9))
+
 ## [1.0.0-dev.4](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.3...v1.0.0-dev.4) (2026-12-04)
 
 ### ✨ New Features
