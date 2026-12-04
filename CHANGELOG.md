@@ -1,3 +1,9 @@
+## [1.0.0-dev.2](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-04)
+
+### 🐛 Bug Fixes
+
+* resolve release download host ([aeb905f](https://github.com/jarvismorphe/jarvis-patches/commit/aeb905f6a92243e0d759a1abe7b1d6e6b092c589))
+
 ## 1.0.0-dev.1 (2026-12-04)
 
 ### ✨ New Features
