@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.7** (`dev`) · **6 patches** across **6 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.8** (`dev`) · **7 patches** across **7 apps** · back to [README](README.md)
 
 ---
 
@@ -61,5 +61,15 @@
 | Patch | Details |
 |---|---|
 | **Remove PairIP license check** | Removes the PairIP license check that blocks modified builds. |
+
+---
+
+## WorldBox - Sandbox God Sim (com.mkarpenko.worldbox)
+
+**Supported versions:** `0.22.21`
+
+| Patch | Details |
+|---|---|
+| **Remove interstitial ads** | Prevents interstitial ads from loading while preserving rewarded ads. |
 
 ---

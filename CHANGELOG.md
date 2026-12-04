@@ -1,3 +1,9 @@
+## [1.0.0-dev.8](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.7...v1.0.0-dev.8) (2026-12-04)
+
+### ✨ New Features
+
+* **patches:** add WorldBox - Sandbox God Sim patch ([#479](https://github.com/jarvismorphe/jarvis-patches/issues/479)) ([bf02114](https://github.com/jarvismorphe/jarvis-patches/commit/bf021144822e9573c531bcd39bda72f73ceb50f5))
+
 ## [1.0.0-dev.7](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.6...v1.0.0-dev.7) (2026-12-04)
 
 ### ✨ New Features
