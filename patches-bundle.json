@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-04T12:26:54",
-  "description": "## [1.0.0-dev.2](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-04)\n\n### 🐛 Bug Fixes\n\n* resolve release download host ([aeb905f](https://github.com/jarvismorphe/jarvis-patches/commit/aeb905f6a92243e0d759a1abe7b1d6e6b092c589))",
-  "download_url": "https://github.com/jarvismorphe/jarvis-patches/releases/download/v1.0.0-dev.2/patches-1.0.0-dev.2.mpp",
+  "created_at": "2026-12-04T12:52:44",
+  "description": "## [1.0.0-dev.3](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-12-04)\n\n### ✨ New Features\n\n* **patches:** add NetWall - No VPN/ROOT Firewall patch ([#94](https://github.com/jarvismorphe/jarvis-patches/issues/94)) ([9540772](https://github.com/jarvismorphe/jarvis-patches/commit/9540772d36eb3f672a20b884f9fc24c892a57c73))",
+  "download_url": "https://github.com/jarvismorphe/jarvis-patches/releases/download/v1.0.0-dev.3/patches-1.0.0-dev.3.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.2",
+  "version": "1.0.0-dev.3",
   "public_key": "6tWeiQV7dlvA2+E9NxQHLHCCCoE2VHilqiGWRzj0wiI="
 }
