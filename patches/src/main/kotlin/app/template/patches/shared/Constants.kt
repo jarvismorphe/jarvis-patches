@@ -45,4 +45,14 @@ object Constants {
             AppTarget(version = "5.3.2")
         )
     )
+
+    val COMPATIBILITY_VSCODROIDCODEEDITORIDE = Compatibility(
+        name = "VSCodroid: Code Editor & IDE",
+        packageName = "com.vscodroid",
+        apkFileType = ApkFileType.XAPK,
+        appIconColor = 0xFF0045,
+        targets = listOf(
+            AppTarget(version = "1.11.0")
+        )
+    )
 }
