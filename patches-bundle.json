@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-04T19:06:17",
-  "description": "## [1.0.0-dev.7](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.6...v1.0.0-dev.7) (2026-12-04)\n\n### ✨ New Features\n\n* **patches:** add Bike Indoor, Corrida, Pilates patch ([#315](https://github.com/jarvismorphe/jarvis-patches/issues/315)) ([87e03e6](https://github.com/jarvismorphe/jarvis-patches/commit/87e03e685cb633fd6221f02bb2e281ab76803a8d))",
-  "download_url": "https://github.com/jarvismorphe/jarvis-patches/releases/download/v1.0.0-dev.7/patches-1.0.0-dev.7.mpp",
+  "created_at": "2026-12-04T23:41:53",
+  "description": "## [1.0.0-dev.8](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.7...v1.0.0-dev.8) (2026-12-04)\n\n### ✨ New Features\n\n* **patches:** add WorldBox - Sandbox God Sim patch ([#479](https://github.com/jarvismorphe/jarvis-patches/issues/479)) ([bf02114](https://github.com/jarvismorphe/jarvis-patches/commit/bf021144822e9573c531bcd39bda72f73ceb50f5))",
+  "download_url": "https://github.com/jarvismorphe/jarvis-patches/releases/download/v1.0.0-dev.8/patches-1.0.0-dev.8.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.7",
+  "version": "1.0.0-dev.8",
   "public_key": "aby5XQ8q/25i5V8CepBJBrw5B3/OT0VVB7Pf6O20w0g="
 }
