@@ -1,3 +1,9 @@
+## [1.0.0-dev.5](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.4...v1.0.0-dev.5) (2026-12-04)
+
+### ✨ New Features
+
+* **patches:** add Vinted: Shop & sell pre-loved patch ([#426](https://github.com/jarvismorphe/jarvis-patches/issues/426)) ([3819ea4](https://github.com/jarvismorphe/jarvis-patches/commit/3819ea4b7bfd7cee62cfe3559779303488d9e9e2))
+
 ## [1.0.0-dev.4](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.3...v1.0.0-dev.4) (2026-12-04)
 
 ### 🐛 Bug Fixes
