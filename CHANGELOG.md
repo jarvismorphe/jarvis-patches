@@ -1,3 +1,9 @@
+## [1.0.0-dev.4](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.3...v1.0.0-dev.4) (2026-12-04)
+
+### 🐛 Bug Fixes
+
+* sign patch bundle releases ([8bf2e0d](https://github.com/jarvismorphe/jarvis-patches/commit/8bf2e0dbd7a3758ac62d1d3998c6f40459ce2a49))
+
 ## [1.0.0-dev.3](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-12-04)
 
 ### ✨ New Features
