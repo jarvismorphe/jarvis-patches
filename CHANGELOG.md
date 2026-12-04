@@ -1,3 +1,9 @@
+## [1.0.0-dev.9](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.8...v1.0.0-dev.9) (2026-12-04)
+
+### ✨ New Features
+
+* **patches:** add Wallpaper Engine patch ([#185](https://github.com/jarvismorphe/jarvis-patches/issues/185)) ([4e86d87](https://github.com/jarvismorphe/jarvis-patches/commit/4e86d8707390418f391a6c9e722c46b407657e2e))
+
 ## [1.0.0-dev.8](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.7...v1.0.0-dev.8) (2026-12-04)
 
 ### ✨ New Features

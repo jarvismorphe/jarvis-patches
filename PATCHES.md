@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.8** (`dev`) · **7 patches** across **7 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.9** (`dev`) · **8 patches** across **8 apps** · back to [README](README.md)
 
 ---
 
@@ -61,6 +61,16 @@
 | Patch | Details |
 |---|---|
 | **Remove PairIP license check** | Removes the PairIP license check that blocks modified builds. |
+
+---
+
+## Wallpaper Engine (io.wallpaperengine.weclient)
+
+**Supported versions:** `2.1.32`
+
+| Patch | Details |
+|---|---|
+| **Allow all wallpaper versions** | Allows wallpaper packages with unsupported format versions to be imported. |
 
 ---
 
