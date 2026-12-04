@@ -18,7 +18,7 @@ If you find these patches useful, you can support development on [Buy Me a Coffe
 
 Click the button below, or manually add this repository to Morphe Manager: https://github.com/jarvismorphe/jarvis-patches
 
-<a href="https://morphe.software/add-source?github=jarvismorphe/jarvis-patches">
+<a href="https://morphe.software/add-source?github=jarvismorphe/jarvis-patches&amp;name=J.A.R.V.I.S.%20Patches">
   <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
 </a>
 
