@@ -6,6 +6,16 @@ import app.morphe.patcher.patch.Compatibility
 import app.morphe.patcher.patch.SupportedAbi
 
 object Constants {
+    val COMPATIBILITY_GLASSIFYWIDGETSTHEMES = Compatibility(
+        name = "Glassify: Widgets & Themes",
+        packageName = "com.mahmoudzadah.glassifywidgets",
+        apkFileType = ApkFileType.XAPK,
+        appIconColor = 0xFF0045,
+        targets = listOf(
+            AppTarget(version = "1.7.1")
+        )
+    )
+
     val COMPATIBILITY_VINTEDSHOPSELLPRELOVED = Compatibility(
         name = "Vinted: Shop & sell pre-loved",
         packageName = "fr.vinted",
