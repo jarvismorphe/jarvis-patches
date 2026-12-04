@@ -39,15 +39,14 @@ internal object PairIpLocalInstallerFingerprint : Fingerprint(
     )
 )
 
-internal object IntegrityCheckFingerprint : Fingerprint(
-    returnType = "Ljava/lang/Object;",
-    accessFlags = listOf(AccessFlags.PUBLIC, AccessFlags.FINAL),
-    parameters = listOf("Ljava/lang/Object;"),
+internal object SafeEnvironmentFingerprint : Fingerprint(
+    returnType = "Z",
+    accessFlags = listOf(AccessFlags.PUBLIC, AccessFlags.STATIC),
     filters = listOf(
         methodCall(
-            definingClass = "Landroid/os/Process;",
-            name = "killProcess"
+            definingClass = "Ljava/lang/Thread;",
+            name = "getAllStackTraces"
         ),
-        string("System.exit returned normally, while it was supposed to halt JVM.")
+        string("getClassName(...)")
     )
 )
