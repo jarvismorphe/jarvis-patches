@@ -1,7 +1,7 @@
 {
   "created_at": "2026-12-04T11:41:54",
   "description": "## 1.0.0-dev.1 (2026-12-04)\n\n### ✨ New Features\n\n* **patches:** add NetWall - No VPN/ROOT Firewall patch ([#94](https://github.com/jarvismorphe/jarvis-patches/issues/94)) ([114124c](https://github.com/jarvismorphe/jarvis-patches/commit/114124c55624623b27f8529637995e339611e5b4))\n\n### 🐛 Bug Fixes\n\n* release ([a6dfeb4](https://github.com/jarvismorphe/jarvis-patches/commit/a6dfeb41ebe7b3161af30bb62aa61a63925260cb))",
-  "download_url": "https://${host}/jarvismorphe/jarvis-patches/releases/download/v1.0.0-dev.1/patches-1.0.0-dev.1.mpp",
+  "download_url": "https://github.com/jarvismorphe/jarvis-patches/releases/download/v1.0.0-dev.1/patches-1.0.0-dev.1.mpp",
   "signature_download_url": "",
   "version": "1.0.0-dev.1",
   "public_key": "6tWeiQV7dlvA2+E9NxQHLHCCCoE2VHilqiGWRzj0wiI="
