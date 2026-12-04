@@ -1,3 +1,9 @@
+## [1.0.0-dev.3](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-12-04)
+
+### ✨ New Features
+
+* **patches:** add NetWall - No VPN/ROOT Firewall patch ([#94](https://github.com/jarvismorphe/jarvis-patches/issues/94)) ([9540772](https://github.com/jarvismorphe/jarvis-patches/commit/9540772d36eb3f672a20b884f9fc24c892a57c73))
+
 ## [1.0.0-dev.2](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-04)
 
 ### 🐛 Bug Fixes
