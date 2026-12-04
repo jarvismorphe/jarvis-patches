@@ -1,3 +1,9 @@
+## [1.0.0-dev.6](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.5...v1.0.0-dev.6) (2026-12-04)
+
+### ✨ New Features
+
+* **patches:** add VSCodroid: Code Editor & IDE patch ([#495](https://github.com/jarvismorphe/jarvis-patches/issues/495)) ([0e92249](https://github.com/jarvismorphe/jarvis-patches/commit/0e92249bc5550a5f416ba41024eb816e9a6f65e8))
+
 ## [1.0.0-dev.5](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.4...v1.0.0-dev.5) (2026-12-04)
 
 ### ✨ New Features

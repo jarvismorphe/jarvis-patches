@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.5** (`dev`) · **4 patches** across **4 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.6** (`dev`) · **5 patches** across **5 apps** · back to [README](README.md)
 
 ---
 
@@ -41,5 +41,15 @@
 | Patch | Details |
 |---|---|
 | **Unlock VIP features** | Unlocks VIP features and removes the VIP expiration check. |
+
+---
+
+## VSCodroid: Code Editor & IDE (com.vscodroid)
+
+**Supported versions:** `1.11.0`
+
+| Patch | Details |
+|---|---|
+| **Remove PairIP license check** | Removes the PairIP license check that blocks modified builds. |
 
 ---
