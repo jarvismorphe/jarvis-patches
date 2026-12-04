@@ -55,4 +55,14 @@ object Constants {
             AppTarget(version = "1.11.0")
         )
     )
+
+    val COMPATIBILITY_WORLDBOXSANDBOXGODSIM = Compatibility(
+        name = "WorldBox - Sandbox God Sim",
+        packageName = "com.mkarpenko.worldbox",
+        apkFileType = ApkFileType.APK,
+        appIconColor = 0xFF0045,
+        targets = listOf(
+            AppTarget(version = "0.22.21")
+        )
+    )
 }
