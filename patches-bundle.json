@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-04T12:52:44",
-  "description": "## [1.0.0-dev.3](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-12-04)\n\n### ✨ New Features\n\n* **patches:** add NetWall - No VPN/ROOT Firewall patch ([#94](https://github.com/jarvismorphe/jarvis-patches/issues/94)) ([9540772](https://github.com/jarvismorphe/jarvis-patches/commit/9540772d36eb3f672a20b884f9fc24c892a57c73))",
-  "download_url": "https://github.com/jarvismorphe/jarvis-patches/releases/download/v1.0.0-dev.3/patches-1.0.0-dev.3.mpp",
+  "created_at": "2026-12-04T13:54:44",
+  "description": "## [1.0.0-dev.4](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.3...v1.0.0-dev.4) (2026-12-04)\n\n### ✨ New Features\n\n* **patches:** add Glassify: Widgets & Themes patch ([#600](https://github.com/jarvismorphe/jarvis-patches/issues/600)) ([fff6acb](https://github.com/jarvismorphe/jarvis-patches/commit/fff6acb534869aaa13a2b9f97dddaeefe0988f91))\n* **patches:** add Vinted: Shop & sell pre-loved patch ([#426](https://github.com/jarvismorphe/jarvis-patches/issues/426)) ([3819ea4](https://github.com/jarvismorphe/jarvis-patches/commit/3819ea4b7bfd7cee62cfe3559779303488d9e9e2))\n\n### 🐛 Bug Fixes\n\n* avoid rebuilding patch during publish ([d296b70](https://github.com/jarvismorphe/jarvis-patches/commit/d296b703c49fb2da3328607cb80409f02c13e862))\n* sign patch bundle releases ([8bf2e0d](https://github.com/jarvismorphe/jarvis-patches/commit/8bf2e0dbd7a3758ac62d1d3998c6f40459ce2a49))",
+  "download_url": "https://github.com/jarvismorphe/jarvis-patches/releases/download/v1.0.0-dev.4/patches-1.0.0-dev.4.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.3",
-  "public_key": "6tWeiQV7dlvA2+E9NxQHLHCCCoE2VHilqiGWRzj0wiI="
+  "version": "1.0.0-dev.4",
+  "public_key": "aby5XQ8q/25i5V8CepBJBrw5B3/OT0VVB7Pf6O20w0g="
 }
