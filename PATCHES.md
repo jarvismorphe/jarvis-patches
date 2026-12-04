@@ -1,6 +1,16 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.5** (`dev`) · **2 patches** across **2 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.4** (`dev`) · **3 patches** across **3 apps** · back to [README](README.md)
+
+---
+
+## Glassify: Widgets & Themes (com.mahmoudzadah.glassifywidgets)
+
+**Supported versions:** `1.7.1`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium** | Unlocks premium features and bypasses the app's PairIP license check. |
 
 ---
 

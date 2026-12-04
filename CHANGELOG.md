@@ -1,3 +1,15 @@
+## [1.0.0-dev.4](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.3...v1.0.0-dev.4) (2026-12-04)
+
+### ✨ New Features
+
+* **patches:** add Glassify: Widgets & Themes patch ([#600](https://github.com/jarvismorphe/jarvis-patches/issues/600)) ([fff6acb](https://github.com/jarvismorphe/jarvis-patches/commit/fff6acb534869aaa13a2b9f97dddaeefe0988f91))
+* **patches:** add Vinted: Shop & sell pre-loved patch ([#426](https://github.com/jarvismorphe/jarvis-patches/issues/426)) ([3819ea4](https://github.com/jarvismorphe/jarvis-patches/commit/3819ea4b7bfd7cee62cfe3559779303488d9e9e2))
+
+### 🐛 Bug Fixes
+
+* avoid rebuilding patch during publish ([d296b70](https://github.com/jarvismorphe/jarvis-patches/commit/d296b703c49fb2da3328607cb80409f02c13e862))
+* sign patch bundle releases ([8bf2e0d](https://github.com/jarvismorphe/jarvis-patches/commit/8bf2e0dbd7a3758ac62d1d3998c6f40459ce2a49))
+
 ## [1.0.0-dev.5](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.4...v1.0.0-dev.5) (2026-12-04)
 
 ### ✨ New Features

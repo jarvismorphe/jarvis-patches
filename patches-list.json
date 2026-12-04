@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.5",
+  "version": "1.0.0-dev.4",
   "patches": [
     {
       "name": "Remove ads",
@@ -19,6 +19,33 @@
           "targets": [
             {
               "version": "26.47.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium",
+      "description": "Unlocks premium features and bypasses the app's PairIP license check.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.mahmoudzadah.glassifywidgets",
+          "name": "Glassify: Widgets & Themes",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.7.1",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
