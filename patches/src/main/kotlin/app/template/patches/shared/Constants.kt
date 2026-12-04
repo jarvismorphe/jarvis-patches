@@ -35,4 +35,14 @@ object Constants {
             AppTarget(version = "2.0.3")
         )
     )
+
+    val COMPATIBILITY_VPHONEOSANDROIDEMULATOR = Compatibility(
+        name = "VPhoneOS: Android Emulator",
+        packageName = "com.yoyo.snake.rush",
+        apkFileType = ApkFileType.APK,
+        appIconColor = 0xFF0045,
+        targets = listOf(
+            AppTarget(version = "5.3.2")
+        )
+    )
 }
