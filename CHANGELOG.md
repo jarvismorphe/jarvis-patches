@@ -1,3 +1,9 @@
+## [1.0.0-dev.7](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.6...v1.0.0-dev.7) (2026-12-04)
+
+### ✨ New Features
+
+* **patches:** add Bike Indoor, Corrida, Pilates patch ([#315](https://github.com/jarvismorphe/jarvis-patches/issues/315)) ([87e03e6](https://github.com/jarvismorphe/jarvis-patches/commit/87e03e685cb633fd6221f02bb2e281ab76803a8d))
+
 ## [1.0.0-dev.6](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.5...v1.0.0-dev.6) (2026-12-04)
 
 ### ✨ New Features

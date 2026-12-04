@@ -1,6 +1,16 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.6** (`dev`) · **5 patches** across **5 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.7** (`dev`) · **6 patches** across **6 apps** · back to [README](README.md)
+
+---
+
+## Bike Indoor, Corrida, Pilates (com.weflowoficial.weflowapp)
+
+**Supported versions:** `2.2.7`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium** | Unlocks the app's premium subscriptions. |
 
 ---
 
