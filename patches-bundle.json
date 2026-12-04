@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-04T18:17:37",
-  "description": "## [1.0.0-dev.5](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.4...v1.0.0-dev.5) (2026-12-04)\n\n### ✨ New Features\n\n* **patches:** add VPhoneOS: Android Emulator patch ([#563](https://github.com/jarvismorphe/jarvis-patches/issues/563)) ([26c72c4](https://github.com/jarvismorphe/jarvis-patches/commit/26c72c43346d8e2963cb6fd0e1c1743d2a2f47e9))",
-  "download_url": "https://github.com/jarvismorphe/jarvis-patches/releases/download/v1.0.0-dev.5/patches-1.0.0-dev.5.mpp",
+  "created_at": "2026-12-04T18:28:15",
+  "description": "## [1.0.0-dev.6](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.5...v1.0.0-dev.6) (2026-12-04)\n\n### ✨ New Features\n\n* **patches:** add VSCodroid: Code Editor & IDE patch ([#495](https://github.com/jarvismorphe/jarvis-patches/issues/495)) ([0e92249](https://github.com/jarvismorphe/jarvis-patches/commit/0e92249bc5550a5f416ba41024eb816e9a6f65e8))",
+  "download_url": "https://github.com/jarvismorphe/jarvis-patches/releases/download/v1.0.0-dev.6/patches-1.0.0-dev.6.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.5",
+  "version": "1.0.0-dev.6",
   "public_key": "aby5XQ8q/25i5V8CepBJBrw5B3/OT0VVB7Pf6O20w0g="
 }
