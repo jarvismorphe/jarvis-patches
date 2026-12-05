@@ -25,7 +25,7 @@ Click the button below, or manually add this repository to Morphe Manager: https
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.0.0-dev.17](https://github.com/jarvismorphe/jarvis-patches/releases/tag/v1.0.0-dev.17)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**17 patches** across **16 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.0.0-dev.18](https://github.com/jarvismorphe/jarvis-patches/releases/tag/v1.0.0-dev.18)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**17 patches** across **16 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|

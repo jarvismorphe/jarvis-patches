@@ -1,3 +1,9 @@
+## [1.0.0-dev.18](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.17...v1.0.0-dev.18) (2026-12-05)
+
+### ✨ New Features
+
+* **comment:** link the run's patched APK artifact ([2731c42](https://github.com/jarvismorphe/jarvis-patches/commit/2731c4252699637b455dde7c9882762d5ca01bf4))
+
 ## [1.0.0-dev.17](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.16...v1.0.0-dev.17) (2026-12-05)
 
 ### ✨ New Features
