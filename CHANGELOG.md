@@ -1,3 +1,9 @@
+## [1.0.0-dev.15](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.14...v1.0.0-dev.15) (2026-12-05)
+
+### 🐛 Bug Fixes
+
+* **sync:** rebuild overwritten request bodies and fold duplicate issues ([edd4533](https://github.com/jarvismorphe/jarvis-patches/commit/edd4533cf65229480f552b40c47b5724bf558df9))
+
 ## [1.0.0-dev.14](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.13...v1.0.0-dev.14) (2026-12-05)
 
 ### ✨ New Features
