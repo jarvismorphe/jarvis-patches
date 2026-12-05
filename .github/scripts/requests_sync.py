@@ -377,6 +377,38 @@ def update_body(body: str, item: dict) -> str:
     return updated
 
 
+def lost_body_request(issue: dict, merged: dict[str, dict]) -> dict | None:
+    """The request an overwritten issue body belonged to, when it can be rebuilt.
+
+    A second request for the same package used to be merged into an issue the create loop
+    had only just opened, where the stored body was still empty: the edit replaced the
+    rendered body with the `morphe-also` marker alone. The `morphe-request` marker went
+    with it, so the issue stopped being tracked, the next run opened another one for the
+    same package, and the AI patch workflow found no "What should the patch do?" section
+    and skipped the request as incomplete.
+    """
+    body = issue.get("body") or ""
+    if MARKER_RE.search(body):
+        return None
+    package = issue_package(issue)
+    if not package:
+        return None
+    also = MERGED_RE.search(body)
+    if also:
+        item = merged.get(also.group(1))
+        if item is not None and item.get("package") == package:
+            return item
+    # A long body was not written by the merge that only leaves a marker behind.
+    if len(body.strip()) > 200:
+        return None
+    candidates = [
+        item
+        for item in merged.values()
+        if item.get("package") == package and not item.get("done")
+    ]
+    return max(candidates, key=lambda item: item["votes"], default=None)
+
+
 def category_text(category: str, app: str) -> str:
     if not category:
         return f"Add support for {app}."
@@ -975,32 +1007,130 @@ def main() -> None:
     # issue for that request unless a maintainer retired it with RETIRED_LABEL, which is the
     # tombstone that keeps a deliberately closed request from coming back.
     by_guid: dict[str, dict] = {}
-    open_by_package: dict[str, dict] = {}
+    packages: dict[str, list[dict]] = {}
     retired: set[str] = set()
+    repaired = 0
+    lost_bodies: list[tuple[dict, dict]] = []
     for issue in existing:
         # `gh api` returns REST's lowercase state, while fixtures and other callers use gh's
         # uppercase; normalise so the state comparisons below hold either way.
         issue["state"] = str(issue.get("state") or "").strip().upper()
         marker = MARKER_RE.search(issue.get("body") or "")
         if not marker:
+            if issue.get("state") == "CLOSED":
+                continue
+            # Rebuild a body an earlier merge overwrote, so the issue is tracked again and
+            # the AI patch workflow finds its request text.
+            lost = lost_body_request(issue, merged)
+            if lost is not None:
+                lost_bodies.append((issue, lost))
             continue
         guid = marker.group(1)
         if issue.get("state") == "CLOSED":
             if RETIRED_LABEL in (issue.get("labels") or []):
                 retired.add(guid)
             continue
-        by_guid[guid] = issue
+        by_guid.setdefault(guid, issue)
         # Request ids folded into this issue count as tracked, so a merged request is not
         # merged again on every hourly run.
         for also in MERGED_RE.findall(issue.get("body") or ""):
             by_guid.setdefault(also, issue)
         package = issue_package(issue)
         if package:
-            open_by_package.setdefault(package, issue)
+            packages.setdefault(package, []).append(issue)
+
+    # Repairs come last so a rebuilt duplicate never claims a request that an issue still
+    # carrying the marker already tracks.
+    for issue, lost in lost_bodies:
+        issue["body"] = render_body(lost)
+        if not args.dry_run:
+            update_issue(
+                int(issue["number"]),
+                issue.get("title") or issue_title(lost),
+                issue["body"],
+            )
+        log(
+            f"repair #{issue['number']} {lost['guid']}: restore a body an earlier "
+            "merge overwrote"
+        )
+        repaired += 1
+        by_guid.setdefault(lost["guid"], issue)
+        for also in MERGED_RE.findall(issue["body"]):
+            by_guid.setdefault(also, issue)
+        package = issue_package(issue)
+        if package:
+            packages.setdefault(package, []).append(issue)
+
+    # One open issue per package: the agent patches an app once, so keep the tracked issue
+    # (and the one a run is already using) and fold the rest into it, along with their
+    # request ids so the next run does not merge them again.
+    def keep_rank(issue: dict) -> tuple[int, int, int, int]:
+        labels = issue.get("labels") or []
+        return (
+            0 if MARKER_RE.search(issue.get("body") or "") else 1,
+            0 if issue.get("locked") else 1,
+            0 if RUN_LABEL in labels else 1,
+            int(issue["number"]),
+        )
+
+    open_by_package: dict[str, dict] = {}
+    duplicates = 0
+    for package, group in sorted(packages.items()):
+        keep = min(group, key=keep_rank)
+        open_by_package[package] = keep
+        if len(group) < 2:
+            continue
+        folded: list[str] = []
+        ran = any(RUN_LABEL in (issue.get("labels") or []) for issue in group)
+        for issue in group:
+            if issue is keep:
+                continue
+            if not MARKER_RE.search(issue.get("body") or ""):
+                # No tracking marker and nothing to rebuild it from: leave the issue alone.
+                log(f"skip #{issue['number']}: no tracking marker, cannot fold it in")
+                continue
+            if issue.get("locked"):
+                log(f"skip locked #{issue['number']}: duplicate of #{keep['number']} {package}")
+                continue
+            for guid in MARKER_RE.findall(issue.get("body") or "") + MERGED_RE.findall(
+                issue.get("body") or ""
+            ):
+                if guid not in folded and guid not in (keep.get("body") or ""):
+                    folded.append(guid)
+            log(f"close #{issue['number']}: duplicate of #{keep['number']} {package}")
+            if not args.dry_run:
+                close_issue(
+                    int(issue["number"]),
+                    f"Duplicate of #{keep['number']}. This repo keeps one open issue per "
+                    f"package, so `{package}` is tracked there.",
+                )
+            issue["state"] = "CLOSED"
+            # The survivor answers for every request the closed issue tracked.
+            for guid, tracked in list(by_guid.items()):
+                if tracked is issue:
+                    by_guid[guid] = keep
+            duplicates += 1
+        if folded:
+            keep["body"] = (
+                (keep.get("body") or "").rstrip()
+                + "\n\n"
+                + "\n".join(f"<!-- morphe-also: {guid} -->" for guid in folded)
+                + "\n"
+            )
+            if not args.dry_run:
+                update_issue(int(keep["number"]), keep.get("title") or "", keep["body"])
+        if ran and RUN_LABEL not in (keep.get("labels") or []):
+            # The app already had a run: keep that fact on the surviving issue so the queue
+            # does not start it again.
+            log(f"carry {RUN_LABEL} to #{keep['number']}: {package}")
+            if not args.dry_run:
+                gh("issue", "edit", str(keep["number"]), "--add-label", RUN_LABEL)
+            keep.setdefault("labels", []).append(RUN_LABEL)
 
     log(
         f"Tracking {len(existing)} existing issues: {len(by_guid)} open, "
-        f"{len(retired)} retired."
+        f"{len(retired)} retired, {repaired} bodies repaired, "
+        f"{duplicates} duplicates closed."
     )
 
     def updated_ts(item: dict) -> float:
@@ -1150,7 +1280,10 @@ def main() -> None:
         if not args.dry_run:
             number = create_issue(item)
             if number is not None:
-                open_by_package[item["package"]] = {"number": number, "body": ""}
+                open_by_package[item["package"]] = {
+                    "number": number,
+                    "body": render_body(item),
+                }
                 created_items.append({**item, "number": number, "labels": []})
         created += 1
 
@@ -1160,6 +1293,7 @@ def main() -> None:
         f"{skipped_resolved} settled requests skipped, "
         f"{skipped_hidden} below the site's thresholds, "
         f"{merged_into_existing} merged into an open issue, "
+        f"{duplicates} duplicates closed, {repaired} bodies repaired, "
         f"{skipped} closed requests skipped."
     )
 
