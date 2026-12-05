@@ -1,3 +1,9 @@
+## [1.0.0-dev.19](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.18...v1.0.0-dev.19) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add All Video Downloader & Ace Player patch ([#1315](https://github.com/jarvismorphe/jarvis-patches/issues/1315)) ([c6e3ea3](https://github.com/jarvismorphe/jarvis-patches/commit/c6e3ea33252208343371f9c6a7168880b62c59c2))
+
 ## [1.0.0-dev.18](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.17...v1.0.0-dev.18) (2026-12-05)
 
 ### ✨ New Features

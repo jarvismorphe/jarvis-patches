@@ -1,6 +1,16 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.18** (`dev`) · **17 patches** across **16 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.19** (`dev`) · **18 patches** across **17 apps** · back to [README](README.md)
+
+---
+
+## All Video Downloader & Ace Player (videoplayer.videodownloader.downloader)
+
+**Supported versions:** `2.0.1`
+
+| Patch | Details |
+|---|---|
+| **Disable app-open ads** | Disables full-screen ads shown when opening or returning to the app. |
 
 ---
 
