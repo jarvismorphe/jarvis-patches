@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.16** (`dev`) · **13 patches** across **13 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.17** (`dev`) · **14 patches** across **14 apps** · back to [README](README.md)
 
 ---
 
@@ -11,6 +11,16 @@
 | Patch | Details |
 |---|---|
 | **Unlock premium** | Unlocks the app's premium subscriptions. |
+
+---
+
+## Fuji Recipes (com.bechir.fujifilmrecipes)
+
+**Supported versions:** `1.2.0`
+
+| Patch | Details |
+|---|---|
+| **Unlock Pro** | Unlocks local Pro features and removes free-tier render, filter, and library limits. |
 
 ---
 
