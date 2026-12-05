@@ -85,6 +85,33 @@
     },
     {
       "name": "Remove ads",
+      "description": "Prevents banner, interstitial, and fallback ads from being shown.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.matteljv.uno",
+          "name": "UNO",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.18.7042",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove ads",
       "description": "Removes banner, app open, interstitial, and rewarded ads.",
       "default": true,
       "category": null,
@@ -370,6 +397,33 @@
           "targets": [
             {
               "version": "0.12.26",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium features",
+      "description": "Completes in-app purchases and restores without contacting the store.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.matteljv.uno",
+          "name": "UNO",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.18.7042",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,

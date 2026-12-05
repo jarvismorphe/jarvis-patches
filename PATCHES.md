@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.17** (`dev`) · **14 patches** across **14 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.17** (`dev`) · **16 patches** across **15 apps** · back to [README](README.md)
 
 ---
 
@@ -81,6 +81,17 @@
 | Patch | Details |
 |---|---|
 | **Treat AI subscription as active** | Treats the AI Assistant account subscription as active. |
+
+---
+
+## UNO (com.matteljv.uno)
+
+**Supported versions:** `1.18.7042`
+
+| Patch | Details |
+|---|---|
+| **Remove ads** | Prevents banner, interstitial, and fallback ads from being shown. |
+| **Unlock premium features** | Completes in-app purchases and restores without contacting the store. |
 
 ---
 
