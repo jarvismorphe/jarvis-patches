@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.20",
+  "version": "1.0.0-dev.21",
   "patches": [
     {
       "name": "Allow all wallpaper versions",
@@ -127,6 +127,33 @@
           "targets": [
             {
               "version": "1.11.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove ads",
+      "description": "Removes interstitial, rewarded, and banner ads.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.maxgames.stickwarlegacy",
+          "name": "Stick War: Legacy",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2026.1.983",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,

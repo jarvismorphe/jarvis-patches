@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.20** (`dev`) · **19 patches** across **18 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.21** (`dev`) · **20 patches** across **19 apps** · back to [README](README.md)
 
 ---
 
@@ -81,6 +81,16 @@
 | Patch | Details |
 |---|---|
 | **Unlock premium content** | Unlocks premium courses, song and chord libraries, and all journey levels. |
+
+---
+
+## Stick War: Legacy (com.maxgames.stickwarlegacy)
+
+**Supported versions:** `2026.1.983`
+
+| Patch | Details |
+|---|---|
+| **Remove ads** | Removes interstitial, rewarded, and banner ads. |
 
 ---
 

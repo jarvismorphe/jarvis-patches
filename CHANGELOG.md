@@ -1,3 +1,9 @@
+## [1.0.0-dev.21](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.20...v1.0.0-dev.21) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add Stick War: Legacy patch ([#1313](https://github.com/jarvismorphe/jarvis-patches/issues/1313)) ([b66743d](https://github.com/jarvismorphe/jarvis-patches/commit/b66743df190fe57c8afee4e1d2d59be1e9964e16))
+
 ## [1.0.0-dev.20](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.19...v1.0.0-dev.20) (2026-12-05)
 
 ### ✨ New Features
