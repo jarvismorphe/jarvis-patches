@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.9** (`dev`) · **8 patches** across **8 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.10** (`dev`) · **9 patches** across **9 apps** · back to [README](README.md)
 
 ---
 
@@ -31,6 +31,16 @@
 | Patch | Details |
 |---|---|
 | **Unlock premium** | Unlocks premium features and disables the app's license and integrity checks. |
+
+---
+
+## TP-Link Tapo (com.tplink.iot)
+
+**Supported versions:** `3.20.512`
+
+| Patch | Details |
+|---|---|
+| **Treat AI subscription as active** | Treats the AI Assistant account subscription as active. |
 
 ---
 

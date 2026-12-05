@@ -25,18 +25,19 @@ Click the button below, or manually add this repository to Morphe Manager: https
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.0.0-dev.9](https://github.com/jarvismorphe/jarvis-patches/releases/tag/v1.0.0-dev.9)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**8 patches** across **8 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.0.0-dev.10](https://github.com/jarvismorphe/jarvis-patches/releases/tag/v1.0.0-dev.10)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**9 patches** across **9 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
 | 1 | [**Bike Indoor, Corrida, Pilates**](PATCHES.md#bike-indoor-corrida-pilates-comweflowoficialweflowapp) | 1 | `2.2.7` | [`com.weflowoficial.weflowapp`](https://play.google.com/store/apps/details?id=com.weflowoficial.weflowapp) |
 | 2 | [**Glassify: Widgets &amp; Themes**](PATCHES.md#glassify-widgets--themes-commahmoudzadahglassifywidgets) | 1 | `1.7.1` | [`com.mahmoudzadah.glassifywidgets`](https://play.google.com/store/apps/details?id=com.mahmoudzadah.glassifywidgets) |
 | 3 | [**NetWall - No VPN/ROOT Firewall**](PATCHES.md#netwall---no-vpnroot-firewall-comysyappfirewall) | 1 | `2.0.3` | [`com.ysy.app.firewall`](https://play.google.com/store/apps/details?id=com.ysy.app.firewall) |
-| 4 | [**Vinted: Shop &amp; sell pre-loved**](PATCHES.md#vinted-shop--sell-pre-loved-frvinted) | 1 | `26.47.0` | [`fr.vinted`](https://play.google.com/store/apps/details?id=fr.vinted) |
-| 5 | [**VPhoneOS: Android Emulator**](PATCHES.md#vphoneos-android-emulator-comyoyosnakerush) | 1 | `5.3.2` | [`com.yoyo.snake.rush`](https://play.google.com/store/apps/details?id=com.yoyo.snake.rush) |
-| 6 | [**VSCodroid: Code Editor &amp; IDE**](PATCHES.md#vscodroid-code-editor--ide-comvscodroid) | 1 | `1.11.0` | [`com.vscodroid`](https://play.google.com/store/apps/details?id=com.vscodroid) |
-| 7 | [**Wallpaper Engine**](PATCHES.md#wallpaper-engine-iowallpaperengineweclient) | 1 | `2.1.32` | [`io.wallpaperengine.weclient`](https://play.google.com/store/apps/details?id=io.wallpaperengine.weclient) |
-| 8 | [**WorldBox - Sandbox God Sim**](PATCHES.md#worldbox---sandbox-god-sim-commkarpenkoworldbox) | 1 | `0.22.21` | [`com.mkarpenko.worldbox`](https://play.google.com/store/apps/details?id=com.mkarpenko.worldbox) |
+| 4 | [**TP-Link Tapo**](PATCHES.md#tp-link-tapo-comtplinkiot) | 1 | `3.20.512` | [`com.tplink.iot`](https://play.google.com/store/apps/details?id=com.tplink.iot) |
+| 5 | [**Vinted: Shop &amp; sell pre-loved**](PATCHES.md#vinted-shop--sell-pre-loved-frvinted) | 1 | `26.47.0` | [`fr.vinted`](https://play.google.com/store/apps/details?id=fr.vinted) |
+| 6 | [**VPhoneOS: Android Emulator**](PATCHES.md#vphoneos-android-emulator-comyoyosnakerush) | 1 | `5.3.2` | [`com.yoyo.snake.rush`](https://play.google.com/store/apps/details?id=com.yoyo.snake.rush) |
+| 7 | [**VSCodroid: Code Editor &amp; IDE**](PATCHES.md#vscodroid-code-editor--ide-comvscodroid) | 1 | `1.11.0` | [`com.vscodroid`](https://play.google.com/store/apps/details?id=com.vscodroid) |
+| 8 | [**Wallpaper Engine**](PATCHES.md#wallpaper-engine-iowallpaperengineweclient) | 1 | `2.1.32` | [`io.wallpaperengine.weclient`](https://play.google.com/store/apps/details?id=io.wallpaperengine.weclient) |
+| 9 | [**WorldBox - Sandbox God Sim**](PATCHES.md#worldbox---sandbox-god-sim-commkarpenkoworldbox) | 1 | `0.22.21` | [`com.mkarpenko.worldbox`](https://play.google.com/store/apps/details?id=com.mkarpenko.worldbox) |
 <!-- PATCHES_END -->
 
 ## 📜 License

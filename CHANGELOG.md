@@ -1,3 +1,9 @@
+## [1.0.0-dev.10](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.9...v1.0.0-dev.10) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add TP-Link Tapo patch ([#620](https://github.com/jarvismorphe/jarvis-patches/issues/620)) ([1845b12](https://github.com/jarvismorphe/jarvis-patches/commit/1845b12f416be7835dc6256be7ede13f1909f0d2))
+
 ## [1.0.0-dev.9](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.8...v1.0.0-dev.9) (2026-12-04)
 
 ### ✨ New Features
