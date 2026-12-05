@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.19** (`dev`) · **18 patches** across **17 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.20** (`dev`) · **19 patches** across **18 apps** · back to [README](README.md)
 
 ---
 
@@ -112,6 +112,16 @@
 |---|---|
 | **Remove ads** | Prevents banner, interstitial, and fallback ads from being shown. |
 | **Unlock premium features** | Completes in-app purchases and restores without contacting the store. |
+
+---
+
+## Veicolo (it.talimac.veicolo)
+
+**Supported versions:** `10.0.20`
+
+| Patch | Details |
+|---|---|
+| **Remove ads and unlock Veicolo Plus** | Removes ads and unlocks local Veicolo Plus features. |
 
 ---
 

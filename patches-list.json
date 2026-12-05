@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.19",
+  "version": "1.0.0-dev.20",
   "patches": [
     {
       "name": "Allow all wallpaper versions",
@@ -181,6 +181,33 @@
           "targets": [
             {
               "version": "26.47.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove ads and unlock Veicolo Plus",
+      "description": "Removes ads and unlocks local Veicolo Plus features.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "it.talimac.veicolo",
+          "name": "Veicolo",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "10.0.20",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,

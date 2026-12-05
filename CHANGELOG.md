@@ -1,3 +1,9 @@
+## [1.0.0-dev.20](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.19...v1.0.0-dev.20) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add Veicolo patch ([#1314](https://github.com/jarvismorphe/jarvis-patches/issues/1314)) ([383ddfb](https://github.com/jarvismorphe/jarvis-patches/commit/383ddfb731238b7fb9c314e8129874e2277f633f))
+
 ## [1.0.0-dev.19](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.18...v1.0.0-dev.19) (2026-12-05)
 
 ### ✨ New Features
