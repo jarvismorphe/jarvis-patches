@@ -11,6 +11,14 @@
 ### ✨ New Features
 
 * **patches:** add Fuji Recipes patch ([#1083](https://github.com/jarvismorphe/jarvis-patches/issues/1083)) ([681b28a](https://github.com/jarvismorphe/jarvis-patches/commit/681b28a239eb75e069bae2bba0ac3c2f534aa8f8))
+* **patches:** add My Talking Tom 2 patch ([#1002](https://github.com/jarvismorphe/jarvis-patches/issues/1002)) ([fda29fc](https://github.com/jarvismorphe/jarvis-patches/commit/fda29fc22ee6d59205633de17bd467e149ad5da3))
+* **patches:** add UNO patch ([#995](https://github.com/jarvismorphe/jarvis-patches/issues/995)) ([1763b25](https://github.com/jarvismorphe/jarvis-patches/commit/1763b2524f8d8e0265cc970d1dce4922cca0e0bf))
+
+## [1.0.0-dev.17](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.16...v1.0.0-dev.17) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add Fuji Recipes patch ([#1083](https://github.com/jarvismorphe/jarvis-patches/issues/1083)) ([681b28a](https://github.com/jarvismorphe/jarvis-patches/commit/681b28a239eb75e069bae2bba0ac3c2f534aa8f8))
 * **patches:** add UNO patch ([#995](https://github.com/jarvismorphe/jarvis-patches/issues/995)) ([1763b25](https://github.com/jarvismorphe/jarvis-patches/commit/1763b2524f8d8e0265cc970d1dce4922cca0e0bf))
 
 ## [1.0.0-dev.17](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.16...v1.0.0-dev.17) (2026-12-05)
