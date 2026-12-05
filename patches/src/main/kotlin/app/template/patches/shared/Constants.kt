@@ -75,4 +75,14 @@ object Constants {
             AppTarget(version = "0.12.26")
         )
     )
+
+    val COMPATIBILITY_SIMPLYGUITARLEARNGUITAR = Compatibility(
+        name = "Simply Guitar - Learn Guitar",
+        packageName = "com.joytunes.simplyguitar",
+        apkFileType = ApkFileType.APKM,
+        appIconColor = 0xFF0045,
+        targets = listOf(
+            AppTarget(version = "9.7.43")
+        )
+    )
 }
