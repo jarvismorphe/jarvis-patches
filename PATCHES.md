@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.11** (`dev`) · **10 patches** across **10 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.12** (`dev`) · **11 patches** across **11 apps** · back to [README](README.md)
 
 ---
 
@@ -61,6 +61,16 @@
 | Patch | Details |
 |---|---|
 | **Remove ads** | Removes banner, app open, interstitial, and rewarded ads. |
+
+---
+
+## Virtual Master - Android Clone (com.clone.android.dual.space)
+
+**Supported versions:** `3.2.78`
+
+| Patch | Details |
+|---|---|
+| **Unlock VIP features** | Unlocks VIP features and removes the VIP expiration check. |
 
 ---
 
