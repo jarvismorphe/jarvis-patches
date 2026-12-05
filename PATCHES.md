@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.24** (`dev`) · **23 patches** across **22 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.25** (`dev`) · **24 patches** across **23 apps** · back to [README](README.md)
 
 ---
 
@@ -212,6 +212,16 @@
 | Patch | Details |
 |---|---|
 | **Allow all wallpaper versions** | Allows wallpaper packages with unsupported format versions to be imported. |
+
+---
+
+## Widgetable: Besties & Couples (com.widgetable.theme.android)
+
+**Supported versions:** `4.3.030`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium** | Unlocks local premium features and removes ads. |
 
 ---
 

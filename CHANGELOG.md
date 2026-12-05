@@ -1,3 +1,9 @@
+## [1.0.0-dev.25](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.24...v1.0.0-dev.25) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add Widgetable: Besties & Couples patch ([#668](https://github.com/jarvismorphe/jarvis-patches/issues/668)) ([b79a1b8](https://github.com/jarvismorphe/jarvis-patches/commit/b79a1b8e301c82b4554acccd490654e61d0a01f7))
+
 ## [1.0.0-dev.24](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.23...v1.0.0-dev.24) (2026-12-05)
 
 ### ✨ New Features
