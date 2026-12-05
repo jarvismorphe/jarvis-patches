@@ -1,3 +1,9 @@
+## [1.0.0-dev.24](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.23...v1.0.0-dev.24) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add Air Explorer patch ([#992](https://github.com/jarvismorphe/jarvis-patches/issues/992)) ([81bbb4d](https://github.com/jarvismorphe/jarvis-patches/commit/81bbb4d34f890145fc435178a42ec91180b18d77))
+
 ## [1.0.0-dev.23](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.22...v1.0.0-dev.23) (2026-12-05)
 
 ### ✨ New Features

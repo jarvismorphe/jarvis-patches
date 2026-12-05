@@ -1,6 +1,16 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.23** (`dev`) · **22 patches** across **21 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.24** (`dev`) · **23 patches** across **22 apps** · back to [README](README.md)
+
+---
+
+## Air Explorer (com.mobile.airexplorer)
+
+**Supported versions:** `1.6.0`
+
+| Patch | Details |
+|---|---|
+| **Unlock Pro features** | Unlocks all Pro features. |
 
 ---
 

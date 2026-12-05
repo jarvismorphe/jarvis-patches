@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.23",
+  "version": "1.0.0-dev.24",
   "patches": [
     {
       "name": "Allow all wallpaper versions",
@@ -343,6 +343,33 @@
           "targets": [
             {
               "version": "1.2.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Pro features",
+      "description": "Unlocks all Pro features.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.mobile.airexplorer",
+          "name": "Air Explorer",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.6.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
