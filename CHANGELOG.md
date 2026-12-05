@@ -1,3 +1,9 @@
+## [1.0.0-dev.22](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.21...v1.0.0-dev.22) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add Opera Browser patch ([#1266](https://github.com/jarvismorphe/jarvis-patches/issues/1266)) ([572fc03](https://github.com/jarvismorphe/jarvis-patches/commit/572fc035cca5ad055e8d75db45af27e2037c3325))
+
 ## [1.0.0-dev.21](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.20...v1.0.0-dev.21) (2026-12-05)
 
 ### ✨ New Features

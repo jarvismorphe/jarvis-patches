@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.21** (`dev`) · **20 patches** across **19 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.22** (`dev`) · **21 patches** across **20 apps** · back to [README](README.md)
 
 ---
 
@@ -61,6 +61,16 @@
 | Patch | Details |
 |---|---|
 | **Unlock premium** | Unlocks premium features and disables the app's license and integrity checks. |
+
+---
+
+## Opera Browser (com.opera.browser)
+
+**Supported versions:** `104.3.5262.91672`
+
+| Patch | Details |
+|---|---|
+| **Remove ads** | Removes feed and fullscreen ads. |
 
 ---
 
