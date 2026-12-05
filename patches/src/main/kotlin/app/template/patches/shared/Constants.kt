@@ -65,4 +65,14 @@ object Constants {
             AppTarget(version = "0.22.21")
         )
     )
+
+    val COMPATIBILITY_READESTEPUBPDFREADER = Compatibility(
+        name = "Readest: EPUB & PDF Reader",
+        packageName = "com.bilingify.readest",
+        apkFileType = ApkFileType.APK,
+        appIconColor = 0xFF0045,
+        targets = listOf(
+            AppTarget(version = "0.12.26")
+        )
+    )
 }
