@@ -138,6 +138,16 @@ CATEGORY_TEXT = {
 }
 
 
+# An app request has no category, so its "What should the patch do?" starts from this
+# standing brief instead of a bare "Add support for <app>.": remove ads when the app
+# sells no in-app purchases, otherwise unlock what the purchase gates on the device. A
+# feature that needs the vendor's server can never be unlocked.
+DEFAULT_PATCH_TEXT = (
+    "1. Remove ads - if no IAP.\n"
+    "2. Unlock pro/vip/premium/plus features - if IAP: all local features that can work. "
+    "A feature that requires a cloud handshake can never be unlocked."
+)
+
 # App names are not ASCII (for example "UOSOŚ"). GitHub runners are UTF-8, but a local
 # Windows shell defaults to cp1252, where printing one would abort the sync.
 for _stream in (sys.stdout, sys.stderr):
@@ -232,7 +242,7 @@ def parse_item(item: ET.Element) -> dict | None:
         if app_match:
             kind = "app"
             app = app_match.group(1).strip()
-            request_text = f"Add support for {app}."
+            request_text = DEFAULT_PATCH_TEXT
 
     return {
         "guid": f"request-{match.group(1)}",
@@ -377,6 +387,26 @@ def update_body(body: str, item: dict) -> str:
     return updated
 
 
+REQUEST_SECTION_RE = re.compile(
+    r"(?ms)^###[ \t]+What should the patch do\?[ \t]*\r?\n(.*?)(?=^###[ \t]|\Z)"
+)
+
+
+def replace_legacy_default_request(body: str, item: dict) -> str:
+    """Give an open app request the standing brief instead of the old bare placeholder."""
+    if item.get("kind") != "app":
+        return body
+    match = REQUEST_SECTION_RE.search(body)
+    if match is None:
+        return body
+    text = match.group(1)
+    if text.strip() != f"Add support for {(item.get('app') or '').strip()}.":
+        return body
+    start = match.start(1) + len(text) - len(text.lstrip())
+    end = match.start(1) + len(text.rstrip())
+    return body[:start] + DEFAULT_PATCH_TEXT + body[end:]
+
+
 def lost_body_request(issue: dict, merged: dict[str, dict]) -> dict | None:
     """The request an overwritten issue body belonged to, when it can be rebuilt.
 
@@ -409,9 +439,9 @@ def lost_body_request(issue: dict, merged: dict[str, dict]) -> dict | None:
     return max(candidates, key=lambda item: item["votes"], default=None)
 
 
-def category_text(category: str, app: str) -> str:
+def category_text(category: str) -> str:
     if not category:
-        return f"Add support for {app}."
+        return DEFAULT_PATCH_TEXT
     return CATEGORY_TEXT.get(category, f"Category: {category.replace('-', ' ')}.")
 
 
@@ -547,7 +577,7 @@ def parse_api_request(request: object) -> dict | None:
         "category": category,
         "status": str(request.get("status") or ""),
         "kind": "patch" if category else "app",
-        "request_text": category_text(category, app),
+        "request_text": category_text(category),
         "updated": created,
         "link": f"https://morphe-patches.software/requests?app={package}",
         "paid": bool(request.get("paid")),
@@ -1127,9 +1157,33 @@ def main() -> None:
                 gh("issue", "edit", str(keep["number"]), "--add-label", RUN_LABEL)
             keep.setdefault("labels", []).append(RUN_LABEL)
 
+    # App requests opened before the default brief existed still say only "Add support
+    # for <app>."; give them the same brief a new request gets. Locked issues are left
+    # alone: a run is using one.
+    rebriefed = 0
+    seen_numbers: set[int] = set()
+    for guid, issue in by_guid.items():
+        number = int(issue["number"])
+        if number in seen_numbers or issue.get("state") == "CLOSED" or issue.get("locked"):
+            continue
+        seen_numbers.add(number)
+        item = merged.get(guid)
+        if item is None:
+            continue
+        body = issue.get("body") or ""
+        refreshed = replace_legacy_default_request(body, item)
+        if refreshed == body:
+            continue
+        log(f"retemplate #{number} {guid}: use the default patch brief")
+        if not args.dry_run:
+            update_issue(number, issue.get("title") or "", refreshed)
+        issue["body"] = refreshed
+        rebriefed += 1
+
     log(
         f"Tracking {len(existing)} existing issues: {len(by_guid)} open, "
         f"{len(retired)} retired, {repaired} bodies repaired, "
+        f"{rebriefed} app requests re-templated, "
         f"{duplicates} duplicates closed."
     )
 
