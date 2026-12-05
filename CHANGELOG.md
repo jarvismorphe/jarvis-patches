@@ -1,3 +1,9 @@
+## [1.0.0-dev.16](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.15...v1.0.0-dev.16) (2026-12-05)
+
+### 🐛 Bug Fixes
+
+* **sync:** default app requests to the ads and premium brief ([5002a5b](https://github.com/jarvismorphe/jarvis-patches/commit/5002a5b55e0faaa38ed6cbe9a4280c11eaa6254d))
+
 ## [1.0.0-dev.15](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.14...v1.0.0-dev.15) (2026-12-05)
 
 ### 🐛 Bug Fixes
