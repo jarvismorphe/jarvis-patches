@@ -1,3 +1,9 @@
+## [1.0.0-dev.23](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.22...v1.0.0-dev.23) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add atvTools patch ([#1149](https://github.com/jarvismorphe/jarvis-patches/issues/1149)) ([d3ea8be](https://github.com/jarvismorphe/jarvis-patches/commit/d3ea8be8c3b8ce7598265835a1e1f376857f01b8))
+
 ## [1.0.0-dev.22](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.21...v1.0.0-dev.22) (2026-12-05)
 
 ### ✨ New Features

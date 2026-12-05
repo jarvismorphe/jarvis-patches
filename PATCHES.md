@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.22** (`dev`) · **21 patches** across **20 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.23** (`dev`) · **22 patches** across **21 apps** · back to [README](README.md)
 
 ---
 
@@ -11,6 +11,16 @@
 | Patch | Details |
 |---|---|
 | **Disable app-open ads** | Disables full-screen ads shown when opening or returning to the app. |
+
+---
+
+## atvTools (dev.vodik7.atvtools)
+
+**Supported versions:** `1.3.2`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium** | Unlocks premium features and removes ads. |
 
 ---
 
