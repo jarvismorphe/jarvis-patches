@@ -18,7 +18,7 @@ on:
 
 concurrency:
   group: ai-patch
-  cancel-in-progress: false
+  queue: max
 
 jobs:
   # Cheap pre-flight: a synced community request is inert until a maintainer comments
