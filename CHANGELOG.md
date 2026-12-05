@@ -1,3 +1,9 @@
+## [1.0.0-dev.14](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.13...v1.0.0-dev.14) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add Simply Guitar - Learn Guitar patch ([#174](https://github.com/jarvismorphe/jarvis-patches/issues/174)) ([4b6d3b9](https://github.com/jarvismorphe/jarvis-patches/commit/4b6d3b912fba1586db4fe28dbb523b796f814064))
+
 ## [1.0.0-dev.13](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.12...v1.0.0-dev.13) (2026-12-05)
 
 ### ✨ New Features

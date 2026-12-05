@@ -25,7 +25,7 @@ Click the button below, or manually add this repository to Morphe Manager: https
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.0.0-dev.13](https://github.com/jarvismorphe/jarvis-patches/releases/tag/v1.0.0-dev.13)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**12 patches** across **12 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.0.0-dev.14](https://github.com/jarvismorphe/jarvis-patches/releases/tag/v1.0.0-dev.14)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**13 patches** across **13 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
@@ -33,14 +33,15 @@ Click the button below, or manually add this repository to Morphe Manager: https
 | 2 | [**Glassify: Widgets &amp; Themes**](PATCHES.md#glassify-widgets--themes-commahmoudzadahglassifywidgets) | 1 | `1.7.1` | [`com.mahmoudzadah.glassifywidgets`](https://play.google.com/store/apps/details?id=com.mahmoudzadah.glassifywidgets) |
 | 3 | [**NetWall - No VPN/ROOT Firewall**](PATCHES.md#netwall---no-vpnroot-firewall-comysyappfirewall) | 1 | `2.0.3` | [`com.ysy.app.firewall`](https://play.google.com/store/apps/details?id=com.ysy.app.firewall) |
 | 4 | [**Readest: EPUB &amp; PDF Reader**](PATCHES.md#readest-epub--pdf-reader-combilingifyreadest) | 1 | `0.12.26` | [`com.bilingify.readest`](https://play.google.com/store/apps/details?id=com.bilingify.readest) |
-| 5 | [**Thunderbird: Free Your Inbox**](PATCHES.md#thunderbird-free-your-inbox-netthunderbirdandroid) | 1 | `20.0` | [`net.thunderbird.android`](https://play.google.com/store/apps/details?id=net.thunderbird.android) |
-| 6 | [**TP-Link Tapo**](PATCHES.md#tp-link-tapo-comtplinkiot) | 1 | `3.20.512` | [`com.tplink.iot`](https://play.google.com/store/apps/details?id=com.tplink.iot) |
-| 7 | [**Vinted: Shop &amp; sell pre-loved**](PATCHES.md#vinted-shop--sell-pre-loved-frvinted) | 1 | `26.47.0` | [`fr.vinted`](https://play.google.com/store/apps/details?id=fr.vinted) |
-| 8 | [**Virtual Master - Android Clone**](PATCHES.md#virtual-master---android-clone-comcloneandroiddualspace) | 1 | `3.2.78` | [`com.clone.android.dual.space`](https://play.google.com/store/apps/details?id=com.clone.android.dual.space) |
-| 9 | [**VPhoneOS: Android Emulator**](PATCHES.md#vphoneos-android-emulator-comyoyosnakerush) | 1 | `5.3.2` | [`com.yoyo.snake.rush`](https://play.google.com/store/apps/details?id=com.yoyo.snake.rush) |
-| 10 | [**VSCodroid: Code Editor &amp; IDE**](PATCHES.md#vscodroid-code-editor--ide-comvscodroid) | 1 | `1.11.0` | [`com.vscodroid`](https://play.google.com/store/apps/details?id=com.vscodroid) |
-| 11 | [**Wallpaper Engine**](PATCHES.md#wallpaper-engine-iowallpaperengineweclient) | 1 | `2.1.32` | [`io.wallpaperengine.weclient`](https://play.google.com/store/apps/details?id=io.wallpaperengine.weclient) |
-| 12 | [**WorldBox - Sandbox God Sim**](PATCHES.md#worldbox---sandbox-god-sim-commkarpenkoworldbox) | 1 | `0.22.21` | [`com.mkarpenko.worldbox`](https://play.google.com/store/apps/details?id=com.mkarpenko.worldbox) |
+| 5 | [**Simply Guitar - Learn Guitar**](PATCHES.md#simply-guitar---learn-guitar-comjoytunessimplyguitar) | 1 | `9.7.43` | [`com.joytunes.simplyguitar`](https://play.google.com/store/apps/details?id=com.joytunes.simplyguitar) |
+| 6 | [**Thunderbird: Free Your Inbox**](PATCHES.md#thunderbird-free-your-inbox-netthunderbirdandroid) | 1 | `20.0` | [`net.thunderbird.android`](https://play.google.com/store/apps/details?id=net.thunderbird.android) |
+| 7 | [**TP-Link Tapo**](PATCHES.md#tp-link-tapo-comtplinkiot) | 1 | `3.20.512` | [`com.tplink.iot`](https://play.google.com/store/apps/details?id=com.tplink.iot) |
+| 8 | [**Vinted: Shop &amp; sell pre-loved**](PATCHES.md#vinted-shop--sell-pre-loved-frvinted) | 1 | `26.47.0` | [`fr.vinted`](https://play.google.com/store/apps/details?id=fr.vinted) |
+| 9 | [**Virtual Master - Android Clone**](PATCHES.md#virtual-master---android-clone-comcloneandroiddualspace) | 1 | `3.2.78` | [`com.clone.android.dual.space`](https://play.google.com/store/apps/details?id=com.clone.android.dual.space) |
+| 10 | [**VPhoneOS: Android Emulator**](PATCHES.md#vphoneos-android-emulator-comyoyosnakerush) | 1 | `5.3.2` | [`com.yoyo.snake.rush`](https://play.google.com/store/apps/details?id=com.yoyo.snake.rush) |
+| 11 | [**VSCodroid: Code Editor &amp; IDE**](PATCHES.md#vscodroid-code-editor--ide-comvscodroid) | 1 | `1.11.0` | [`com.vscodroid`](https://play.google.com/store/apps/details?id=com.vscodroid) |
+| 12 | [**Wallpaper Engine**](PATCHES.md#wallpaper-engine-iowallpaperengineweclient) | 1 | `2.1.32` | [`io.wallpaperengine.weclient`](https://play.google.com/store/apps/details?id=io.wallpaperengine.weclient) |
+| 13 | [**WorldBox - Sandbox God Sim**](PATCHES.md#worldbox---sandbox-god-sim-commkarpenkoworldbox) | 1 | `0.22.21` | [`com.mkarpenko.worldbox`](https://play.google.com/store/apps/details?id=com.mkarpenko.worldbox) |
 <!-- PATCHES_END -->
 
 ## 📜 License

@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.13** (`dev`) · **12 patches** across **12 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.14** (`dev`) · **13 patches** across **13 apps** · back to [README](README.md)
 
 ---
 
@@ -41,6 +41,16 @@
 | Patch | Details |
 |---|---|
 | **Unlock premium features** | Unlocks Readest's client-side premium features by enabling self-hosted mode. |
+
+---
+
+## Simply Guitar - Learn Guitar (com.joytunes.simplyguitar)
+
+**Supported versions:** `9.7.43`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium content** | Unlocks premium courses, song and chord libraries, and all journey levels. |
 
 ---
 
