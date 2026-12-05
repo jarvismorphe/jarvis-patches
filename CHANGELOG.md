@@ -1,0 +1,204 @@
+## [1.0.0-dev.25](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.24...v1.0.0-dev.25) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add Widgetable: Besties & Couples patch ([#668](https://github.com/jarvismorphe/jarvis-patches/issues/668)) ([b79a1b8](https://github.com/jarvismorphe/jarvis-patches/commit/b79a1b8e301c82b4554acccd490654e61d0a01f7))
+
+## [1.0.0-dev.24](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.23...v1.0.0-dev.24) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add Air Explorer patch ([#992](https://github.com/jarvismorphe/jarvis-patches/issues/992)) ([81bbb4d](https://github.com/jarvismorphe/jarvis-patches/commit/81bbb4d34f890145fc435178a42ec91180b18d77))
+
+## [1.0.0-dev.23](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.22...v1.0.0-dev.23) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add atvTools patch ([#1149](https://github.com/jarvismorphe/jarvis-patches/issues/1149)) ([d3ea8be](https://github.com/jarvismorphe/jarvis-patches/commit/d3ea8be8c3b8ce7598265835a1e1f376857f01b8))
+
+## [1.0.0-dev.22](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.21...v1.0.0-dev.22) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add Opera Browser patch ([#1266](https://github.com/jarvismorphe/jarvis-patches/issues/1266)) ([572fc03](https://github.com/jarvismorphe/jarvis-patches/commit/572fc035cca5ad055e8d75db45af27e2037c3325))
+
+## [1.0.0-dev.21](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.20...v1.0.0-dev.21) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add Stick War: Legacy patch ([#1313](https://github.com/jarvismorphe/jarvis-patches/issues/1313)) ([b66743d](https://github.com/jarvismorphe/jarvis-patches/commit/b66743df190fe57c8afee4e1d2d59be1e9964e16))
+
+## [1.0.0-dev.20](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.19...v1.0.0-dev.20) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add Veicolo patch ([#1314](https://github.com/jarvismorphe/jarvis-patches/issues/1314)) ([383ddfb](https://github.com/jarvismorphe/jarvis-patches/commit/383ddfb731238b7fb9c314e8129874e2277f633f))
+
+## [1.0.0-dev.19](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.18...v1.0.0-dev.19) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add All Video Downloader & Ace Player patch ([#1315](https://github.com/jarvismorphe/jarvis-patches/issues/1315)) ([c6e3ea3](https://github.com/jarvismorphe/jarvis-patches/commit/c6e3ea33252208343371f9c6a7168880b62c59c2))
+
+## [1.0.0-dev.18](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.17...v1.0.0-dev.18) (2026-12-05)
+
+### ✨ New Features
+
+* **comment:** link the run's patched APK artifact ([2731c42](https://github.com/jarvismorphe/jarvis-patches/commit/2731c4252699637b455dde7c9882762d5ca01bf4))
+
+## [1.0.0-dev.17](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.16...v1.0.0-dev.17) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add Fuji Recipes patch ([#1083](https://github.com/jarvismorphe/jarvis-patches/issues/1083)) ([681b28a](https://github.com/jarvismorphe/jarvis-patches/commit/681b28a239eb75e069bae2bba0ac3c2f534aa8f8))
+* **patches:** add My Talking Tom 2 patch ([#1002](https://github.com/jarvismorphe/jarvis-patches/issues/1002)) ([fda29fc](https://github.com/jarvismorphe/jarvis-patches/commit/fda29fc22ee6d59205633de17bd467e149ad5da3))
+* **patches:** add UNO patch ([#995](https://github.com/jarvismorphe/jarvis-patches/issues/995)) ([1763b25](https://github.com/jarvismorphe/jarvis-patches/commit/1763b2524f8d8e0265cc970d1dce4922cca0e0bf))
+
+## [1.0.0-dev.17](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.16...v1.0.0-dev.17) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add Fuji Recipes patch ([#1083](https://github.com/jarvismorphe/jarvis-patches/issues/1083)) ([681b28a](https://github.com/jarvismorphe/jarvis-patches/commit/681b28a239eb75e069bae2bba0ac3c2f534aa8f8))
+* **patches:** add My Talking Tom 2 patch ([#1002](https://github.com/jarvismorphe/jarvis-patches/issues/1002)) ([fda29fc](https://github.com/jarvismorphe/jarvis-patches/commit/fda29fc22ee6d59205633de17bd467e149ad5da3))
+* **patches:** add UNO patch ([#995](https://github.com/jarvismorphe/jarvis-patches/issues/995)) ([1763b25](https://github.com/jarvismorphe/jarvis-patches/commit/1763b2524f8d8e0265cc970d1dce4922cca0e0bf))
+
+## [1.0.0-dev.17](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.16...v1.0.0-dev.17) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add Fuji Recipes patch ([#1083](https://github.com/jarvismorphe/jarvis-patches/issues/1083)) ([681b28a](https://github.com/jarvismorphe/jarvis-patches/commit/681b28a239eb75e069bae2bba0ac3c2f534aa8f8))
+* **patches:** add UNO patch ([#995](https://github.com/jarvismorphe/jarvis-patches/issues/995)) ([1763b25](https://github.com/jarvismorphe/jarvis-patches/commit/1763b2524f8d8e0265cc970d1dce4922cca0e0bf))
+
+## [1.0.0-dev.17](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.16...v1.0.0-dev.17) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add Fuji Recipes patch ([#1083](https://github.com/jarvismorphe/jarvis-patches/issues/1083)) ([681b28a](https://github.com/jarvismorphe/jarvis-patches/commit/681b28a239eb75e069bae2bba0ac3c2f534aa8f8))
+
+## [1.0.0-dev.16](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.15...v1.0.0-dev.16) (2026-12-05)
+
+### 🐛 Bug Fixes
+
+* **sync:** default app requests to the ads and premium brief ([5002a5b](https://github.com/jarvismorphe/jarvis-patches/commit/5002a5b55e0faaa38ed6cbe9a4280c11eaa6254d))
+
+## [1.0.0-dev.15](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.14...v1.0.0-dev.15) (2026-12-05)
+
+### 🐛 Bug Fixes
+
+* **sync:** rebuild overwritten request bodies and fold duplicate issues ([edd4533](https://github.com/jarvismorphe/jarvis-patches/commit/edd4533cf65229480f552b40c47b5724bf558df9))
+
+## [1.0.0-dev.14](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.13...v1.0.0-dev.14) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add Simply Guitar - Learn Guitar patch ([#174](https://github.com/jarvismorphe/jarvis-patches/issues/174)) ([4b6d3b9](https://github.com/jarvismorphe/jarvis-patches/commit/4b6d3b912fba1586db4fe28dbb523b796f814064))
+
+## [1.0.0-dev.13](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.12...v1.0.0-dev.13) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add Readest: EPUB & PDF Reader patch ([#412](https://github.com/jarvismorphe/jarvis-patches/issues/412)) ([975efb7](https://github.com/jarvismorphe/jarvis-patches/commit/975efb7fa664acf17cabb9954e60aeae8e9af4ad))
+
+## [1.0.0-dev.12](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.11...v1.0.0-dev.12) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add Virtual Master - Android Clone patch ([#189](https://github.com/jarvismorphe/jarvis-patches/issues/189)) ([b812263](https://github.com/jarvismorphe/jarvis-patches/commit/b81226339053beeccb2f3a81ec6bbb6dd8c52dca))
+
+## [1.0.0-dev.11](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.10...v1.0.0-dev.11) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add Thunderbird: Free Your Inbox patch ([#440](https://github.com/jarvismorphe/jarvis-patches/issues/440)) ([b8b4e83](https://github.com/jarvismorphe/jarvis-patches/commit/b8b4e838964876a36f557ea185e331734b341ca3))
+
+## [1.0.0-dev.10](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.9...v1.0.0-dev.10) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add TP-Link Tapo patch ([#620](https://github.com/jarvismorphe/jarvis-patches/issues/620)) ([1845b12](https://github.com/jarvismorphe/jarvis-patches/commit/1845b12f416be7835dc6256be7ede13f1909f0d2))
+
+## [1.0.0-dev.9](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.8...v1.0.0-dev.9) (2026-12-04)
+
+### ✨ New Features
+
+* **patches:** add Wallpaper Engine patch ([#185](https://github.com/jarvismorphe/jarvis-patches/issues/185)) ([4e86d87](https://github.com/jarvismorphe/jarvis-patches/commit/4e86d8707390418f391a6c9e722c46b407657e2e))
+
+## [1.0.0-dev.8](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.7...v1.0.0-dev.8) (2026-12-04)
+
+### ✨ New Features
+
+* **patches:** add WorldBox - Sandbox God Sim patch ([#479](https://github.com/jarvismorphe/jarvis-patches/issues/479)) ([bf02114](https://github.com/jarvismorphe/jarvis-patches/commit/bf021144822e9573c531bcd39bda72f73ceb50f5))
+
+## [1.0.0-dev.7](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.6...v1.0.0-dev.7) (2026-12-04)
+
+### ✨ New Features
+
+* **patches:** add Bike Indoor, Corrida, Pilates patch ([#315](https://github.com/jarvismorphe/jarvis-patches/issues/315)) ([87e03e6](https://github.com/jarvismorphe/jarvis-patches/commit/87e03e685cb633fd6221f02bb2e281ab76803a8d))
+
+## [1.0.0-dev.6](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.5...v1.0.0-dev.6) (2026-12-04)
+
+### ✨ New Features
+
+* **patches:** add VSCodroid: Code Editor & IDE patch ([#495](https://github.com/jarvismorphe/jarvis-patches/issues/495)) ([0e92249](https://github.com/jarvismorphe/jarvis-patches/commit/0e92249bc5550a5f416ba41024eb816e9a6f65e8))
+
+## [1.0.0-dev.5](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.4...v1.0.0-dev.5) (2026-12-04)
+
+### ✨ New Features
+
+* **patches:** add VPhoneOS: Android Emulator patch ([#563](https://github.com/jarvismorphe/jarvis-patches/issues/563)) ([26c72c4](https://github.com/jarvismorphe/jarvis-patches/commit/26c72c43346d8e2963cb6fd0e1c1743d2a2f47e9))
+
+## [1.0.0-dev.4](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.3...v1.0.0-dev.4) (2026-12-04)
+
+### ✨ New Features
+
+* **patches:** add Glassify: Widgets & Themes patch ([#600](https://github.com/jarvismorphe/jarvis-patches/issues/600)) ([fff6acb](https://github.com/jarvismorphe/jarvis-patches/commit/fff6acb534869aaa13a2b9f97dddaeefe0988f91))
+* **patches:** add Vinted: Shop & sell pre-loved patch ([#426](https://github.com/jarvismorphe/jarvis-patches/issues/426)) ([3819ea4](https://github.com/jarvismorphe/jarvis-patches/commit/3819ea4b7bfd7cee62cfe3559779303488d9e9e2))
+
+### 🐛 Bug Fixes
+
+* avoid rebuilding patch during publish ([d296b70](https://github.com/jarvismorphe/jarvis-patches/commit/d296b703c49fb2da3328607cb80409f02c13e862))
+* sign patch bundle releases ([8bf2e0d](https://github.com/jarvismorphe/jarvis-patches/commit/8bf2e0dbd7a3758ac62d1d3998c6f40459ce2a49))
+
+## [1.0.0-dev.5](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.4...v1.0.0-dev.5) (2026-12-04)
+
+### ✨ New Features
+
+* **patches:** add Vinted: Shop & sell pre-loved patch ([#426](https://github.com/jarvismorphe/jarvis-patches/issues/426)) ([3819ea4](https://github.com/jarvismorphe/jarvis-patches/commit/3819ea4b7bfd7cee62cfe3559779303488d9e9e2))
+
+### 🐛 Bug Fixes
+
+* avoid rebuilding patch during publish ([d296b70](https://github.com/jarvismorphe/jarvis-patches/commit/d296b703c49fb2da3328607cb80409f02c13e862))
+
+## [1.0.0-dev.5](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.4...v1.0.0-dev.5) (2026-12-04)
+
+### ✨ New Features
+
+* **patches:** add Vinted: Shop & sell pre-loved patch ([#426](https://github.com/jarvismorphe/jarvis-patches/issues/426)) ([3819ea4](https://github.com/jarvismorphe/jarvis-patches/commit/3819ea4b7bfd7cee62cfe3559779303488d9e9e2))
+
+## [1.0.0-dev.4](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.3...v1.0.0-dev.4) (2026-12-04)
+
+### 🐛 Bug Fixes
+
+* sign patch bundle releases ([8bf2e0d](https://github.com/jarvismorphe/jarvis-patches/commit/8bf2e0dbd7a3758ac62d1d3998c6f40459ce2a49))
+
+## [1.0.0-dev.3](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-12-04)
+
+### ✨ New Features
+
+* **patches:** add NetWall - No VPN/ROOT Firewall patch ([#94](https://github.com/jarvismorphe/jarvis-patches/issues/94)) ([9540772](https://github.com/jarvismorphe/jarvis-patches/commit/9540772d36eb3f672a20b884f9fc24c892a57c73))
+
+## [1.0.0-dev.2](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-04)
+
+### 🐛 Bug Fixes
+
+* resolve release download host ([aeb905f](https://github.com/jarvismorphe/jarvis-patches/commit/aeb905f6a92243e0d759a1abe7b1d6e6b092c589))
+
+## 1.0.0-dev.1 (2026-12-04)
+
+### ✨ New Features
+
+* **patches:** add NetWall - No VPN/ROOT Firewall patch ([#94](https://github.com/jarvismorphe/jarvis-patches/issues/94)) ([114124c](https://github.com/jarvismorphe/jarvis-patches/commit/114124c55624623b27f8529637995e339611e5b4))
+
+### 🐛 Bug Fixes
+
+* release ([a6dfeb4](https://github.com/jarvismorphe/jarvis-patches/commit/a6dfeb41ebe7b3161af30bb62aa61a63925260cb))

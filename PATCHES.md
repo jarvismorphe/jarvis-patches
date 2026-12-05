@@ -1,0 +1,236 @@
+# Patches
+
+> Generated from `patches-list.json` — **v1.0.0-dev.25** (`dev`) · **24 patches** across **23 apps** · back to [README](README.md)
+
+---
+
+## Air Explorer (com.mobile.airexplorer)
+
+**Supported versions:** `1.6.0`
+
+| Patch | Details |
+|---|---|
+| **Unlock Pro features** | Unlocks all Pro features. |
+
+---
+
+## All Video Downloader & Ace Player (videoplayer.videodownloader.downloader)
+
+**Supported versions:** `2.0.1`
+
+| Patch | Details |
+|---|---|
+| **Disable app-open ads** | Disables full-screen ads shown when opening or returning to the app. |
+
+---
+
+## atvTools (dev.vodik7.atvtools)
+
+**Supported versions:** `1.3.2`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium** | Unlocks premium features and removes ads. |
+
+---
+
+## Bike Indoor, Corrida, Pilates (com.weflowoficial.weflowapp)
+
+**Supported versions:** `2.2.7`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium** | Unlocks the app's premium subscriptions. |
+
+---
+
+## Fuji Recipes (com.bechir.fujifilmrecipes)
+
+**Supported versions:** `1.2.0`
+
+| Patch | Details |
+|---|---|
+| **Unlock Pro** | Unlocks local Pro features and removes free-tier render, filter, and library limits. |
+
+---
+
+## Glassify: Widgets & Themes (com.mahmoudzadah.glassifywidgets)
+
+**Supported versions:** `1.7.1`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium** | Unlocks premium features and bypasses the app's PairIP license check. |
+
+---
+
+## My Talking Tom 2 (com.outfit7.mytalkingtom2)
+
+**Supported versions:** `26.3.1.24748`
+
+| Patch | Details |
+|---|---|
+| **Free purchases** | Makes purchases with coins, diamonds and tickets free. |
+
+---
+
+## NetWall - No VPN/ROOT Firewall (com.ysy.app.firewall)
+
+**Supported versions:** `2.0.3`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium** | Unlocks premium features and disables the app's license and integrity checks. |
+
+---
+
+## Opera Browser (com.opera.browser)
+
+**Supported versions:** `104.3.5262.91672`
+
+| Patch | Details |
+|---|---|
+| **Remove ads** | Removes feed and fullscreen ads. |
+
+---
+
+## Readest: EPUB & PDF Reader (com.bilingify.readest)
+
+**Supported versions:** `0.12.26`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium features** | Unlocks Readest's client-side premium features by enabling self-hosted mode. |
+
+---
+
+## Simply Guitar - Learn Guitar (com.joytunes.simplyguitar)
+
+**Supported versions:** `9.7.43`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium content** | Unlocks premium courses, song and chord libraries, and all journey levels. |
+
+---
+
+## Stick War: Legacy (com.maxgames.stickwarlegacy)
+
+**Supported versions:** `2026.1.983`
+
+| Patch | Details |
+|---|---|
+| **Remove ads** | Removes interstitial, rewarded, and banner ads. |
+
+---
+
+## Thunderbird: Free Your Inbox (net.thunderbird.android)
+
+**Supported versions:** `20.0`
+
+| Patch | Details |
+|---|---|
+| **Enable EML export** | Enables exporting messages as EML files. |
+
+---
+
+## TP-Link Tapo (com.tplink.iot)
+
+**Supported versions:** `3.20.512`
+
+| Patch | Details |
+|---|---|
+| **Treat AI subscription as active** | Treats the AI Assistant account subscription as active. |
+
+---
+
+## UNO (com.matteljv.uno)
+
+**Supported versions:** `1.18.7042`
+
+| Patch | Details |
+|---|---|
+| **Remove ads** | Prevents banner, interstitial, and fallback ads from being shown. |
+| **Unlock premium features** | Completes in-app purchases and restores without contacting the store. |
+
+---
+
+## Veicolo (it.talimac.veicolo)
+
+**Supported versions:** `10.0.20`
+
+| Patch | Details |
+|---|---|
+| **Remove ads and unlock Veicolo Plus** | Removes ads and unlocks local Veicolo Plus features. |
+
+---
+
+## Vinted: Shop & sell pre-loved (fr.vinted)
+
+**Supported versions:** `26.47.0`
+
+| Patch | Details |
+|---|---|
+| **Remove ads** | Removes banner, app open, interstitial, and rewarded ads. |
+
+---
+
+## Virtual Master - Android Clone (com.clone.android.dual.space)
+
+**Supported versions:** `3.2.78`
+
+| Patch | Details |
+|---|---|
+| **Unlock VIP features** | Unlocks VIP features and removes the VIP expiration check. |
+
+---
+
+## VPhoneOS: Android Emulator (com.yoyo.snake.rush)
+
+**Supported versions:** `5.3.2`
+
+| Patch | Details |
+|---|---|
+| **Unlock VIP features** | Unlocks VIP features and removes the VIP expiration check. |
+
+---
+
+## VSCodroid: Code Editor & IDE (com.vscodroid)
+
+**Supported versions:** `1.11.0`
+
+| Patch | Details |
+|---|---|
+| **Remove PairIP license check** | Removes the PairIP license check that blocks modified builds. |
+
+---
+
+## Wallpaper Engine (io.wallpaperengine.weclient)
+
+**Supported versions:** `2.1.32`
+
+| Patch | Details |
+|---|---|
+| **Allow all wallpaper versions** | Allows wallpaper packages with unsupported format versions to be imported. |
+
+---
+
+## Widgetable: Besties & Couples (com.widgetable.theme.android)
+
+**Supported versions:** `4.3.030`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium** | Unlocks local premium features and removes ads. |
+
+---
+
+## WorldBox - Sandbox God Sim (com.mkarpenko.worldbox)
+
+**Supported versions:** `0.22.21`
+
+| Patch | Details |
+|---|---|
+| **Remove interstitial ads** | Prevents interstitial ads from loading while preserving rewarded ads. |
+
+---
