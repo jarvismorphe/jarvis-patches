@@ -57,6 +57,33 @@
       "options": []
     },
     {
+      "name": "Free purchases",
+      "description": "Makes purchases with coins, diamonds and tickets free.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.outfit7.mytalkingtom2",
+          "name": "My Talking Tom 2",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "26.3.1.24748",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Remove PairIP license check",
       "description": "Removes the PairIP license check that blocks modified builds.",
       "default": true,

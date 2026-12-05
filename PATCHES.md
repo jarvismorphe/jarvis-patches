@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.17** (`dev`) · **16 patches** across **15 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.17** (`dev`) · **17 patches** across **16 apps** · back to [README](README.md)
 
 ---
 
@@ -31,6 +31,16 @@
 | Patch | Details |
 |---|---|
 | **Unlock premium** | Unlocks premium features and bypasses the app's PairIP license check. |
+
+---
+
+## My Talking Tom 2 (com.outfit7.mytalkingtom2)
+
+**Supported versions:** `26.3.1.24748`
+
+| Patch | Details |
+|---|---|
+| **Free purchases** | Makes purchases with coins, diamonds and tickets free. |
 
 ---
 
