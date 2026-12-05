@@ -1,3 +1,9 @@
+## [1.0.0-dev.13](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.12...v1.0.0-dev.13) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add Readest: EPUB & PDF Reader patch ([#412](https://github.com/jarvismorphe/jarvis-patches/issues/412)) ([975efb7](https://github.com/jarvismorphe/jarvis-patches/commit/975efb7fa664acf17cabb9954e60aeae8e9af4ad))
+
 ## [1.0.0-dev.12](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.11...v1.0.0-dev.12) (2026-12-05)
 
 ### ✨ New Features

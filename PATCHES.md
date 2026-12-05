@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.12** (`dev`) · **11 patches** across **11 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.13** (`dev`) · **12 patches** across **12 apps** · back to [README](README.md)
 
 ---
 
@@ -31,6 +31,16 @@
 | Patch | Details |
 |---|---|
 | **Unlock premium** | Unlocks premium features and disables the app's license and integrity checks. |
+
+---
+
+## Readest: EPUB & PDF Reader (com.bilingify.readest)
+
+**Supported versions:** `0.12.26`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium features** | Unlocks Readest's client-side premium features by enabling self-hosted mode. |
 
 ---
 
