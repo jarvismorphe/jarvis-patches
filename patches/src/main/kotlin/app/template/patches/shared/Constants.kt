@@ -85,4 +85,14 @@ object Constants {
             AppTarget(version = "9.7.43")
         )
     )
+
+    val COMPATIBILITY_TUTAMAILSECUREEMAIL = Compatibility(
+        name = "Tuta Mail: Secure Email",
+        packageName = "de.tutao.tutanota",
+        apkFileType = ApkFileType.APK,
+        appIconColor = 0xFF0045,
+        targets = listOf(
+            AppTarget(version = "359.260904.0")
+        )
+    )
 }
