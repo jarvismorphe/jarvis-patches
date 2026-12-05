@@ -1,3 +1,9 @@
+## [1.0.0-dev.11](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.10...v1.0.0-dev.11) (2026-12-05)
+
+### ✨ New Features
+
+* **patches:** add Thunderbird: Free Your Inbox patch ([#440](https://github.com/jarvismorphe/jarvis-patches/issues/440)) ([b8b4e83](https://github.com/jarvismorphe/jarvis-patches/commit/b8b4e838964876a36f557ea185e331734b341ca3))
+
 ## [1.0.0-dev.10](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.9...v1.0.0-dev.10) (2026-12-05)
 
 ### ✨ New Features

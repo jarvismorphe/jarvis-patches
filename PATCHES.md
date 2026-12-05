@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.10** (`dev`) · **9 patches** across **9 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.11** (`dev`) · **10 patches** across **10 apps** · back to [README](README.md)
 
 ---
 
@@ -31,6 +31,16 @@
 | Patch | Details |
 |---|---|
 | **Unlock premium** | Unlocks premium features and disables the app's license and integrity checks. |
+
+---
+
+## Thunderbird: Free Your Inbox (net.thunderbird.android)
+
+**Supported versions:** `20.0`
+
+| Patch | Details |
+|---|---|
+| **Enable EML export** | Enables exporting messages as EML files. |
 
 ---
 
