@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-06T23:34:07",
-  "description": "## [1.0.0-dev.27](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.26...v1.0.0-dev.27) (2026-12-06)\n\n### ✨ New Features\n\n* **patches:** add BitLife patch ([#1338](https://github.com/jarvismorphe/jarvis-patches/issues/1338)) ([c0f9c54](https://github.com/jarvismorphe/jarvis-patches/commit/c0f9c548544b33ed64698ee45cc5d413d6073164))",
-  "download_url": "https://github.com/jarvismorphe/jarvis-patches/releases/download/v1.0.0-dev.27/patches-1.0.0-dev.27.mpp",
+  "created_at": "2026-12-06T23:55:43",
+  "description": "## [1.0.0-dev.28](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.27...v1.0.0-dev.28) (2026-12-06)\n\n### ✨ New Features\n\n* **patches:** add Clip Studio Paint patch ([#1336](https://github.com/jarvismorphe/jarvis-patches/issues/1336)) ([0624cf8](https://github.com/jarvismorphe/jarvis-patches/commit/0624cf85e0904c36a77d973083d5e5df70d2e166))",
+  "download_url": "https://github.com/jarvismorphe/jarvis-patches/releases/download/v1.0.0-dev.28/patches-1.0.0-dev.28.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.27",
+  "version": "1.0.0-dev.28",
   "public_key": "aby5XQ8q/25i5V8CepBJBrw5B3/OT0VVB7Pf6O20w0g="
 }
