@@ -1,3 +1,10 @@
+## [1.0.0-dev.26](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.25...v1.0.0-dev.26) (2026-12-06)
+
+### ✨ New Features
+
+* **patches:** add Fuji X Weekly — Film Recipes patch ([#1339](https://github.com/jarvismorphe/jarvis-patches/issues/1339)) ([526b1be](https://github.com/jarvismorphe/jarvis-patches/commit/526b1be985626520dbc125b9b66e4ed15a85b546))
+* **patches:** add Tuta Mail: Secure Email patch ([#667](https://github.com/jarvismorphe/jarvis-patches/issues/667)) ([3d37042](https://github.com/jarvismorphe/jarvis-patches/commit/3d3704246639da9b23840a44d2606f839e2a2f76))
+
 ## [1.0.0-dev.25](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.24...v1.0.0-dev.25) (2026-12-05)
 
 ### ✨ New Features

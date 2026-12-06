@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.25** (`dev`) · **24 patches** across **23 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.26** (`dev`) · **26 patches** across **25 apps** · back to [README](README.md)
 
 ---
 
@@ -51,6 +51,16 @@
 | Patch | Details |
 |---|---|
 | **Unlock Pro** | Unlocks local Pro features and removes free-tier render, filter, and library limits. |
+
+---
+
+## Fuji X Weekly — Film Recipes (com.fujixweekly.FujiXWeekly)
+
+**Supported versions:** `1.11.0`
+
+| Patch | Details |
+|---|---|
+| **Unlock Patron features** | Unlocks local Patron features and removes their feature gates. |
 
 ---
 
@@ -141,6 +151,16 @@
 | Patch | Details |
 |---|---|
 | **Treat AI subscription as active** | Treats the AI Assistant account subscription as active. |
+
+---
+
+## Tuta Mail: Secure Email (de.tutao.tutanota)
+
+**Supported versions:** `359.260904.0`
+
+| Patch | Details |
+|---|---|
+| **Unlock paid features** | Unlocks paid account status and locally gated plan features. |
 
 ---
 
