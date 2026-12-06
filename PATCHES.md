@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.26** (`dev`) · **26 patches** across **25 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.27** (`dev`) · **27 patches** across **26 apps** · back to [README](README.md)
 
 ---
 
@@ -41,6 +41,16 @@
 | Patch | Details |
 |---|---|
 | **Unlock premium** | Unlocks the app's premium subscriptions. |
+
+---
+
+## BitLife (com.candywriter.bitlife)
+
+**Supported versions:** `3.28.0`
+
+| Patch | Details |
+|---|---|
+| **Free in-app purchases** | Unlocks in-app purchases without charging the user. |
 
 ---
 

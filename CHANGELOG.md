@@ -1,3 +1,9 @@
+## [1.0.0-dev.27](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.26...v1.0.0-dev.27) (2026-12-06)
+
+### ✨ New Features
+
+* **patches:** add BitLife patch ([#1338](https://github.com/jarvismorphe/jarvis-patches/issues/1338)) ([c0f9c54](https://github.com/jarvismorphe/jarvis-patches/commit/c0f9c548544b33ed64698ee45cc5d413d6073164))
+
 ## [1.0.0-dev.26](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.25...v1.0.0-dev.26) (2026-12-06)
 
 ### ✨ New Features
