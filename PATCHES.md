@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.27** (`dev`) · **27 patches** across **26 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.28** (`dev`) · **28 patches** across **27 apps** · back to [README](README.md)
 
 ---
 
@@ -51,6 +51,16 @@
 | Patch | Details |
 |---|---|
 | **Free in-app purchases** | Unlocks in-app purchases without charging the user. |
+
+---
+
+## Clip Studio Paint (jp.co.celsys.clipstudiopaint.googleplay)
+
+**Supported versions:** `5.2.1`
+
+| Patch | Details |
+|---|---|
+| **Hide premium upsells** | Skips the premium trial prompt and starts a doodle-mode trial automatically. |
 
 ---
 

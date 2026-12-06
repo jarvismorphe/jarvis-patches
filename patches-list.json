@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.27",
+  "version": "1.0.0-dev.28",
   "patches": [
     {
       "name": "Allow all wallpaper versions",
@@ -127,6 +127,33 @@
           "targets": [
             {
               "version": "26.3.1.24748",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide premium upsells",
+      "description": "Skips the premium trial prompt and starts a doodle-mode trial automatically.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "jp.co.celsys.clipstudiopaint.googleplay",
+          "name": "Clip Studio Paint",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "5.2.1",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,

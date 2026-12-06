@@ -1,3 +1,9 @@
+## [1.0.0-dev.28](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.27...v1.0.0-dev.28) (2026-12-06)
+
+### ✨ New Features
+
+* **patches:** add Clip Studio Paint patch ([#1336](https://github.com/jarvismorphe/jarvis-patches/issues/1336)) ([0624cf8](https://github.com/jarvismorphe/jarvis-patches/commit/0624cf85e0904c36a77d973083d5e5df70d2e166))
+
 ## [1.0.0-dev.27](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.26...v1.0.0-dev.27) (2026-12-06)
 
 ### ✨ New Features
