@@ -18,26 +18,41 @@ If you find these patches useful, you can support development on [Buy Me a Coffe
 
 Click the button below, or manually add this repository to Morphe Manager: https://github.com/jarvismorphe/jarvis-patches
 
-<a href="https://morphe.software/add-source?github=jarvismorphe/jarvis-patches">
+<a href="https://morphe.software/add-source?github=jarvismorphe/jarvis-patches&amp;name=J.A.R.V.I.S.%20Patches">
   <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
 </a>
 
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
+> **[v1.0.0-dev.25](https://github.com/jarvismorphe/jarvis-patches/releases/tag/v1.0.0-dev.25)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**24 patches** across **23 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
-<!-- Do not modify this section by hand. The patch list is generated when release.yml creates a new release.
-     
-     This section shows one row for each app. The details of each patch are in PATCHES.md,
-     which is generated at the same time.
-
-     If you wish to manually keep this list updated then remove the PATCHES_START and PATCHES_END 
-     comment blocks entirely. -->
-
-#### A list of your patches will automatically be shown here after your first patches release is created.
-
-&nbsp;
-
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**Air Explorer**](PATCHES.md#air-explorer-commobileairexplorer) | 1 | `1.6.0` | [`com.mobile.airexplorer`](https://play.google.com/store/apps/details?id=com.mobile.airexplorer) |
+| 2 | [**All Video Downloader &amp; Ace Player**](PATCHES.md#all-video-downloader--ace-player-videoplayervideodownloaderdownloader) | 1 | `2.0.1` | [`videoplayer.videodownloader.downloader`](https://play.google.com/store/apps/details?id=videoplayer.videodownloader.downloader) |
+| 3 | [**atvTools**](PATCHES.md#atvtools-devvodik7atvtools) | 1 | `1.3.2` | [`dev.vodik7.atvtools`](https://play.google.com/store/apps/details?id=dev.vodik7.atvtools) |
+| 4 | [**Bike Indoor, Corrida, Pilates**](PATCHES.md#bike-indoor-corrida-pilates-comweflowoficialweflowapp) | 1 | `2.2.7` | [`com.weflowoficial.weflowapp`](https://play.google.com/store/apps/details?id=com.weflowoficial.weflowapp) |
+| 5 | [**Fuji Recipes**](PATCHES.md#fuji-recipes-combechirfujifilmrecipes) | 1 | `1.2.0` | [`com.bechir.fujifilmrecipes`](https://play.google.com/store/apps/details?id=com.bechir.fujifilmrecipes) |
+| 6 | [**Glassify: Widgets &amp; Themes**](PATCHES.md#glassify-widgets--themes-commahmoudzadahglassifywidgets) | 1 | `1.7.1` | [`com.mahmoudzadah.glassifywidgets`](https://play.google.com/store/apps/details?id=com.mahmoudzadah.glassifywidgets) |
+| 7 | [**My Talking Tom 2**](PATCHES.md#my-talking-tom-2-comoutfit7mytalkingtom2) | 1 | `26.3.1.24748` | [`com.outfit7.mytalkingtom2`](https://play.google.com/store/apps/details?id=com.outfit7.mytalkingtom2) |
+| 8 | [**NetWall - No VPN/ROOT Firewall**](PATCHES.md#netwall---no-vpnroot-firewall-comysyappfirewall) | 1 | `2.0.3` | [`com.ysy.app.firewall`](https://play.google.com/store/apps/details?id=com.ysy.app.firewall) |
+| 9 | [**Opera Browser**](PATCHES.md#opera-browser-comoperabrowser) | 1 | `104.3.5262.91672` | [`com.opera.browser`](https://play.google.com/store/apps/details?id=com.opera.browser) |
+| 10 | [**Readest: EPUB &amp; PDF Reader**](PATCHES.md#readest-epub--pdf-reader-combilingifyreadest) | 1 | `0.12.26` | [`com.bilingify.readest`](https://play.google.com/store/apps/details?id=com.bilingify.readest) |
+| 11 | [**Simply Guitar - Learn Guitar**](PATCHES.md#simply-guitar---learn-guitar-comjoytunessimplyguitar) | 1 | `9.7.43` | [`com.joytunes.simplyguitar`](https://play.google.com/store/apps/details?id=com.joytunes.simplyguitar) |
+| 12 | [**Stick War: Legacy**](PATCHES.md#stick-war-legacy-commaxgamesstickwarlegacy) | 1 | `2026.1.983` | [`com.maxgames.stickwarlegacy`](https://play.google.com/store/apps/details?id=com.maxgames.stickwarlegacy) |
+| 13 | [**Thunderbird: Free Your Inbox**](PATCHES.md#thunderbird-free-your-inbox-netthunderbirdandroid) | 1 | `20.0` | [`net.thunderbird.android`](https://play.google.com/store/apps/details?id=net.thunderbird.android) |
+| 14 | [**TP-Link Tapo**](PATCHES.md#tp-link-tapo-comtplinkiot) | 1 | `3.20.512` | [`com.tplink.iot`](https://play.google.com/store/apps/details?id=com.tplink.iot) |
+| 15 | [**UNO**](PATCHES.md#uno-commatteljvuno) | 2 | `1.18.7042` | [`com.matteljv.uno`](https://play.google.com/store/apps/details?id=com.matteljv.uno) |
+| 16 | [**Veicolo**](PATCHES.md#veicolo-ittalimacveicolo) | 1 | `10.0.20` | [`it.talimac.veicolo`](https://play.google.com/store/apps/details?id=it.talimac.veicolo) |
+| 17 | [**Vinted: Shop &amp; sell pre-loved**](PATCHES.md#vinted-shop--sell-pre-loved-frvinted) | 1 | `26.47.0` | [`fr.vinted`](https://play.google.com/store/apps/details?id=fr.vinted) |
+| 18 | [**Virtual Master - Android Clone**](PATCHES.md#virtual-master---android-clone-comcloneandroiddualspace) | 1 | `3.2.78` | [`com.clone.android.dual.space`](https://play.google.com/store/apps/details?id=com.clone.android.dual.space) |
+| 19 | [**VPhoneOS: Android Emulator**](PATCHES.md#vphoneos-android-emulator-comyoyosnakerush) | 1 | `5.3.2` | [`com.yoyo.snake.rush`](https://play.google.com/store/apps/details?id=com.yoyo.snake.rush) |
+| 20 | [**VSCodroid: Code Editor &amp; IDE**](PATCHES.md#vscodroid-code-editor--ide-comvscodroid) | 1 | `1.11.0` | [`com.vscodroid`](https://play.google.com/store/apps/details?id=com.vscodroid) |
+| 21 | [**Wallpaper Engine**](PATCHES.md#wallpaper-engine-iowallpaperengineweclient) | 1 | `2.1.32` | [`io.wallpaperengine.weclient`](https://play.google.com/store/apps/details?id=io.wallpaperengine.weclient) |
+| 22 | [**Widgetable: Besties &amp; Couples**](PATCHES.md#widgetable-besties--couples-comwidgetablethemeandroid) | 1 | `4.3.030` | [`com.widgetable.theme.android`](https://play.google.com/store/apps/details?id=com.widgetable.theme.android) |
+| 23 | [**WorldBox - Sandbox God Sim**](PATCHES.md#worldbox---sandbox-god-sim-commkarpenkoworldbox) | 1 | `0.22.21` | [`com.mkarpenko.worldbox`](https://play.google.com/store/apps/details?id=com.mkarpenko.worldbox) |
+<!-- PATCHES_END -->
 
 ## 📜 License
 

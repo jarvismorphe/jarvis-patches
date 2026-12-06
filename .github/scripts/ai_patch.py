@@ -1305,6 +1305,29 @@ def verify_summary() -> str:
     return f"⚠️ {detail}"
 
 
+def patched_apk_section() -> str:
+    """Markdown link to this run's patched-APK artifact, or "" when there is none."""
+    if not RUN_ID:
+        return ""
+    try:
+        data = gh_json(f"repos/{REPO}/actions/runs/{RUN_ID}/artifacts?per_page=100")
+    except Exception as error:  # noqa: BLE001 - the comment can go out without the link
+        log(f"::warning::Could not list this run's artifacts: {error}")
+        return ""
+
+    for artifact in data.get("artifacts") or []:
+        name = artifact.get("name") or ""
+        if name.endswith("-patched.apk") and not artifact.get("expired"):
+            url = f"{SERVER}/{REPO}/actions/runs/{RUN_ID}/artifacts/{artifact['id']}"
+            return (
+                "### Patched APK\n\n"
+                f"This run's already-patched APK is attached to the run: [`{name}`]({url}). "
+                "Install it to test the patch without rebuilding anything. "
+                "The artifact expires after 7 days.\n"
+            )
+    return ""
+
+
 def cmd_comment_success() -> None:
     meta = load_meta()
     number = int(meta["issue_number"])
@@ -1354,6 +1377,7 @@ def cmd_comment_success() -> None:
 """
 
     body += f"""
+{patched_apk_section()}
 ### How to test
 
 1. Download the newest `dev` pre-release `.mpp` from the [Releases page]({SERVER}/{REPO}/releases).
