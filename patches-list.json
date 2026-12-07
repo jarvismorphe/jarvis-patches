@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.36",
+  "version": "1.0.0-dev.37",
   "patches": [
     {
       "name": "Allow all wallpaper versions",
@@ -316,6 +316,33 @@
           "targets": [
             {
               "version": "104.3.5262.91672",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove ads",
+      "description": "Removes banner and rewarded video ads, including the in-game premium promotion.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.miniclip.plagueinc",
+          "name": "Plague Inc.",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.24.2",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,

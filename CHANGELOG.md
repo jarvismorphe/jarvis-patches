@@ -1,3 +1,13 @@
+## [1.0.0-dev.37](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.36...v1.0.0-dev.37) (2026-12-07)
+
+### ✨ New Features
+
+* **patches:** add Plague Inc. patch ([#807](https://github.com/jarvismorphe/jarvis-patches/issues/807)) ([1a44c96](https://github.com/jarvismorphe/jarvis-patches/commit/1a44c963dfa8513c29a99a6132fd0526405896c4))
+
+### 🐛 Bug Fixes
+
+* close request issues for apps the site already patches ([5a2cdc1](https://github.com/jarvismorphe/jarvis-patches/commit/5a2cdc16ec6d99531fc3952122955ff6cc281614))
+
 ## [1.0.0-dev.36](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.35...v1.0.0-dev.36) (2026-12-07)
 
 ### ✨ New Features

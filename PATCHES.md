@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.36** (`dev`) · **38 patches** across **35 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.37** (`dev`) · **39 patches** across **36 apps** · back to [README](README.md)
 
 ---
 
@@ -163,6 +163,16 @@
 | Patch | Details |
 |---|---|
 | **Hide promoted Pins** | Hides promoted Pins from feeds, search results, and related Pins. |
+
+---
+
+## Plague Inc. (com.miniclip.plagueinc)
+
+**Supported versions:** `1.24.2`
+
+| Patch | Details |
+|---|---|
+| **Remove ads** | Removes banner and rewarded video ads, including the in-game premium promotion. |
 
 ---
 
