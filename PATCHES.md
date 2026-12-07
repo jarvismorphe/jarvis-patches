@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.44** (`dev`) · **58 patches** across **52 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.44** (`dev`) · **59 patches** across **53 apps** · back to [README](README.md)
 
 ---
 
@@ -243,6 +243,16 @@
 | Patch | Details |
 |---|---|
 | **Remove ads** | Removes feed and fullscreen ads. |
+
+---
+
+## PineDrama - Short Dramas (com.ss.android.ttmd.video)
+
+**Supported versions:** `48.0.4`
+
+| Patch | Details |
+|---|---|
+| **Hide premium upsells** | Hides premium subscription upsells. |
 
 ---
 

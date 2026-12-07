@@ -247,6 +247,33 @@
     },
     {
       "name": "Hide premium upsells",
+      "description": "Hides premium subscription upsells.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.ss.android.ttmd.video",
+          "name": "PineDrama - Short Dramas",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "48.0.4",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide premium upsells",
       "description": "Hides premium upgrade prompts, banners, paywalls, and GoPro advertisements.",
       "default": true,
       "category": null,
