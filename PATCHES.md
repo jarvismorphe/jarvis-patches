@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.37** (`dev`) · **39 patches** across **36 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.38** (`dev`) · **40 patches** across **37 apps** · back to [README](README.md)
 
 ---
 
@@ -243,6 +243,16 @@
 | Patch | Details |
 |---|---|
 | **Treat AI subscription as active** | Treats the AI Assistant account subscription as active. |
+
+---
+
+## TradingView (com.tradingview.tradingviewapp)
+
+**Supported versions:** `1.20.79.0.1002355`
+
+| Patch | Details |
+|---|---|
+| **Hide premium upsells** | Hides premium upgrade prompts, banners, paywalls, and GoPro advertisements. |
 
 ---
 

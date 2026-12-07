@@ -1,3 +1,9 @@
+## [1.0.0-dev.38](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.37...v1.0.0-dev.38) (2026-12-07)
+
+### ✨ New Features
+
+* **patches:** add TradingView patch ([#854](https://github.com/jarvismorphe/jarvis-patches/issues/854)) ([4bee0cd](https://github.com/jarvismorphe/jarvis-patches/commit/4bee0cde9f9c4b33d49867c6e7e3815300c9c620))
+
 ## [1.0.0-dev.37](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.36...v1.0.0-dev.37) (2026-12-07)
 
 ### ✨ New Features
