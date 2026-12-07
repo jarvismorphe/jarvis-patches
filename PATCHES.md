@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.28** (`dev`) · **28 patches** across **27 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.29** (`dev`) · **29 patches** across **28 apps** · back to [README](README.md)
 
 ---
 
@@ -272,5 +272,15 @@
 | Patch | Details |
 |---|---|
 | **Remove interstitial ads** | Prevents interstitial ads from loading while preserving rewarded ads. |
+
+---
+
+## Zoom Workplace (us.zoom.videomeetings)
+
+**Supported versions:** `7.2.5.45052`
+
+| Patch | Details |
+|---|---|
+| **Hide premium upsells** | Hides premium subscription upsells. |
 
 ---

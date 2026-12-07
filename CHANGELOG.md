@@ -1,3 +1,9 @@
+## [1.0.0-dev.29](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.28...v1.0.0-dev.29) (2026-12-07)
+
+### ✨ New Features
+
+* **patches:** add Zoom Workplace patch ([#1335](https://github.com/jarvismorphe/jarvis-patches/issues/1335)) ([779fc76](https://github.com/jarvismorphe/jarvis-patches/commit/779fc763ad2219ba6afae3768368b7e30ae2f81a))
+
 ## [1.0.0-dev.28](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.27...v1.0.0-dev.28) (2026-12-06)
 
 ### ✨ New Features

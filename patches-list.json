@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.28",
+  "version": "1.0.0-dev.29",
   "patches": [
     {
       "name": "Allow all wallpaper versions",
@@ -154,6 +154,33 @@
           "targets": [
             {
               "version": "5.2.1",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide premium upsells",
+      "description": "Hides premium subscription upsells.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "us.zoom.videomeetings",
+          "name": "Zoom Workplace",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "7.2.5.45052",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
