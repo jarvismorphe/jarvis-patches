@@ -6,6 +6,16 @@ import app.morphe.patcher.patch.Compatibility
 import app.morphe.patcher.patch.SupportedAbi
 
 object Constants {
+    val COMPATIBILITY_NEOFILM = Compatibility(
+        name = "NeoFilm",
+        packageName = "com.zerodev.neofilm",
+        apkFileType = ApkFileType.APK,
+        appIconColor = 0xFF0045,
+        targets = listOf(
+            AppTarget(version = "1.7.6")
+        )
+    )
+
     val COMPATIBILITY_GLASSIFYWIDGETSTHEMES = Compatibility(
         name = "Glassify: Widgets & Themes",
         packageName = "com.mahmoudzadah.glassifywidgets",
