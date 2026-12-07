@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.35** (`dev`) · **37 patches** across **34 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.36** (`dev`) · **38 patches** across **35 apps** · back to [README](README.md)
 
 ---
 
@@ -183,6 +183,16 @@
 | Patch | Details |
 |---|---|
 | **Unlock premium and remove ads** | Unlocks premium features and ad removal by treating all local purchases as owned and bypassing PairIP protection. |
+
+---
+
+## Sensu (com.piyush.pie)
+
+**Supported versions:** `0.1.3`
+
+| Patch | Details |
+|---|---|
+| **Unlock Sensu Pro** | Unlocks Sensu Pro and all themes. |
 
 ---
 

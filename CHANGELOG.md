@@ -1,3 +1,9 @@
+## [1.0.0-dev.36](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.35...v1.0.0-dev.36) (2026-12-07)
+
+### ✨ New Features
+
+* **patches:** add Sensu patch ([#759](https://github.com/jarvismorphe/jarvis-patches/issues/759)) ([5957184](https://github.com/jarvismorphe/jarvis-patches/commit/5957184cc9280c25bc3ff0a264e11576a66e2ea5))
+
 ## [1.0.0-dev.35](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.34...v1.0.0-dev.35) (2026-12-07)
 
 ### ✨ New Features
