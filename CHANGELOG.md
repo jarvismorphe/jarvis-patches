@@ -1,3 +1,9 @@
+## [1.0.0-dev.41](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.40...v1.0.0-dev.41) (2026-12-07)
+
+### ✨ New Features
+
+* **patches:** add Video Player All Format patch ([#1174](https://github.com/jarvismorphe/jarvis-patches/issues/1174)) ([1c28b40](https://github.com/jarvismorphe/jarvis-patches/commit/1c28b40ffb3601ba8cd7fdb86d8573678b12bb1c))
+
 ## [1.0.0-dev.40](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.39...v1.0.0-dev.40) (2026-12-07)
 
 ### ✨ New Features

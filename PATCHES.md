@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.40** (`dev`) · **42 patches** across **39 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.41** (`dev`) · **43 patches** across **40 apps** · back to [README](README.md)
 
 ---
 
@@ -304,6 +304,16 @@
 | Patch | Details |
 |---|---|
 | **Remove ads and unlock Veicolo Plus** | Removes ads and unlocks local Veicolo Plus features. |
+
+---
+
+## Video Player All Format (video.player.videoplayer)
+
+**Supported versions:** `2.5.1`
+
+| Patch | Details |
+|---|---|
+| **Remove ads** | Removes banner and interstitial ads. |
 
 ---
 
