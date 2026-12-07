@@ -95,4 +95,14 @@ object Constants {
             AppTarget(version = "359.260904.0")
         )
     )
+
+    val COMPATIBILITY_GEMININOTEBOOK = Compatibility(
+        name = "Gemini Notebook",
+        packageName = "com.google.android.apps.labs.language.tailwind",
+        apkFileType = ApkFileType.APKM,
+        appIconColor = 0xFF0045,
+        targets = listOf(
+            AppTarget(version = "1.49.7.952838403.twa")
+        )
+    )
 }
