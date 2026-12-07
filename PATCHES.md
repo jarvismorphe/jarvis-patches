@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.44** (`dev`) · **47 patches** across **44 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.44** (`dev`) · **48 patches** across **45 apps** · back to [README](README.md)
 
 ---
 
@@ -163,6 +163,16 @@
 | Patch | Details |
 |---|---|
 | **Free purchases** | Makes purchases with coins, diamonds and tickets free. |
+
+---
+
+## NeoFilm (com.zerodev.neofilm)
+
+**Supported versions:** `1.7.6`
+
+| Patch | Details |
+|---|---|
+| **Unlock NeoFilm Pro** | Unlocks NeoFilm Pro features by making the subscription state always report an active Pro subscription. |
 
 ---
 

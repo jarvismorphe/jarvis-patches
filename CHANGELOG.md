@@ -3,6 +3,13 @@
 ### ✨ New Features
 
 * **patches:** add Gemini Notebook patch ([#1356](https://github.com/jarvismorphe/jarvis-patches/issues/1356)) ([b1e5ee0](https://github.com/jarvismorphe/jarvis-patches/commit/b1e5ee0d3175b684f2e41f7dbdb5044bfb54a283))
+* **patches:** add NeoFilm patch ([#1355](https://github.com/jarvismorphe/jarvis-patches/issues/1355)) ([e1c5701](https://github.com/jarvismorphe/jarvis-patches/commit/e1c5701e5cf9fdb5229406941d80be0930ca0463))
+
+## [1.0.0-dev.44](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.43...v1.0.0-dev.44) (2026-12-07)
+
+### ✨ New Features
+
+* **patches:** add Gemini Notebook patch ([#1356](https://github.com/jarvismorphe/jarvis-patches/issues/1356)) ([b1e5ee0](https://github.com/jarvismorphe/jarvis-patches/commit/b1e5ee0d3175b684f2e41f7dbdb5044bfb54a283))
 
 ## [1.0.0-dev.43](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.42...v1.0.0-dev.43) (2026-12-07)
 

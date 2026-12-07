@@ -759,6 +759,33 @@
       "options": []
     },
     {
+      "name": "Unlock NeoFilm Pro",
+      "description": "Unlocks NeoFilm Pro features by making the subscription state always report an active Pro subscription.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.zerodev.neofilm",
+          "name": "NeoFilm",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.7.6",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Unlock Patron features",
       "description": "Unlocks local Patron features and removes their feature gates.",
       "default": true,
