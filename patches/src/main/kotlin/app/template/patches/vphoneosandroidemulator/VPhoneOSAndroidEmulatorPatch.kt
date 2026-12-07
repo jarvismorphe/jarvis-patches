@@ -7,7 +7,7 @@ import app.template.patches.shared.Constants.COMPATIBILITY_VPHONEOSANDROIDEMULAT
 @Suppress("unused")
 val vPhoneOSAndroidEmulatorPatch = patch(
     name = "Unlock VIP features",
-    description = "Unlocks VIP features and removes the VIP expiration check.",
+    description = "Unlocks all local VIP-gated features.",
     default = true
 ) {
     compatibleWith(COMPATIBILITY_VPHONEOSANDROIDEMULATOR)
