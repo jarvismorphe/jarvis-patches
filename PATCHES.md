@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.33** (`dev`) · **34 patches** across **32 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.34** (`dev`) · **36 patches** across **33 apps** · back to [README](README.md)
 
 ---
 
@@ -112,6 +112,17 @@
 |---|---|
 | **Remove ads** | Removes AppLovin and AdMob advertisements. |
 | **Unlock Pro** | Unlocks Pro and in-app purchased features and bypasses the PairIP license check. |
+
+---
+
+## Masterstrap (com.masterstrap.app)
+
+**Supported versions:** `1.4.2`
+
+| Patch | Details |
+|---|---|
+| **Remove ads** | Blocks interstitial, app-open, and rewarded ads. |
+| **Unlock premium** | Bypasses PairIP license checks and unlocks Plus and Max plan features. |
 
 ---
 

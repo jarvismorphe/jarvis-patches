@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.33",
+  "version": "1.0.0-dev.34",
   "patches": [
     {
       "name": "Allow all wallpaper versions",
@@ -235,6 +235,33 @@
           "targets": [
             {
               "version": "3.0.7",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove ads",
+      "description": "Blocks interstitial, app-open, and rewarded ads.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.masterstrap.app",
+          "name": "Masterstrap",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.4.2",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -748,6 +775,33 @@
           "targets": [
             {
               "version": "1.7.1",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium",
+      "description": "Bypasses PairIP license checks and unlocks Plus and Max plan features.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.masterstrap.app",
+          "name": "Masterstrap",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.4.2",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,

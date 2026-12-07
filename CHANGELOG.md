@@ -1,3 +1,9 @@
+## [1.0.0-dev.34](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.33...v1.0.0-dev.34) (2026-12-07)
+
+### ✨ New Features
+
+* **patches:** add Masterstrap patch ([#666](https://github.com/jarvismorphe/jarvis-patches/issues/666)) ([95f25d6](https://github.com/jarvismorphe/jarvis-patches/commit/95f25d644f62d4949c9f4eb1f5042a68b5b6ff04))
+
 ## [1.0.0-dev.33](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.32...v1.0.0-dev.33) (2026-12-07)
 
 ### ✨ New Features
