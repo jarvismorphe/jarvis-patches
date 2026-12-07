@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.44** (`dev`) · **59 patches** across **53 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.44** (`dev`) · **60 patches** across **54 apps** · back to [README](README.md)
 
 ---
 
@@ -101,6 +101,16 @@
 | Patch | Details |
 |---|---|
 | **Hide premium upsells** | Skips the premium trial prompt and starts a doodle-mode trial automatically. |
+
+---
+
+## Elevate - Brain Training Games (com.wonder)
+
+**Supported versions:** `5.257.0`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium and remove ads** | Treats the account as a lifetime subscriber, unlocking local premium features and removing ads. |
 
 ---
 

@@ -1494,6 +1494,33 @@
     },
     {
       "name": "Unlock premium and remove ads",
+      "description": "Treats the account as a lifetime subscriber, unlocking local premium features and removing ads.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.wonder",
+          "name": "Elevate - Brain Training Games",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "5.257.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium and remove ads",
       "description": "Unlocks premium features and ad removal by treating all local purchases as owned and bypassing PairIP protection.",
       "default": true,
       "category": null,
