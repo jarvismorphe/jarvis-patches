@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-07T16:32:45",
-  "description": "## [1.0.0-dev.31](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.30...v1.0.0-dev.31) (2026-12-07)\n\n### ✨ New Features\n\n* **patches:** add Vigloo - Premier Short Dramas patch ([#652](https://github.com/jarvismorphe/jarvis-patches/issues/652)) ([8e473d5](https://github.com/jarvismorphe/jarvis-patches/commit/8e473d5bf5faf470447cfdfbcc04e5af37dcd9cb))",
-  "download_url": "https://github.com/jarvismorphe/jarvis-patches/releases/download/v1.0.0-dev.31/patches-1.0.0-dev.31.mpp",
+  "created_at": "2026-12-07T16:50:48",
+  "description": "## [1.0.0-dev.32](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.31...v1.0.0-dev.32) (2026-12-07)\n\n### ✨ New Features\n\n* **patches:** add Bleach Bypass patch ([#664](https://github.com/jarvismorphe/jarvis-patches/issues/664)) ([7c5ca2d](https://github.com/jarvismorphe/jarvis-patches/commit/7c5ca2d6286ea5319560d9267653c8a6dc6c79c0))",
+  "download_url": "https://github.com/jarvismorphe/jarvis-patches/releases/download/v1.0.0-dev.32/patches-1.0.0-dev.32.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.31",
+  "version": "1.0.0-dev.32",
   "public_key": "aby5XQ8q/25i5V8CepBJBrw5B3/OT0VVB7Pf6O20w0g="
 }
