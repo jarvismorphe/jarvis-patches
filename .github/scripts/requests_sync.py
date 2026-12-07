@@ -15,13 +15,18 @@ which requests carry a paid bounty (`paid`), and whose patch solved a request
 issue for any of those is closed with the board's reason, and bounties get the
 `bounty` label.
 
+The site's patch catalogue (`/data/apps.json`) lists the packages it already patches. A
+request for one of those packages is settled too: a tracked issue is closed with a link to
+the app and no new issue is opened, even when the request asks for a different patch. This
+repo tracks one request per app, and the site already covers the package.
+
 The feed also publishes completion events as `request-N-done` ("Has patches now: App"):
 they close the tracked issue in the same way a solved request does, which matters
 because the API can keep such a request at `status: open` long after it was patched.
 The API's `doneAt` carries the same signal without the feed, so it closes the issue too.
 
-New issues only cover requests the site itself shows: app requests need 5 votes (10
-when paid) and an app the patch catalogue does not already cover, patch requests need
+New issues only cover requests the site itself shows: the package must not already be
+in the patch catalogue, app requests need 5 votes (10 when paid), patch requests need
 3 votes and must not be one the site already considers answered (a patch that covers
 that category, or a `latest-version` request for an app whose version is unknown or
 was updated in the last 90 days). Tracked issues keep updating whatever their votes do.
@@ -61,7 +66,8 @@ from pathlib import Path
 
 FEED_URL = "https://morphe-patches.software/requests.xml"
 API_URL = "https://morphe-patches.software/api/requests"
-CATALOG_URL = "https://morphe-patches.software/data/apps.json"
+SITE_URL = "https://morphe-patches.software"
+CATALOG_URL = f"{SITE_URL}/data/apps.json"
 LABEL = "request-feed"
 BOUNTY_LABEL = "bounty"
 # Closing a mirrored issue with this label retires the request: no new issue is opened for it.
@@ -469,6 +475,11 @@ def solved_by_entries(value: object) -> list[dict]:
     return entries
 
 
+def app_page(package: str) -> str:
+    """The site's app tab, opened on one package."""
+    return f"{SITE_URL}/?app={urllib.parse.quote(package, safe='')}#apps"
+
+
 def patch_catalogue() -> dict[str, dict]:
     """The site's patched apps, from its /data/apps.json catalogue, keyed by package."""
     try:
@@ -523,9 +534,10 @@ def site_visible(item: dict, catalogue: dict[str, dict]) -> bool:
     """True when the board would list this request for a visitor.
 
     The site's apps tab hides requests under the vote floor and any app the catalogue
-    already patches; its patches tab applies the vote floor and its category rules, but
-    not the app check, because adding a patch to an app that already has one is exactly
-    what those requests ask for.
+    already patches; its patches tab applies the vote floor and its category rules. This
+    function mirrors those thresholds only: the catalogue check for both kinds lives in
+    `board_resolution`, so a request for a package the site already patches never becomes
+    an issue here, even when it asks for a different patch.
     """
     if item.get("kind") == "patch":
         return (
@@ -843,8 +855,12 @@ def close_issue(number: int, comment: str) -> None:
     log(f"  closed: #{number}")
 
 
-def board_resolution(item: dict, rejection: dict | None) -> tuple[str, str] | None:
-    """Return (log reason, closing comment) when the board considers the request settled."""
+def board_resolution(
+    item: dict,
+    rejection: dict | None,
+    catalogue: dict[str, dict],
+) -> tuple[str, str] | None:
+    """Return (log reason, closing comment) when the board or catalogue settles it."""
     app, package = item["app"], item["package"]
     if rejection:
         reason = str(rejection.get("reason") or "rejected")
@@ -855,6 +871,30 @@ def board_resolution(item: dict, rejection: dict | None) -> tuple[str, str] | No
             f"(`{package}`) because {why}.\n\n"
             "Reopen the issue if the board's decision changes.",
         )
+    # The catalogue is the site's list of patched apps, so a package on it is covered
+    # whatever the request asked for: this repo tracks one request per app.
+    info = catalogue.get(package)
+    if info:
+        name = str(info.get("n") or info.get("name") or app).strip() or app
+        titles = [
+            str(title).strip() for title in info.get("p") or [] if str(title).strip()
+        ]
+        what = f"{len(titles)} patches" if len(titles) > 1 else "a patch"
+        details = ""
+        if titles:
+            details = "\n\nPatches include:\n" + "\n".join(
+                f"- {title}" for title in titles[:8]
+            )
+        return (
+            "the site already patches this package",
+            f"Closing automatically: morphe-patches.software already publishes {what} for "
+            f"**{name}** (`{package}`).{details}\n\n"
+            f"See the app: {app_page(package)}\n\n"
+            "This repository tracks one request per app, so a request for a package the "
+            "site already patches is a duplicate here. Reopen the issue if none of the "
+            "existing patches does what you asked for.",
+        )
+
     solved = item.get("solved_by") or []
     if solved:
         return (
@@ -987,8 +1027,9 @@ def main() -> None:
         "--close-exists",
         action="store_true",
         help=(
-            "Close tracked issues the board has settled: app rejected (closed), "
-            "solved (solvedBy) or already patched (status=exists)."
+            "Close tracked issues the board or the patch catalogue has settled: app "
+            "rejected (closed), solved (solvedBy), already patched (status=exists) or "
+            "a package the site's catalogue already patches."
         ),
     )
     parser.add_argument(
@@ -1208,7 +1249,7 @@ def main() -> None:
             issue = by_guid.get(guid)
             if issue is None or issue.get("state") == "CLOSED":
                 continue
-            resolution = board_resolution(item, rejected.get(item["package"]))
+            resolution = board_resolution(item, rejected.get(item["package"]), catalogue)
             if resolution is None:
                 continue
             if issue.get("locked"):
@@ -1301,7 +1342,7 @@ def main() -> None:
     new_items = untracked_feed + untracked_api
 
     for item in new_items:
-        resolution = board_resolution(item, rejected.get(item["package"]))
+        resolution = board_resolution(item, rejected.get(item["package"]), catalogue)
         if resolution is not None:
             log(f"skip {item['guid']}: {resolution[0]}")
             skipped_resolved += 1
@@ -1343,7 +1384,7 @@ def main() -> None:
 
     log(
         f"Done: {created} created, {updated} updated, {unchanged} unchanged, "
-        f"{closed_by_board} closed by the board, {labelled} relabelled for bounties, "
+        f"{closed_by_board} closed as settled, {labelled} relabelled for bounties, "
         f"{skipped_resolved} settled requests skipped, "
         f"{skipped_hidden} below the site's thresholds, "
         f"{merged_into_existing} merged into an open issue, "
