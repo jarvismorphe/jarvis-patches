@@ -1,3 +1,33 @@
+## [1.0.0-dev.36](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.35...v1.0.0-dev.36) (2026-12-07)
+
+### ✨ New Features
+
+* **patches:** add Sensu patch ([#759](https://github.com/jarvismorphe/jarvis-patches/issues/759)) ([5957184](https://github.com/jarvismorphe/jarvis-patches/commit/5957184cc9280c25bc3ff0a264e11576a66e2ea5))
+
+## [1.0.0-dev.35](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.34...v1.0.0-dev.35) (2026-12-07)
+
+### ✨ New Features
+
+* **patches:** add Pinterest patch ([#758](https://github.com/jarvismorphe/jarvis-patches/issues/758)) ([b14fd81](https://github.com/jarvismorphe/jarvis-patches/commit/b14fd81b888708c1b00486067cc331e95926ceab))
+
+## [1.0.0-dev.34](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.33...v1.0.0-dev.34) (2026-12-07)
+
+### ✨ New Features
+
+* **patches:** add Masterstrap patch ([#666](https://github.com/jarvismorphe/jarvis-patches/issues/666)) ([95f25d6](https://github.com/jarvismorphe/jarvis-patches/commit/95f25d644f62d4949c9f4eb1f5042a68b5b6ff04))
+
+## [1.0.0-dev.33](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.32...v1.0.0-dev.33) (2026-12-07)
+
+### ✨ New Features
+
+* **patches:** add Score! Hero patch ([#665](https://github.com/jarvismorphe/jarvis-patches/issues/665)) ([7613a5e](https://github.com/jarvismorphe/jarvis-patches/commit/7613a5ee3cddf4eb1fc6302dc0d654c7d3c96bfc))
+
+## [1.0.0-dev.32](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.31...v1.0.0-dev.32) (2026-12-07)
+
+### ✨ New Features
+
+* **patches:** add Bleach Bypass patch ([#664](https://github.com/jarvismorphe/jarvis-patches/issues/664)) ([7c5ca2d](https://github.com/jarvismorphe/jarvis-patches/commit/7c5ca2d6286ea5319560d9267653c8a6dc6c79c0))
+
 ## [1.0.0-dev.31](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.30...v1.0.0-dev.31) (2026-12-07)
 
 ### ✨ New Features

@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.31** (`dev`) · **32 patches** across **30 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.36** (`dev`) · **38 patches** across **35 apps** · back to [README](README.md)
 
 ---
 
@@ -51,6 +51,16 @@
 | Patch | Details |
 |---|---|
 | **Free in-app purchases** | Unlocks in-app purchases without charging the user. |
+
+---
+
+## Bleach Bypass (com.bleachbypass.app)
+
+**Supported versions:** `1.26`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium** | Bypasses the PairIP license check and unlocks local premium effects, presets, and settings. |
 
 ---
 
@@ -105,6 +115,17 @@
 
 ---
 
+## Masterstrap (com.masterstrap.app)
+
+**Supported versions:** `1.4.2`
+
+| Patch | Details |
+|---|---|
+| **Remove ads** | Blocks interstitial, app-open, and rewarded ads. |
+| **Unlock premium** | Bypasses PairIP license checks and unlocks Plus and Max plan features. |
+
+---
+
 ## My Talking Tom 2 (com.outfit7.mytalkingtom2)
 
 **Supported versions:** `26.3.1.24748`
@@ -135,6 +156,16 @@
 
 ---
 
+## Pinterest (com.pinterest)
+
+**Supported versions:** `14.37.0`
+
+| Patch | Details |
+|---|---|
+| **Hide promoted Pins** | Hides promoted Pins from feeds, search results, and related Pins. |
+
+---
+
 ## Readest: EPUB & PDF Reader (com.bilingify.readest)
 
 **Supported versions:** `0.12.26`
@@ -142,6 +173,26 @@
 | Patch | Details |
 |---|---|
 | **Unlock premium features** | Unlocks Readest's client-side premium features by enabling self-hosted mode. |
+
+---
+
+## Score! Hero (com.firsttouchgames.story)
+
+**Supported versions:** `4.300`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium and remove ads** | Unlocks premium features and ad removal by treating all local purchases as owned and bypassing PairIP protection. |
+
+---
+
+## Sensu (com.piyush.pie)
+
+**Supported versions:** `0.1.3`
+
+| Patch | Details |
+|---|---|
+| **Unlock Sensu Pro** | Unlocks Sensu Pro and all themes. |
 
 ---
 
