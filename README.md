@@ -25,7 +25,7 @@ Click the button below, or manually add this repository to Morphe Manager: https
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.0.0-dev.44](https://github.com/jarvismorphe/jarvis-patches/releases/tag/v1.0.0-dev.44)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**50 patches** across **47 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.0.0-dev.44](https://github.com/jarvismorphe/jarvis-patches/releases/tag/v1.0.0-dev.44)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**51 patches** across **47 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
@@ -69,7 +69,7 @@ Click the button below, or manually add this repository to Morphe Manager: https
 | 38 | [**Vigloo - Premier Short Dramas**](PATCHES.md#vigloo---premier-short-dramas-comvigloo) | 1 | `1.7.81` | [`com.vigloo`](https://play.google.com/store/apps/details?id=com.vigloo) |
 | 39 | [**Vinted: Shop &amp; sell pre-loved**](PATCHES.md#vinted-shop--sell-pre-loved-frvinted) | 1 | `26.47.0` | [`fr.vinted`](https://play.google.com/store/apps/details?id=fr.vinted) |
 | 40 | [**Virtual Master - Android Clone**](PATCHES.md#virtual-master---android-clone-comcloneandroiddualspace) | 1 | `3.2.78` | [`com.clone.android.dual.space`](https://play.google.com/store/apps/details?id=com.clone.android.dual.space) |
-| 41 | [**VPhoneOS: Android Emulator**](PATCHES.md#vphoneos-android-emulator-comyoyosnakerush) | 1 | `5.3.2` | [`com.yoyo.snake.rush`](https://play.google.com/store/apps/details?id=com.yoyo.snake.rush) |
+| 41 | [**VPhoneOS: Android Emulator**](PATCHES.md#vphoneos-android-emulator-comyoyosnakerush) | 2 | `5.3.2` | [`com.yoyo.snake.rush`](https://play.google.com/store/apps/details?id=com.yoyo.snake.rush) |
 | 42 | [**VSCodroid: Code Editor &amp; IDE**](PATCHES.md#vscodroid-code-editor--ide-comvscodroid) | 1 | `1.11.0` | [`com.vscodroid`](https://play.google.com/store/apps/details?id=com.vscodroid) |
 | 43 | [**Wallpaper Engine**](PATCHES.md#wallpaper-engine-iowallpaperengineweclient) | 1 | `2.1.32` | [`io.wallpaperengine.weclient`](https://play.google.com/store/apps/details?id=io.wallpaperengine.weclient) |
 | 44 | [**Widgetable: Besties &amp; Couples**](PATCHES.md#widgetable-besties--couples-comwidgetablethemeandroid) | 1 | `4.3.030` | [`com.widgetable.theme.android`](https://play.google.com/store/apps/details?id=com.widgetable.theme.android) |

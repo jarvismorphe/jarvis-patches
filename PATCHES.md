@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.44** (`dev`) · **50 patches** across **47 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.44** (`dev`) · **51 patches** across **47 apps** · back to [README](README.md)
 
 ---
 
@@ -413,7 +413,8 @@
 
 | Patch | Details |
 |---|---|
-| **Unlock VIP features** | Unlocks VIP features and removes the VIP expiration check. |
+| **Remove ads** | Stops the app's launcher, splash, native, interstitial and rewarded ads. |
+| **Unlock VIP features** | Unlocks all local VIP-gated features. |
 
 ---
 
