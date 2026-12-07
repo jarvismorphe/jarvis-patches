@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.44** (`dev`) · **56 patches** across **50 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.44** (`dev`) · **57 patches** across **51 apps** · back to [README](README.md)
 
 ---
 
@@ -101,6 +101,16 @@
 | Patch | Details |
 |---|---|
 | **Hide premium upsells** | Skips the premium trial prompt and starts a doodle-mode trial automatically. |
+
+---
+
+## Frameo: Share to photo frames (net.frameo.app)
+
+**Supported versions:** `1.37.17`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium** | Unlocks locally gated premium features. |
 
 ---
 

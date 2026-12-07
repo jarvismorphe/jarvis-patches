@@ -1278,6 +1278,33 @@
     },
     {
       "name": "Unlock premium",
+      "description": "Unlocks locally gated premium features.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "net.frameo.app",
+          "name": "Frameo: Share to photo frames",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.37.17",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium",
       "description": "Unlocks premium features and bypasses the app's PairIP license check.",
       "default": true,
       "category": null,
