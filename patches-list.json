@@ -651,6 +651,33 @@
       "options": []
     },
     {
+      "name": "Remove ads and unlock Zeta Pass Pro",
+      "description": "Removes interstitial and rewarded ads and unlocks locally gated Zeta Pass Pro features.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.scatterlab.messenger",
+          "name": "zeta: AI Chat, Story, Play",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "3.53.23",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Remove ads and unlock membership",
       "description": "Removes app ads, bypasses the PairIP license check, and unlocks local membership benefits.",
       "default": true,

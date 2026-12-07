@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.44** (`dev`) · **48 patches** across **45 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.44** (`dev`) · **49 patches** across **46 apps** · back to [README](README.md)
 
 ---
 
@@ -444,6 +444,16 @@
 | Patch | Details |
 |---|---|
 | **Remove interstitial ads** | Prevents interstitial ads from loading while preserving rewarded ads. |
+
+---
+
+## zeta: AI Chat, Story, Play (com.scatterlab.messenger)
+
+**Supported versions:** `3.53.23`
+
+| Patch | Details |
+|---|---|
+| **Remove ads and unlock Zeta Pass Pro** | Removes interstitial and rewarded ads and unlocks locally gated Zeta Pass Pro features. |
 
 ---
 

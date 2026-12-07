@@ -25,7 +25,7 @@ Click the button below, or manually add this repository to Morphe Manager: https
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.0.0-dev.44](https://github.com/jarvismorphe/jarvis-patches/releases/tag/v1.0.0-dev.44)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**48 patches** across **45 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.0.0-dev.44](https://github.com/jarvismorphe/jarvis-patches/releases/tag/v1.0.0-dev.44)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**49 patches** across **46 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
@@ -73,7 +73,8 @@ Click the button below, or manually add this repository to Morphe Manager: https
 | 42 | [**Wallpaper Engine**](PATCHES.md#wallpaper-engine-iowallpaperengineweclient) | 1 | `2.1.32` | [`io.wallpaperengine.weclient`](https://play.google.com/store/apps/details?id=io.wallpaperengine.weclient) |
 | 43 | [**Widgetable: Besties &amp; Couples**](PATCHES.md#widgetable-besties--couples-comwidgetablethemeandroid) | 1 | `4.3.030` | [`com.widgetable.theme.android`](https://play.google.com/store/apps/details?id=com.widgetable.theme.android) |
 | 44 | [**WorldBox - Sandbox God Sim**](PATCHES.md#worldbox---sandbox-god-sim-commkarpenkoworldbox) | 1 | `0.22.21` | [`com.mkarpenko.worldbox`](https://play.google.com/store/apps/details?id=com.mkarpenko.worldbox) |
-| 45 | [**Zoom Workplace**](PATCHES.md#zoom-workplace-uszoomvideomeetings) | 1 | `7.2.5.45052` | [`us.zoom.videomeetings`](https://play.google.com/store/apps/details?id=us.zoom.videomeetings) |
+| 45 | [**zeta: AI Chat, Story, Play**](PATCHES.md#zeta-ai-chat-story-play-comscatterlabmessenger) | 1 | `3.53.23` | [`com.scatterlab.messenger`](https://play.google.com/store/apps/details?id=com.scatterlab.messenger) |
+| 46 | [**Zoom Workplace**](PATCHES.md#zoom-workplace-uszoomvideomeetings) | 1 | `7.2.5.45052` | [`us.zoom.videomeetings`](https://play.google.com/store/apps/details?id=us.zoom.videomeetings) |
 <!-- PATCHES_END -->
 
 ## 📜 License
