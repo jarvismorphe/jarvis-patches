@@ -409,6 +409,38 @@
     },
     {
       "name": "Remove ads",
+      "description": "Stops banners, interstitials, rewarded videos, and other ads from loading or showing.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.miniclip.eightballpool",
+          "name": "8 Ball Pool",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "56.36.2",
+              "versionCodes": {
+                "ARM64_V8A": 4098,
+                "ARMEABI_V7A": 4098,
+                "X86_64": 4098,
+                "X86": 4098
+              },
+              "isExperimental": false,
+              "minSdk": 23,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove ads",
       "description": "Removes AppLovin and AdMob advertisements.",
       "default": true,
       "category": null,

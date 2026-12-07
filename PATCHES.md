@@ -1,6 +1,16 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.44** (`dev`) · **51 patches** across **47 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.44** (`dev`) · **52 patches** across **48 apps** · back to [README](README.md)
+
+---
+
+## 8 Ball Pool (com.miniclip.eightballpool)
+
+**Supported versions:** `56.36.2`
+
+| Patch | Details |
+|---|---|
+| **Remove ads** | Stops banners, interstitials, rewarded videos, and other ads from loading or showing. |
 
 ---
 
