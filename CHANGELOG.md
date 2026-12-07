@@ -1,3 +1,9 @@
+## [1.0.0-dev.35](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.34...v1.0.0-dev.35) (2026-12-07)
+
+### ✨ New Features
+
+* **patches:** add Pinterest patch ([#758](https://github.com/jarvismorphe/jarvis-patches/issues/758)) ([b14fd81](https://github.com/jarvismorphe/jarvis-patches/commit/b14fd81b888708c1b00486067cc331e95926ceab))
+
 ## [1.0.0-dev.34](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.33...v1.0.0-dev.34) (2026-12-07)
 
 ### ✨ New Features

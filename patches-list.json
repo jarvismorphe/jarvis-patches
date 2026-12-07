@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.34",
+  "version": "1.0.0-dev.35",
   "patches": [
     {
       "name": "Allow all wallpaper versions",
@@ -181,6 +181,33 @@
           "targets": [
             {
               "version": "7.2.5.45052",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide promoted Pins",
+      "description": "Hides promoted Pins from feeds, search results, and related Pins.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.pinterest",
+          "name": "Pinterest",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "14.37.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,

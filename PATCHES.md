@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.34** (`dev`) · **36 patches** across **33 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.35** (`dev`) · **37 patches** across **34 apps** · back to [README](README.md)
 
 ---
 
@@ -153,6 +153,16 @@
 | Patch | Details |
 |---|---|
 | **Remove ads** | Removes feed and fullscreen ads. |
+
+---
+
+## Pinterest (com.pinterest)
+
+**Supported versions:** `14.37.0`
+
+| Patch | Details |
+|---|---|
+| **Hide promoted Pins** | Hides promoted Pins from feeds, search results, and related Pins. |
 
 ---
 
