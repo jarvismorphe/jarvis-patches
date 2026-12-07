@@ -576,6 +576,33 @@
     },
     {
       "name": "Remove ads",
+      "description": "Removes banner, interstitial, audio, and preroll ads.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "tunein.player",
+          "name": "TuneIn Radio: Music & Sports",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "35.2",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove ads",
       "description": "Prevents banner, interstitial, and fallback ads from being shown.",
       "default": true,
       "category": null,
@@ -888,6 +915,33 @@
           "targets": [
             {
               "version": "1.11.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Premium",
+      "description": "Unlocks locally available TuneIn Premium features.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "tunein.player",
+          "name": "TuneIn Radio: Music & Sports",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "35.2",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,

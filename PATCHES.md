@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.44** (`dev`) · **52 patches** across **48 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.44** (`dev`) · **54 patches** across **49 apps** · back to [README](README.md)
 
 ---
 
@@ -343,6 +343,17 @@
 | Patch | Details |
 |---|---|
 | **Hide premium upsells** | Hides premium upgrade prompts, banners, paywalls, and GoPro advertisements. |
+
+---
+
+## TuneIn Radio: Music & Sports (tunein.player)
+
+**Supported versions:** `35.2`
+
+| Patch | Details |
+|---|---|
+| **Remove ads** | Removes banner, interstitial, audio, and preroll ads. |
+| **Unlock Premium** | Unlocks locally available TuneIn Premium features. |
 
 ---
 
