@@ -1,3 +1,10 @@
+## [1.0.0-dev.43](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.42...v1.0.0-dev.43) (2026-12-07)
+
+### ✨ New Features
+
+* **patches:** add PKP INTERCITY - Kupuj bilety patch ([#1359](https://github.com/jarvismorphe/jarvis-patches/issues/1359)) ([24681a4](https://github.com/jarvismorphe/jarvis-patches/commit/24681a4c4a22aaf182f2029b7197f0026b899987))
+* **patches:** add POLREGIO - bilety kolejowe patch ([#1358](https://github.com/jarvismorphe/jarvis-patches/issues/1358)) ([b7b20d4](https://github.com/jarvismorphe/jarvis-patches/commit/b7b20d4d3b9a3de5bcedab8766855ef901b02ab6))
+
 ## [1.0.0-dev.42](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.41...v1.0.0-dev.42) (2026-12-07)
 
 ### ✨ New Features

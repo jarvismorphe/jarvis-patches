@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.42",
+  "version": "1.0.0-dev.43",
   "patches": [
     {
       "name": "Allow all wallpaper versions",
@@ -19,6 +19,33 @@
           "targets": [
             {
               "version": "2.1.32",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Allow screenshots",
+      "description": "Allows screenshots and screen recording by blocking the app's secure-window flag.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "pkp.ic.eicmobile",
+          "name": "PKP INTERCITY - Kupuj bilety",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "3.11.10",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -289,6 +316,33 @@
           "targets": [
             {
               "version": "4.87.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "No ads or paid tiers",
+      "description": "Keeps the app unchanged because this build contains no in-app billing, entitlement gates, or ad-network SDK.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "pl.polregio",
+          "name": "POLREGIO - bilety kolejowe",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.0.0.8",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,

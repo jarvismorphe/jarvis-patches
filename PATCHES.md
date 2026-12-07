@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.42** (`dev`) · **44 patches** across **41 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.43** (`dev`) · **46 patches** across **43 apps** · back to [README](README.md)
 
 ---
 
@@ -196,6 +196,16 @@
 
 ---
 
+## PKP INTERCITY - Kupuj bilety (pkp.ic.eicmobile)
+
+**Supported versions:** `3.11.10`
+
+| Patch | Details |
+|---|---|
+| **Allow screenshots** | Allows screenshots and screen recording by blocking the app's secure-window flag. |
+
+---
+
 ## Plague Inc. (com.miniclip.plagueinc)
 
 **Supported versions:** `1.24.2`
@@ -203,6 +213,16 @@
 | Patch | Details |
 |---|---|
 | **Remove ads** | Removes banner and rewarded video ads, including the in-game premium promotion. |
+
+---
+
+## POLREGIO - bilety kolejowe (pl.polregio)
+
+**Supported versions:** `2.0.0.8`
+
+| Patch | Details |
+|---|---|
+| **No ads or paid tiers** | Keeps the app unchanged because this build contains no in-app billing, entitlement gates, or ad-network SDK. |
 
 ---
 
