@@ -1,3 +1,9 @@
+## [1.0.0-dev.32](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.31...v1.0.0-dev.32) (2026-12-07)
+
+### ✨ New Features
+
+* **patches:** add Bleach Bypass patch ([#664](https://github.com/jarvismorphe/jarvis-patches/issues/664)) ([7c5ca2d](https://github.com/jarvismorphe/jarvis-patches/commit/7c5ca2d6286ea5319560d9267653c8a6dc6c79c0))
+
 ## [1.0.0-dev.31](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.30...v1.0.0-dev.31) (2026-12-07)
 
 ### ✨ New Features

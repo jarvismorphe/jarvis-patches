@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.31** (`dev`) · **32 patches** across **30 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.32** (`dev`) · **33 patches** across **31 apps** · back to [README](README.md)
 
 ---
 
@@ -51,6 +51,16 @@
 | Patch | Details |
 |---|---|
 | **Free in-app purchases** | Unlocks in-app purchases without charging the user. |
+
+---
+
+## Bleach Bypass (com.bleachbypass.app)
+
+**Supported versions:** `1.26`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium** | Bypasses the PairIP license check and unlocks local premium effects, presets, and settings. |
 
 ---
 
