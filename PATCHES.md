@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.44** (`dev`) · **49 patches** across **46 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.44** (`dev`) · **50 patches** across **47 apps** · back to [README](README.md)
 
 ---
 
@@ -21,6 +21,16 @@
 | Patch | Details |
 |---|---|
 | **Disable app-open ads** | Disables full-screen ads shown when opening or returning to the app. |
+
+---
+
+## Aloha Browser - Private VPN (com.aloha.browser)
+
+**Supported versions:** `7.11.2`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium** | Unlocks locally gated Premium and VPN features by treating the device as having an active subscription. |
 
 ---
 

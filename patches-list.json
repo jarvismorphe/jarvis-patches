@@ -1030,6 +1030,33 @@
     },
     {
       "name": "Unlock premium",
+      "description": "Unlocks locally gated Premium and VPN features by treating the device as having an active subscription.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.aloha.browser",
+          "name": "Aloha Browser - Private VPN",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "7.11.2",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium",
       "description": "Unlocks premium features and removes ads.",
       "default": true,
       "category": null,
