@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.30** (`dev`) · **31 patches** across **29 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.31** (`dev`) · **32 patches** across **30 apps** · back to [README](README.md)
 
 ---
 
@@ -213,6 +213,16 @@
 | Patch | Details |
 |---|---|
 | **Remove ads and unlock Veicolo Plus** | Removes ads and unlocks local Veicolo Plus features. |
+
+---
+
+## Vigloo - Premier Short Dramas (com.vigloo)
+
+**Supported versions:** `1.7.81`
+
+| Patch | Details |
+|---|---|
+| **Remove ads and unlock membership** | Removes app ads, bypasses the PairIP license check, and unlocks local membership benefits. |
 
 ---
 
