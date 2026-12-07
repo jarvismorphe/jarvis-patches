@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-07T17:44:18",
-  "description": "## [1.0.0-dev.36](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.35...v1.0.0-dev.36) (2026-12-07)\n\n### ✨ New Features\n\n* **patches:** add Sensu patch ([#759](https://github.com/jarvismorphe/jarvis-patches/issues/759)) ([5957184](https://github.com/jarvismorphe/jarvis-patches/commit/5957184cc9280c25bc3ff0a264e11576a66e2ea5))",
-  "download_url": "https://github.com/jarvismorphe/jarvis-patches/releases/download/v1.0.0-dev.36/patches-1.0.0-dev.36.mpp",
+  "created_at": "2026-12-07T17:56:37",
+  "description": "## [1.0.0-dev.37](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.36...v1.0.0-dev.37) (2026-12-07)\n\n### ✨ New Features\n\n* **patches:** add Plague Inc. patch ([#807](https://github.com/jarvismorphe/jarvis-patches/issues/807)) ([1a44c96](https://github.com/jarvismorphe/jarvis-patches/commit/1a44c963dfa8513c29a99a6132fd0526405896c4))\n\n### 🐛 Bug Fixes\n\n* close request issues for apps the site already patches ([5a2cdc1](https://github.com/jarvismorphe/jarvis-patches/commit/5a2cdc16ec6d99531fc3952122955ff6cc281614))",
+  "download_url": "https://github.com/jarvismorphe/jarvis-patches/releases/download/v1.0.0-dev.37/patches-1.0.0-dev.37.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.36",
+  "version": "1.0.0-dev.37",
   "public_key": "aby5XQ8q/25i5V8CepBJBrw5B3/OT0VVB7Pf6O20w0g="
 }
