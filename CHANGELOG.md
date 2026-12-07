@@ -1,3 +1,9 @@
+## [1.0.0-dev.30](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.29...v1.0.0-dev.30) (2026-12-07)
+
+### ✨ New Features
+
+* **patches:** add JKUpdates Jobs, JK News, Mocks patch ([#651](https://github.com/jarvismorphe/jarvis-patches/issues/651)) ([3e1ead0](https://github.com/jarvismorphe/jarvis-patches/commit/3e1ead0a7bb05083af57277152f465b820bd60c3))
+
 ## [1.0.0-dev.29](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.28...v1.0.0-dev.29) (2026-12-07)
 
 ### ✨ New Features

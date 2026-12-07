@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.29",
+  "version": "1.0.0-dev.30",
   "patches": [
     {
       "name": "Allow all wallpaper versions",
@@ -208,6 +208,33 @@
           "targets": [
             {
               "version": "1.11.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove ads",
+      "description": "Removes AppLovin and AdMob advertisements.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "in.jkupdates.JKUpdates",
+          "name": "JKUpdates Jobs, JK News, Mocks",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "3.0.7",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -451,6 +478,33 @@
           "targets": [
             {
               "version": "1.2.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Pro",
+      "description": "Unlocks Pro and in-app purchased features and bypasses the PairIP license check.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "in.jkupdates.JKUpdates",
+          "name": "JKUpdates Jobs, JK News, Mocks",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "3.0.7",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,

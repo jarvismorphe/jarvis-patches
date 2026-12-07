@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.29** (`dev`) · **29 patches** across **28 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.30** (`dev`) · **31 patches** across **29 apps** · back to [README](README.md)
 
 ---
 
@@ -91,6 +91,17 @@
 | Patch | Details |
 |---|---|
 | **Unlock premium** | Unlocks premium features and bypasses the app's PairIP license check. |
+
+---
+
+## JKUpdates Jobs, JK News, Mocks (in.jkupdates.JKUpdates)
+
+**Supported versions:** `3.0.7`
+
+| Patch | Details |
+|---|---|
+| **Remove ads** | Removes AppLovin and AdMob advertisements. |
+| **Unlock Pro** | Unlocks Pro and in-app purchased features and bypasses the PairIP license check. |
 
 ---
 
