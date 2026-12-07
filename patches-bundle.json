@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-07T18:09:49",
-  "description": "## [1.0.0-dev.38](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.37...v1.0.0-dev.38) (2026-12-07)\n\n### ✨ New Features\n\n* **patches:** add TradingView patch ([#854](https://github.com/jarvismorphe/jarvis-patches/issues/854)) ([4bee0cd](https://github.com/jarvismorphe/jarvis-patches/commit/4bee0cde9f9c4b33d49867c6e7e3815300c9c620))",
-  "download_url": "https://github.com/jarvismorphe/jarvis-patches/releases/download/v1.0.0-dev.38/patches-1.0.0-dev.38.mpp",
+  "created_at": "2026-12-07T18:21:05",
+  "description": "## [1.0.0-dev.39](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.38...v1.0.0-dev.39) (2026-12-07)\n\n### ✨ New Features\n\n* **patches:** add Niagara Launcher patch ([#901](https://github.com/jarvismorphe/jarvis-patches/issues/901)) ([258f189](https://github.com/jarvismorphe/jarvis-patches/commit/258f189a8acd204394e6621607364f8d546931fd))",
+  "download_url": "https://github.com/jarvismorphe/jarvis-patches/releases/download/v1.0.0-dev.39/patches-1.0.0-dev.39.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.38",
+  "version": "1.0.0-dev.39",
   "public_key": "aby5XQ8q/25i5V8CepBJBrw5B3/OT0VVB7Pf6O20w0g="
 }
