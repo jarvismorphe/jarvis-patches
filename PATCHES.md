@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.38** (`dev`) · **40 patches** across **37 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.39** (`dev`) · **41 patches** across **38 apps** · back to [README](README.md)
 
 ---
 
@@ -143,6 +143,16 @@
 | Patch | Details |
 |---|---|
 | **Unlock premium** | Unlocks premium features and disables the app's license and integrity checks. |
+
+---
+
+## Niagara Launcher (bitpit.launcher)
+
+**Supported versions:** `1.16.4`
+
+| Patch | Details |
+|---|---|
+| **Hide premium upsells** | Hides premium upgrade prompts and upsells. |
 
 ---
 

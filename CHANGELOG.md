@@ -1,3 +1,9 @@
+## [1.0.0-dev.39](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.38...v1.0.0-dev.39) (2026-12-07)
+
+### ✨ New Features
+
+* **patches:** add Niagara Launcher patch ([#901](https://github.com/jarvismorphe/jarvis-patches/issues/901)) ([258f189](https://github.com/jarvismorphe/jarvis-patches/commit/258f189a8acd204394e6621607364f8d546931fd))
+
 ## [1.0.0-dev.38](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.37...v1.0.0-dev.38) (2026-12-07)
 
 ### ✨ New Features
