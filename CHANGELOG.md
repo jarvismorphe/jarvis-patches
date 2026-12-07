@@ -1,3 +1,9 @@
+## [1.0.0-dev.40](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.39...v1.0.0-dev.40) (2026-12-07)
+
+### ✨ New Features
+
+* **patches:** add Angry Birds 2 patch ([#991](https://github.com/jarvismorphe/jarvis-patches/issues/991)) ([328d3f6](https://github.com/jarvismorphe/jarvis-patches/commit/328d3f6b5178fc6315e804028393d89ab55a9b07))
+
 ## [1.0.0-dev.39](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.38...v1.0.0-dev.39) (2026-12-07)
 
 ### ✨ New Features

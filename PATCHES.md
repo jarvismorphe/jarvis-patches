@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.39** (`dev`) · **41 patches** across **38 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.40** (`dev`) · **42 patches** across **39 apps** · back to [README](README.md)
 
 ---
 
@@ -21,6 +21,16 @@
 | Patch | Details |
 |---|---|
 | **Disable app-open ads** | Disables full-screen ads shown when opening or returning to the app. |
+
+---
+
+## Angry Birds 2 (com.rovio.baba)
+
+**Supported versions:** `4.0.5`
+
+| Patch | Details |
+|---|---|
+| **Unlimited currency** | Provides a large amount of every spendable currency and makes gem and pearl purchases free. |
 
 ---
 
