@@ -1,3 +1,9 @@
+## [1.0.0-dev.33](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.32...v1.0.0-dev.33) (2026-12-07)
+
+### ✨ New Features
+
+* **patches:** add Score! Hero patch ([#665](https://github.com/jarvismorphe/jarvis-patches/issues/665)) ([7613a5e](https://github.com/jarvismorphe/jarvis-patches/commit/7613a5ee3cddf4eb1fc6302dc0d654c7d3c96bfc))
+
 ## [1.0.0-dev.32](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.31...v1.0.0-dev.32) (2026-12-07)
 
 ### ✨ New Features

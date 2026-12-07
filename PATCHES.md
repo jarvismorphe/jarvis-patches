@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.32** (`dev`) · **33 patches** across **31 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.33** (`dev`) · **34 patches** across **32 apps** · back to [README](README.md)
 
 ---
 
@@ -152,6 +152,16 @@
 | Patch | Details |
 |---|---|
 | **Unlock premium features** | Unlocks Readest's client-side premium features by enabling self-hosted mode. |
+
+---
+
+## Score! Hero (com.firsttouchgames.story)
+
+**Supported versions:** `4.300`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium and remove ads** | Unlocks premium features and ad removal by treating all local purchases as owned and bypassing PairIP protection. |
 
 ---
 

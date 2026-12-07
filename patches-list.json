@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.32",
+  "version": "1.0.0-dev.33",
   "patches": [
     {
       "name": "Allow all wallpaper versions",
@@ -802,6 +802,33 @@
           "targets": [
             {
               "version": "4.3.030",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium and remove ads",
+      "description": "Unlocks premium features and ad removal by treating all local purchases as owned and bypassing PairIP protection.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.firsttouchgames.story",
+          "name": "Score! Hero",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "4.300",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,

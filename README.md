@@ -25,7 +25,7 @@ Click the button below, or manually add this repository to Morphe Manager: https
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.0.0-dev.32](https://github.com/jarvismorphe/jarvis-patches/releases/tag/v1.0.0-dev.32)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**33 patches** across **31 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.0.0-dev.33](https://github.com/jarvismorphe/jarvis-patches/releases/tag/v1.0.0-dev.33)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**34 patches** across **32 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
@@ -44,22 +44,23 @@ Click the button below, or manually add this repository to Morphe Manager: https
 | 13 | [**NetWall - No VPN/ROOT Firewall**](PATCHES.md#netwall---no-vpnroot-firewall-comysyappfirewall) | 1 | `2.0.3` | [`com.ysy.app.firewall`](https://play.google.com/store/apps/details?id=com.ysy.app.firewall) |
 | 14 | [**Opera Browser**](PATCHES.md#opera-browser-comoperabrowser) | 1 | `104.3.5262.91672` | [`com.opera.browser`](https://play.google.com/store/apps/details?id=com.opera.browser) |
 | 15 | [**Readest: EPUB &amp; PDF Reader**](PATCHES.md#readest-epub--pdf-reader-combilingifyreadest) | 1 | `0.12.26` | [`com.bilingify.readest`](https://play.google.com/store/apps/details?id=com.bilingify.readest) |
-| 16 | [**Simply Guitar - Learn Guitar**](PATCHES.md#simply-guitar---learn-guitar-comjoytunessimplyguitar) | 1 | `9.7.43` | [`com.joytunes.simplyguitar`](https://play.google.com/store/apps/details?id=com.joytunes.simplyguitar) |
-| 17 | [**Stick War: Legacy**](PATCHES.md#stick-war-legacy-commaxgamesstickwarlegacy) | 1 | `2026.1.983` | [`com.maxgames.stickwarlegacy`](https://play.google.com/store/apps/details?id=com.maxgames.stickwarlegacy) |
-| 18 | [**Thunderbird: Free Your Inbox**](PATCHES.md#thunderbird-free-your-inbox-netthunderbirdandroid) | 1 | `20.0` | [`net.thunderbird.android`](https://play.google.com/store/apps/details?id=net.thunderbird.android) |
-| 19 | [**TP-Link Tapo**](PATCHES.md#tp-link-tapo-comtplinkiot) | 1 | `3.20.512` | [`com.tplink.iot`](https://play.google.com/store/apps/details?id=com.tplink.iot) |
-| 20 | [**Tuta Mail: Secure Email**](PATCHES.md#tuta-mail-secure-email-detutaotutanota) | 1 | `359.260904.0` | [`de.tutao.tutanota`](https://play.google.com/store/apps/details?id=de.tutao.tutanota) |
-| 21 | [**UNO**](PATCHES.md#uno-commatteljvuno) | 2 | `1.18.7042` | [`com.matteljv.uno`](https://play.google.com/store/apps/details?id=com.matteljv.uno) |
-| 22 | [**Veicolo**](PATCHES.md#veicolo-ittalimacveicolo) | 1 | `10.0.20` | [`it.talimac.veicolo`](https://play.google.com/store/apps/details?id=it.talimac.veicolo) |
-| 23 | [**Vigloo - Premier Short Dramas**](PATCHES.md#vigloo---premier-short-dramas-comvigloo) | 1 | `1.7.81` | [`com.vigloo`](https://play.google.com/store/apps/details?id=com.vigloo) |
-| 24 | [**Vinted: Shop &amp; sell pre-loved**](PATCHES.md#vinted-shop--sell-pre-loved-frvinted) | 1 | `26.47.0` | [`fr.vinted`](https://play.google.com/store/apps/details?id=fr.vinted) |
-| 25 | [**Virtual Master - Android Clone**](PATCHES.md#virtual-master---android-clone-comcloneandroiddualspace) | 1 | `3.2.78` | [`com.clone.android.dual.space`](https://play.google.com/store/apps/details?id=com.clone.android.dual.space) |
-| 26 | [**VPhoneOS: Android Emulator**](PATCHES.md#vphoneos-android-emulator-comyoyosnakerush) | 1 | `5.3.2` | [`com.yoyo.snake.rush`](https://play.google.com/store/apps/details?id=com.yoyo.snake.rush) |
-| 27 | [**VSCodroid: Code Editor &amp; IDE**](PATCHES.md#vscodroid-code-editor--ide-comvscodroid) | 1 | `1.11.0` | [`com.vscodroid`](https://play.google.com/store/apps/details?id=com.vscodroid) |
-| 28 | [**Wallpaper Engine**](PATCHES.md#wallpaper-engine-iowallpaperengineweclient) | 1 | `2.1.32` | [`io.wallpaperengine.weclient`](https://play.google.com/store/apps/details?id=io.wallpaperengine.weclient) |
-| 29 | [**Widgetable: Besties &amp; Couples**](PATCHES.md#widgetable-besties--couples-comwidgetablethemeandroid) | 1 | `4.3.030` | [`com.widgetable.theme.android`](https://play.google.com/store/apps/details?id=com.widgetable.theme.android) |
-| 30 | [**WorldBox - Sandbox God Sim**](PATCHES.md#worldbox---sandbox-god-sim-commkarpenkoworldbox) | 1 | `0.22.21` | [`com.mkarpenko.worldbox`](https://play.google.com/store/apps/details?id=com.mkarpenko.worldbox) |
-| 31 | [**Zoom Workplace**](PATCHES.md#zoom-workplace-uszoomvideomeetings) | 1 | `7.2.5.45052` | [`us.zoom.videomeetings`](https://play.google.com/store/apps/details?id=us.zoom.videomeetings) |
+| 16 | [**Score! Hero**](PATCHES.md#score-hero-comfirsttouchgamesstory) | 1 | `4.300` | [`com.firsttouchgames.story`](https://play.google.com/store/apps/details?id=com.firsttouchgames.story) |
+| 17 | [**Simply Guitar - Learn Guitar**](PATCHES.md#simply-guitar---learn-guitar-comjoytunessimplyguitar) | 1 | `9.7.43` | [`com.joytunes.simplyguitar`](https://play.google.com/store/apps/details?id=com.joytunes.simplyguitar) |
+| 18 | [**Stick War: Legacy**](PATCHES.md#stick-war-legacy-commaxgamesstickwarlegacy) | 1 | `2026.1.983` | [`com.maxgames.stickwarlegacy`](https://play.google.com/store/apps/details?id=com.maxgames.stickwarlegacy) |
+| 19 | [**Thunderbird: Free Your Inbox**](PATCHES.md#thunderbird-free-your-inbox-netthunderbirdandroid) | 1 | `20.0` | [`net.thunderbird.android`](https://play.google.com/store/apps/details?id=net.thunderbird.android) |
+| 20 | [**TP-Link Tapo**](PATCHES.md#tp-link-tapo-comtplinkiot) | 1 | `3.20.512` | [`com.tplink.iot`](https://play.google.com/store/apps/details?id=com.tplink.iot) |
+| 21 | [**Tuta Mail: Secure Email**](PATCHES.md#tuta-mail-secure-email-detutaotutanota) | 1 | `359.260904.0` | [`de.tutao.tutanota`](https://play.google.com/store/apps/details?id=de.tutao.tutanota) |
+| 22 | [**UNO**](PATCHES.md#uno-commatteljvuno) | 2 | `1.18.7042` | [`com.matteljv.uno`](https://play.google.com/store/apps/details?id=com.matteljv.uno) |
+| 23 | [**Veicolo**](PATCHES.md#veicolo-ittalimacveicolo) | 1 | `10.0.20` | [`it.talimac.veicolo`](https://play.google.com/store/apps/details?id=it.talimac.veicolo) |
+| 24 | [**Vigloo - Premier Short Dramas**](PATCHES.md#vigloo---premier-short-dramas-comvigloo) | 1 | `1.7.81` | [`com.vigloo`](https://play.google.com/store/apps/details?id=com.vigloo) |
+| 25 | [**Vinted: Shop &amp; sell pre-loved**](PATCHES.md#vinted-shop--sell-pre-loved-frvinted) | 1 | `26.47.0` | [`fr.vinted`](https://play.google.com/store/apps/details?id=fr.vinted) |
+| 26 | [**Virtual Master - Android Clone**](PATCHES.md#virtual-master---android-clone-comcloneandroiddualspace) | 1 | `3.2.78` | [`com.clone.android.dual.space`](https://play.google.com/store/apps/details?id=com.clone.android.dual.space) |
+| 27 | [**VPhoneOS: Android Emulator**](PATCHES.md#vphoneos-android-emulator-comyoyosnakerush) | 1 | `5.3.2` | [`com.yoyo.snake.rush`](https://play.google.com/store/apps/details?id=com.yoyo.snake.rush) |
+| 28 | [**VSCodroid: Code Editor &amp; IDE**](PATCHES.md#vscodroid-code-editor--ide-comvscodroid) | 1 | `1.11.0` | [`com.vscodroid`](https://play.google.com/store/apps/details?id=com.vscodroid) |
+| 29 | [**Wallpaper Engine**](PATCHES.md#wallpaper-engine-iowallpaperengineweclient) | 1 | `2.1.32` | [`io.wallpaperengine.weclient`](https://play.google.com/store/apps/details?id=io.wallpaperengine.weclient) |
+| 30 | [**Widgetable: Besties &amp; Couples**](PATCHES.md#widgetable-besties--couples-comwidgetablethemeandroid) | 1 | `4.3.030` | [`com.widgetable.theme.android`](https://play.google.com/store/apps/details?id=com.widgetable.theme.android) |
+| 31 | [**WorldBox - Sandbox God Sim**](PATCHES.md#worldbox---sandbox-god-sim-commkarpenkoworldbox) | 1 | `0.22.21` | [`com.mkarpenko.worldbox`](https://play.google.com/store/apps/details?id=com.mkarpenko.worldbox) |
+| 32 | [**Zoom Workplace**](PATCHES.md#zoom-workplace-uszoomvideomeetings) | 1 | `7.2.5.45052` | [`us.zoom.videomeetings`](https://play.google.com/store/apps/details?id=us.zoom.videomeetings) |
 <!-- PATCHES_END -->
 
 ## 📜 License
