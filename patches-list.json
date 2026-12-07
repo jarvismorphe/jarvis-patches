@@ -576,6 +576,33 @@
     },
     {
       "name": "Remove ads",
+      "description": "Disables the bundled ad SDKs and treats ad removal as active.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.tempmail",
+          "name": "Temp Mail - Temporary Email",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "3.48",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove ads",
       "description": "Removes banner, interstitial, audio, and preroll ads.",
       "default": true,
       "category": null,
@@ -1320,6 +1347,33 @@
           "targets": [
             {
               "version": "2.0.3",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium",
+      "description": "Unlocks local premium access by bypassing the PairIP license check.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.tempmail",
+          "name": "Temp Mail - Temporary Email",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "3.48",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,

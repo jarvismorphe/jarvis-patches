@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.44** (`dev`) · **54 patches** across **49 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.44** (`dev`) · **56 patches** across **50 apps** · back to [README](README.md)
 
 ---
 
@@ -313,6 +313,17 @@
 | Patch | Details |
 |---|---|
 | **Remove ads** | Removes interstitial, rewarded, and banner ads. |
+
+---
+
+## Temp Mail - Temporary Email (com.tempmail)
+
+**Supported versions:** `3.48`
+
+| Patch | Details |
+|---|---|
+| **Remove ads** | Disables the bundled ad SDKs and treats ad removal as active. |
+| **Unlock premium** | Unlocks local premium access by bypassing the PairIP license check. |
 
 ---
 
