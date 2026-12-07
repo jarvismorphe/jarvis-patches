@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.44** (`dev`) · **57 patches** across **51 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.44** (`dev`) · **58 patches** across **52 apps** · back to [README](README.md)
 
 ---
 
@@ -151,6 +151,16 @@
 | Patch | Details |
 |---|---|
 | **Unlock premium** | Unlocks premium features and bypasses the app's PairIP license check. |
+
+---
+
+## HelloChinese (com.hellochinese)
+
+**Supported versions:** `7.11.4`
+
+| Patch | Details |
+|---|---|
+| **Enable Premium** | Enables app features locked behind the subscription paywall. |
 
 ---
 

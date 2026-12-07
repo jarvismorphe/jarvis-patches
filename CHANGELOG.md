@@ -6,6 +6,21 @@
 * **patches:** add Aloha Browser - Private VPN patch ([#1353](https://github.com/jarvismorphe/jarvis-patches/issues/1353)) ([78a5655](https://github.com/jarvismorphe/jarvis-patches/commit/78a56559f6f8b5cca6961fa32cbdf4dcfba3dc02))
 * **patches:** add Frameo: Share to photo frames patch ([#1348](https://github.com/jarvismorphe/jarvis-patches/issues/1348)) ([d84200a](https://github.com/jarvismorphe/jarvis-patches/commit/d84200ae5012b645428611f2a6e101c8447f1dcf))
 * **patches:** add Gemini Notebook patch ([#1356](https://github.com/jarvismorphe/jarvis-patches/issues/1356)) ([b1e5ee0](https://github.com/jarvismorphe/jarvis-patches/commit/b1e5ee0d3175b684f2e41f7dbdb5044bfb54a283))
+* **patches:** add HelloChinese patch ([#1347](https://github.com/jarvismorphe/jarvis-patches/issues/1347)) ([65f925e](https://github.com/jarvismorphe/jarvis-patches/commit/65f925e33b7a48a9950d640ba7454dca94b6cf43))
+* **patches:** add NeoFilm patch ([#1355](https://github.com/jarvismorphe/jarvis-patches/issues/1355)) ([e1c5701](https://github.com/jarvismorphe/jarvis-patches/commit/e1c5701e5cf9fdb5229406941d80be0930ca0463))
+* **patches:** add Temp Mail - Temporary Email patch ([#1349](https://github.com/jarvismorphe/jarvis-patches/issues/1349)) ([2dbe64b](https://github.com/jarvismorphe/jarvis-patches/commit/2dbe64b75d1646feef30a98aa22330d0c3a266fa))
+* **patches:** add TuneIn Radio: Music & Sports patch ([#1350](https://github.com/jarvismorphe/jarvis-patches/issues/1350)) ([2cf8271](https://github.com/jarvismorphe/jarvis-patches/commit/2cf8271fffb6b210072b4799f51cf07b66aa5c41))
+* **patches:** add VPhoneOS: Android Emulator patch ([#1352](https://github.com/jarvismorphe/jarvis-patches/issues/1352)) ([66df5f3](https://github.com/jarvismorphe/jarvis-patches/commit/66df5f3d5999457e69b10e977b4cea767c90d390))
+* **patches:** add zeta: AI Chat, Story, Play patch ([#1354](https://github.com/jarvismorphe/jarvis-patches/issues/1354)) ([9098981](https://github.com/jarvismorphe/jarvis-patches/commit/90989811b698560b71a3bc7eea9795b5c36ce3b5))
+
+## [1.0.0-dev.44](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.43...v1.0.0-dev.44) (2026-12-07)
+
+### ✨ New Features
+
+* **patches:** add 8 Ball Pool patch ([#1351](https://github.com/jarvismorphe/jarvis-patches/issues/1351)) ([1cd163f](https://github.com/jarvismorphe/jarvis-patches/commit/1cd163f6c184529907dd14a11476aa604f3e96d5))
+* **patches:** add Aloha Browser - Private VPN patch ([#1353](https://github.com/jarvismorphe/jarvis-patches/issues/1353)) ([78a5655](https://github.com/jarvismorphe/jarvis-patches/commit/78a56559f6f8b5cca6961fa32cbdf4dcfba3dc02))
+* **patches:** add Frameo: Share to photo frames patch ([#1348](https://github.com/jarvismorphe/jarvis-patches/issues/1348)) ([d84200a](https://github.com/jarvismorphe/jarvis-patches/commit/d84200ae5012b645428611f2a6e101c8447f1dcf))
+* **patches:** add Gemini Notebook patch ([#1356](https://github.com/jarvismorphe/jarvis-patches/issues/1356)) ([b1e5ee0](https://github.com/jarvismorphe/jarvis-patches/commit/b1e5ee0d3175b684f2e41f7dbdb5044bfb54a283))
 * **patches:** add NeoFilm patch ([#1355](https://github.com/jarvismorphe/jarvis-patches/issues/1355)) ([e1c5701](https://github.com/jarvismorphe/jarvis-patches/commit/e1c5701e5cf9fdb5229406941d80be0930ca0463))
 * **patches:** add Temp Mail - Temporary Email patch ([#1349](https://github.com/jarvismorphe/jarvis-patches/issues/1349)) ([2dbe64b](https://github.com/jarvismorphe/jarvis-patches/commit/2dbe64b75d1646feef30a98aa22330d0c3a266fa))
 * **patches:** add TuneIn Radio: Music & Sports patch ([#1350](https://github.com/jarvismorphe/jarvis-patches/issues/1350)) ([2cf8271](https://github.com/jarvismorphe/jarvis-patches/commit/2cf8271fffb6b210072b4799f51cf07b66aa5c41))
