@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.43** (`dev`) · **46 patches** across **43 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.44** (`dev`) · **47 patches** across **44 apps** · back to [README](README.md)
 
 ---
 
@@ -101,6 +101,16 @@
 | Patch | Details |
 |---|---|
 | **Unlock Patron features** | Unlocks local Patron features and removes their feature gates. |
+
+---
+
+## Gemini Notebook (com.google.android.apps.labs.language.tailwind)
+
+**Supported versions:** `1.49.7.952838403.twa`
+
+| Patch | Details |
+|---|---|
+| **Open NotebookLM directly** | Launches the canonical NotebookLM URL without promotional deep-link parameters. |
 
 ---
 

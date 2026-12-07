@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.43",
+  "version": "1.0.0-dev.44",
   "patches": [
     {
       "name": "Allow all wallpaper versions",
@@ -343,6 +343,33 @@
           "targets": [
             {
               "version": "2.0.0.8",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Open NotebookLM directly",
+      "description": "Launches the canonical NotebookLM URL without promotional deep-link parameters.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.google.android.apps.labs.language.tailwind",
+          "name": "Gemini Notebook",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.49.7.952838403.twa",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,

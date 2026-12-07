@@ -25,7 +25,7 @@ Click the button below, or manually add this repository to Morphe Manager: https
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.0.0-dev.43](https://github.com/jarvismorphe/jarvis-patches/releases/tag/v1.0.0-dev.43)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**46 patches** across **43 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.0.0-dev.44](https://github.com/jarvismorphe/jarvis-patches/releases/tag/v1.0.0-dev.44)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**47 patches** across **44 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
@@ -39,39 +39,40 @@ Click the button below, or manually add this repository to Morphe Manager: https
 | 8 | [**Clip Studio Paint**](PATCHES.md#clip-studio-paint-jpcocelsysclipstudiopaintgoogleplay) | 1 | `5.2.1` | [`jp.co.celsys.clipstudiopaint.googleplay`](https://play.google.com/store/apps/details?id=jp.co.celsys.clipstudiopaint.googleplay) |
 | 9 | [**Fuji Recipes**](PATCHES.md#fuji-recipes-combechirfujifilmrecipes) | 1 | `1.2.0` | [`com.bechir.fujifilmrecipes`](https://play.google.com/store/apps/details?id=com.bechir.fujifilmrecipes) |
 | 10 | [**Fuji X Weekly — Film Recipes**](PATCHES.md#fuji-x-weekly--film-recipes-comfujixweeklyfujixweekly) | 1 | `1.11.0` | [`com.fujixweekly.FujiXWeekly`](https://play.google.com/store/apps/details?id=com.fujixweekly.FujiXWeekly) |
-| 11 | [**Glassify: Widgets &amp; Themes**](PATCHES.md#glassify-widgets--themes-commahmoudzadahglassifywidgets) | 1 | `1.7.1` | [`com.mahmoudzadah.glassifywidgets`](https://play.google.com/store/apps/details?id=com.mahmoudzadah.glassifywidgets) |
-| 12 | [**JKUpdates Jobs, JK News, Mocks**](PATCHES.md#jkupdates-jobs-jk-news-mocks-injkupdatesjkupdates) | 2 | `3.0.7` | [`in.jkupdates.JKUpdates`](https://play.google.com/store/apps/details?id=in.jkupdates.JKUpdates) |
-| 13 | [**Masterstrap**](PATCHES.md#masterstrap-commasterstrapapp) | 2 | `1.4.2` | [`com.masterstrap.app`](https://play.google.com/store/apps/details?id=com.masterstrap.app) |
-| 14 | [**mObywatel**](PATCHES.md#mobywatel-plnaskmobywatel) | 1 | `4.87.0` | [`pl.nask.mobywatel`](https://play.google.com/store/apps/details?id=pl.nask.mobywatel) |
-| 15 | [**My Talking Tom 2**](PATCHES.md#my-talking-tom-2-comoutfit7mytalkingtom2) | 1 | `26.3.1.24748` | [`com.outfit7.mytalkingtom2`](https://play.google.com/store/apps/details?id=com.outfit7.mytalkingtom2) |
-| 16 | [**NetWall - No VPN/ROOT Firewall**](PATCHES.md#netwall---no-vpnroot-firewall-comysyappfirewall) | 1 | `2.0.3` | [`com.ysy.app.firewall`](https://play.google.com/store/apps/details?id=com.ysy.app.firewall) |
-| 17 | [**Niagara Launcher**](PATCHES.md#niagara-launcher-bitpitlauncher) | 1 | `1.16.4` | [`bitpit.launcher`](https://play.google.com/store/apps/details?id=bitpit.launcher) |
-| 18 | [**Opera Browser**](PATCHES.md#opera-browser-comoperabrowser) | 1 | `104.3.5262.91672` | [`com.opera.browser`](https://play.google.com/store/apps/details?id=com.opera.browser) |
-| 19 | [**Pinterest**](PATCHES.md#pinterest-compinterest) | 1 | `14.37.0` | [`com.pinterest`](https://play.google.com/store/apps/details?id=com.pinterest) |
-| 20 | [**PKP INTERCITY - Kupuj bilety**](PATCHES.md#pkp-intercity---kupuj-bilety-pkpiceicmobile) | 1 | `3.11.10` | [`pkp.ic.eicmobile`](https://play.google.com/store/apps/details?id=pkp.ic.eicmobile) |
-| 21 | [**Plague Inc.**](PATCHES.md#plague-inc-comminiclipplagueinc) | 1 | `1.24.2` | [`com.miniclip.plagueinc`](https://play.google.com/store/apps/details?id=com.miniclip.plagueinc) |
-| 22 | [**POLREGIO - bilety kolejowe**](PATCHES.md#polregio---bilety-kolejowe-plpolregio) | 1 | `2.0.0.8` | [`pl.polregio`](https://play.google.com/store/apps/details?id=pl.polregio) |
-| 23 | [**Readest: EPUB &amp; PDF Reader**](PATCHES.md#readest-epub--pdf-reader-combilingifyreadest) | 1 | `0.12.26` | [`com.bilingify.readest`](https://play.google.com/store/apps/details?id=com.bilingify.readest) |
-| 24 | [**Score! Hero**](PATCHES.md#score-hero-comfirsttouchgamesstory) | 1 | `4.300` | [`com.firsttouchgames.story`](https://play.google.com/store/apps/details?id=com.firsttouchgames.story) |
-| 25 | [**Sensu**](PATCHES.md#sensu-compiyushpie) | 1 | `0.1.3` | [`com.piyush.pie`](https://play.google.com/store/apps/details?id=com.piyush.pie) |
-| 26 | [**Simply Guitar - Learn Guitar**](PATCHES.md#simply-guitar---learn-guitar-comjoytunessimplyguitar) | 1 | `9.7.43` | [`com.joytunes.simplyguitar`](https://play.google.com/store/apps/details?id=com.joytunes.simplyguitar) |
-| 27 | [**Stick War: Legacy**](PATCHES.md#stick-war-legacy-commaxgamesstickwarlegacy) | 1 | `2026.1.983` | [`com.maxgames.stickwarlegacy`](https://play.google.com/store/apps/details?id=com.maxgames.stickwarlegacy) |
-| 28 | [**Thunderbird: Free Your Inbox**](PATCHES.md#thunderbird-free-your-inbox-netthunderbirdandroid) | 1 | `20.0` | [`net.thunderbird.android`](https://play.google.com/store/apps/details?id=net.thunderbird.android) |
-| 29 | [**TP-Link Tapo**](PATCHES.md#tp-link-tapo-comtplinkiot) | 1 | `3.20.512` | [`com.tplink.iot`](https://play.google.com/store/apps/details?id=com.tplink.iot) |
-| 30 | [**TradingView**](PATCHES.md#tradingview-comtradingviewtradingviewapp) | 1 | `1.20.79.0.1002355` | [`com.tradingview.tradingviewapp`](https://play.google.com/store/apps/details?id=com.tradingview.tradingviewapp) |
-| 31 | [**Tuta Mail: Secure Email**](PATCHES.md#tuta-mail-secure-email-detutaotutanota) | 1 | `359.260904.0` | [`de.tutao.tutanota`](https://play.google.com/store/apps/details?id=de.tutao.tutanota) |
-| 32 | [**UNO**](PATCHES.md#uno-commatteljvuno) | 2 | `1.18.7042` | [`com.matteljv.uno`](https://play.google.com/store/apps/details?id=com.matteljv.uno) |
-| 33 | [**Veicolo**](PATCHES.md#veicolo-ittalimacveicolo) | 1 | `10.0.20` | [`it.talimac.veicolo`](https://play.google.com/store/apps/details?id=it.talimac.veicolo) |
-| 34 | [**Video Player All Format**](PATCHES.md#video-player-all-format-videoplayervideoplayer) | 1 | `2.5.1` | [`video.player.videoplayer`](https://play.google.com/store/apps/details?id=video.player.videoplayer) |
-| 35 | [**Vigloo - Premier Short Dramas**](PATCHES.md#vigloo---premier-short-dramas-comvigloo) | 1 | `1.7.81` | [`com.vigloo`](https://play.google.com/store/apps/details?id=com.vigloo) |
-| 36 | [**Vinted: Shop &amp; sell pre-loved**](PATCHES.md#vinted-shop--sell-pre-loved-frvinted) | 1 | `26.47.0` | [`fr.vinted`](https://play.google.com/store/apps/details?id=fr.vinted) |
-| 37 | [**Virtual Master - Android Clone**](PATCHES.md#virtual-master---android-clone-comcloneandroiddualspace) | 1 | `3.2.78` | [`com.clone.android.dual.space`](https://play.google.com/store/apps/details?id=com.clone.android.dual.space) |
-| 38 | [**VPhoneOS: Android Emulator**](PATCHES.md#vphoneos-android-emulator-comyoyosnakerush) | 1 | `5.3.2` | [`com.yoyo.snake.rush`](https://play.google.com/store/apps/details?id=com.yoyo.snake.rush) |
-| 39 | [**VSCodroid: Code Editor &amp; IDE**](PATCHES.md#vscodroid-code-editor--ide-comvscodroid) | 1 | `1.11.0` | [`com.vscodroid`](https://play.google.com/store/apps/details?id=com.vscodroid) |
-| 40 | [**Wallpaper Engine**](PATCHES.md#wallpaper-engine-iowallpaperengineweclient) | 1 | `2.1.32` | [`io.wallpaperengine.weclient`](https://play.google.com/store/apps/details?id=io.wallpaperengine.weclient) |
-| 41 | [**Widgetable: Besties &amp; Couples**](PATCHES.md#widgetable-besties--couples-comwidgetablethemeandroid) | 1 | `4.3.030` | [`com.widgetable.theme.android`](https://play.google.com/store/apps/details?id=com.widgetable.theme.android) |
-| 42 | [**WorldBox - Sandbox God Sim**](PATCHES.md#worldbox---sandbox-god-sim-commkarpenkoworldbox) | 1 | `0.22.21` | [`com.mkarpenko.worldbox`](https://play.google.com/store/apps/details?id=com.mkarpenko.worldbox) |
-| 43 | [**Zoom Workplace**](PATCHES.md#zoom-workplace-uszoomvideomeetings) | 1 | `7.2.5.45052` | [`us.zoom.videomeetings`](https://play.google.com/store/apps/details?id=us.zoom.videomeetings) |
+| 11 | [**Gemini Notebook**](PATCHES.md#gemini-notebook-comgoogleandroidappslabslanguagetailwind) | 1 | `1.49.7.952838403.twa` | [`com.google.android.apps.labs.language.tailwind`](https://play.google.com/store/apps/details?id=com.google.android.apps.labs.language.tailwind) |
+| 12 | [**Glassify: Widgets &amp; Themes**](PATCHES.md#glassify-widgets--themes-commahmoudzadahglassifywidgets) | 1 | `1.7.1` | [`com.mahmoudzadah.glassifywidgets`](https://play.google.com/store/apps/details?id=com.mahmoudzadah.glassifywidgets) |
+| 13 | [**JKUpdates Jobs, JK News, Mocks**](PATCHES.md#jkupdates-jobs-jk-news-mocks-injkupdatesjkupdates) | 2 | `3.0.7` | [`in.jkupdates.JKUpdates`](https://play.google.com/store/apps/details?id=in.jkupdates.JKUpdates) |
+| 14 | [**Masterstrap**](PATCHES.md#masterstrap-commasterstrapapp) | 2 | `1.4.2` | [`com.masterstrap.app`](https://play.google.com/store/apps/details?id=com.masterstrap.app) |
+| 15 | [**mObywatel**](PATCHES.md#mobywatel-plnaskmobywatel) | 1 | `4.87.0` | [`pl.nask.mobywatel`](https://play.google.com/store/apps/details?id=pl.nask.mobywatel) |
+| 16 | [**My Talking Tom 2**](PATCHES.md#my-talking-tom-2-comoutfit7mytalkingtom2) | 1 | `26.3.1.24748` | [`com.outfit7.mytalkingtom2`](https://play.google.com/store/apps/details?id=com.outfit7.mytalkingtom2) |
+| 17 | [**NetWall - No VPN/ROOT Firewall**](PATCHES.md#netwall---no-vpnroot-firewall-comysyappfirewall) | 1 | `2.0.3` | [`com.ysy.app.firewall`](https://play.google.com/store/apps/details?id=com.ysy.app.firewall) |
+| 18 | [**Niagara Launcher**](PATCHES.md#niagara-launcher-bitpitlauncher) | 1 | `1.16.4` | [`bitpit.launcher`](https://play.google.com/store/apps/details?id=bitpit.launcher) |
+| 19 | [**Opera Browser**](PATCHES.md#opera-browser-comoperabrowser) | 1 | `104.3.5262.91672` | [`com.opera.browser`](https://play.google.com/store/apps/details?id=com.opera.browser) |
+| 20 | [**Pinterest**](PATCHES.md#pinterest-compinterest) | 1 | `14.37.0` | [`com.pinterest`](https://play.google.com/store/apps/details?id=com.pinterest) |
+| 21 | [**PKP INTERCITY - Kupuj bilety**](PATCHES.md#pkp-intercity---kupuj-bilety-pkpiceicmobile) | 1 | `3.11.10` | [`pkp.ic.eicmobile`](https://play.google.com/store/apps/details?id=pkp.ic.eicmobile) |
+| 22 | [**Plague Inc.**](PATCHES.md#plague-inc-comminiclipplagueinc) | 1 | `1.24.2` | [`com.miniclip.plagueinc`](https://play.google.com/store/apps/details?id=com.miniclip.plagueinc) |
+| 23 | [**POLREGIO - bilety kolejowe**](PATCHES.md#polregio---bilety-kolejowe-plpolregio) | 1 | `2.0.0.8` | [`pl.polregio`](https://play.google.com/store/apps/details?id=pl.polregio) |
+| 24 | [**Readest: EPUB &amp; PDF Reader**](PATCHES.md#readest-epub--pdf-reader-combilingifyreadest) | 1 | `0.12.26` | [`com.bilingify.readest`](https://play.google.com/store/apps/details?id=com.bilingify.readest) |
+| 25 | [**Score! Hero**](PATCHES.md#score-hero-comfirsttouchgamesstory) | 1 | `4.300` | [`com.firsttouchgames.story`](https://play.google.com/store/apps/details?id=com.firsttouchgames.story) |
+| 26 | [**Sensu**](PATCHES.md#sensu-compiyushpie) | 1 | `0.1.3` | [`com.piyush.pie`](https://play.google.com/store/apps/details?id=com.piyush.pie) |
+| 27 | [**Simply Guitar - Learn Guitar**](PATCHES.md#simply-guitar---learn-guitar-comjoytunessimplyguitar) | 1 | `9.7.43` | [`com.joytunes.simplyguitar`](https://play.google.com/store/apps/details?id=com.joytunes.simplyguitar) |
+| 28 | [**Stick War: Legacy**](PATCHES.md#stick-war-legacy-commaxgamesstickwarlegacy) | 1 | `2026.1.983` | [`com.maxgames.stickwarlegacy`](https://play.google.com/store/apps/details?id=com.maxgames.stickwarlegacy) |
+| 29 | [**Thunderbird: Free Your Inbox**](PATCHES.md#thunderbird-free-your-inbox-netthunderbirdandroid) | 1 | `20.0` | [`net.thunderbird.android`](https://play.google.com/store/apps/details?id=net.thunderbird.android) |
+| 30 | [**TP-Link Tapo**](PATCHES.md#tp-link-tapo-comtplinkiot) | 1 | `3.20.512` | [`com.tplink.iot`](https://play.google.com/store/apps/details?id=com.tplink.iot) |
+| 31 | [**TradingView**](PATCHES.md#tradingview-comtradingviewtradingviewapp) | 1 | `1.20.79.0.1002355` | [`com.tradingview.tradingviewapp`](https://play.google.com/store/apps/details?id=com.tradingview.tradingviewapp) |
+| 32 | [**Tuta Mail: Secure Email**](PATCHES.md#tuta-mail-secure-email-detutaotutanota) | 1 | `359.260904.0` | [`de.tutao.tutanota`](https://play.google.com/store/apps/details?id=de.tutao.tutanota) |
+| 33 | [**UNO**](PATCHES.md#uno-commatteljvuno) | 2 | `1.18.7042` | [`com.matteljv.uno`](https://play.google.com/store/apps/details?id=com.matteljv.uno) |
+| 34 | [**Veicolo**](PATCHES.md#veicolo-ittalimacveicolo) | 1 | `10.0.20` | [`it.talimac.veicolo`](https://play.google.com/store/apps/details?id=it.talimac.veicolo) |
+| 35 | [**Video Player All Format**](PATCHES.md#video-player-all-format-videoplayervideoplayer) | 1 | `2.5.1` | [`video.player.videoplayer`](https://play.google.com/store/apps/details?id=video.player.videoplayer) |
+| 36 | [**Vigloo - Premier Short Dramas**](PATCHES.md#vigloo---premier-short-dramas-comvigloo) | 1 | `1.7.81` | [`com.vigloo`](https://play.google.com/store/apps/details?id=com.vigloo) |
+| 37 | [**Vinted: Shop &amp; sell pre-loved**](PATCHES.md#vinted-shop--sell-pre-loved-frvinted) | 1 | `26.47.0` | [`fr.vinted`](https://play.google.com/store/apps/details?id=fr.vinted) |
+| 38 | [**Virtual Master - Android Clone**](PATCHES.md#virtual-master---android-clone-comcloneandroiddualspace) | 1 | `3.2.78` | [`com.clone.android.dual.space`](https://play.google.com/store/apps/details?id=com.clone.android.dual.space) |
+| 39 | [**VPhoneOS: Android Emulator**](PATCHES.md#vphoneos-android-emulator-comyoyosnakerush) | 1 | `5.3.2` | [`com.yoyo.snake.rush`](https://play.google.com/store/apps/details?id=com.yoyo.snake.rush) |
+| 40 | [**VSCodroid: Code Editor &amp; IDE**](PATCHES.md#vscodroid-code-editor--ide-comvscodroid) | 1 | `1.11.0` | [`com.vscodroid`](https://play.google.com/store/apps/details?id=com.vscodroid) |
+| 41 | [**Wallpaper Engine**](PATCHES.md#wallpaper-engine-iowallpaperengineweclient) | 1 | `2.1.32` | [`io.wallpaperengine.weclient`](https://play.google.com/store/apps/details?id=io.wallpaperengine.weclient) |
+| 42 | [**Widgetable: Besties &amp; Couples**](PATCHES.md#widgetable-besties--couples-comwidgetablethemeandroid) | 1 | `4.3.030` | [`com.widgetable.theme.android`](https://play.google.com/store/apps/details?id=com.widgetable.theme.android) |
+| 43 | [**WorldBox - Sandbox God Sim**](PATCHES.md#worldbox---sandbox-god-sim-commkarpenkoworldbox) | 1 | `0.22.21` | [`com.mkarpenko.worldbox`](https://play.google.com/store/apps/details?id=com.mkarpenko.worldbox) |
+| 44 | [**Zoom Workplace**](PATCHES.md#zoom-workplace-uszoomvideomeetings) | 1 | `7.2.5.45052` | [`us.zoom.videomeetings`](https://play.google.com/store/apps/details?id=us.zoom.videomeetings) |
 <!-- PATCHES_END -->
 
 ## 📜 License
