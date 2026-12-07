@@ -1,3 +1,9 @@
+## [1.0.0-dev.42](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.41...v1.0.0-dev.42) (2026-12-07)
+
+### ✨ New Features
+
+* **patches:** add mObywatel patch ([#1360](https://github.com/jarvismorphe/jarvis-patches/issues/1360)) ([8e12289](https://github.com/jarvismorphe/jarvis-patches/commit/8e12289bc288f016949e7cf48737a0b537050250))
+
 ## [1.0.0-dev.41](https://github.com/jarvismorphe/jarvis-patches/compare/v1.0.0-dev.40...v1.0.0-dev.41) (2026-12-07)
 
 ### ✨ New Features

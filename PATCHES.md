@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.41** (`dev`) · **43 patches** across **40 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.42** (`dev`) · **44 patches** across **41 apps** · back to [README](README.md)
 
 ---
 
@@ -133,6 +133,16 @@
 |---|---|
 | **Remove ads** | Blocks interstitial, app-open, and rewarded ads. |
 | **Unlock premium** | Bypasses PairIP license checks and unlocks Plus and Max plan features. |
+
+---
+
+## mObywatel (pl.nask.mobywatel)
+
+**Supported versions:** `4.87.0`
+
+| Patch | Details |
+|---|---|
+| **No ads or paid tiers** | Keeps the app unchanged because this build contains no ads, in-app purchases, or local premium gates. |
 
 ---
 

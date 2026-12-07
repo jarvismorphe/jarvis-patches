@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.41",
+  "version": "1.0.0-dev.42",
   "patches": [
     {
       "name": "Allow all wallpaper versions",
@@ -262,6 +262,33 @@
           "targets": [
             {
               "version": "14.37.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "No ads or paid tiers",
+      "description": "Keeps the app unchanged because this build contains no ads, in-app purchases, or local premium gates.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "pl.nask.mobywatel",
+          "name": "mObywatel",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FF0045",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "4.87.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
