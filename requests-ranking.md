@@ -11,45 +11,45 @@ it and moves down the list, and it starts nothing while an agent run is active.
 <!-- AI_PATCH_RANKING_START -->
 | # | App | Package | Votes | Issue | AI patch |
 |---|---|---|---|---|---|
-| 1 | AdGuard VPN — private proxy | `com.adguard.vpn` | 494 | #646 | — |
+| 1 | AdGuard VPN — private proxy | `com.adguard.vpn` | 497 | #646 | — |
 | 2 | 8 Ball Pool | `com.miniclip.eightballpool` | 320 | #1351 | ran |
-| 3 | Balatro | `com.playstack.balatro.android` | 284 | #570 | ran |
-| 4 | FL Studio Mobile | `com.imageline.FLM` | 275 | #568 | — |
-| 5 | DeepL Translate | `com.deepl.mobiletranslator` | 271 | #387 | — |
-| 6 | VPhoneOS: Android Emulator | `com.yoyo.snake.rush` | 265 | #1352 | ran |
+| 3 | Balatro | `com.playstack.balatro.android` | 287 | #570 | ran |
+| 4 | FL Studio Mobile | `com.imageline.FLM` | 276 | #568 | — |
+| 5 | DeepL Translate | `com.deepl.mobiletranslator` | 273 | #387 | — |
+| 6 | VPhoneOS: Android Emulator | `com.yoyo.snake.rush` | 266 | #1352 | ran |
 | 7 | Geometry Dash | `com.robtopx.geometryjump` | 249 | #551 | ran |
-| 8 | DSeek - Your AI Assistant | `com.deepseek.chat.nov` | 226 | #274 | — |
+| 8 | DSeek - Your AI Assistant | `com.deepseek.chat.nov` | 227 | #274 | — |
 | 9 | Signal Private Messenger | `org.thoughtcrime.securesms` | 207 | #379 | — |
 | 10 | LocalSend: Transfer Files | `org.localsend.localsend_app` | 204 | #262 | — |
-| 11 | App Cloner Premium & Add-ons | `com.applisto.appcloner.premium` | 201 | #487 | — |
-| 12 | Google Translate | `com.google.android.apps.translate` | 199 | #337 | — |
-| 13 | KWGT Kustom Widget Pro Key | `org.kustom.widget.pro` | 186 | #525 | ran |
-| 14 | TP-Link Tapo | `com.tplink.iot` | 182 | #620 | ran |
-| 15 | SimpleLogin \| Anti-spam | `io.simplelogin.android` | 177 | #413 | — |
-| 16 | Google Lens | `com.google.ar.lens` | 172 | #248 | — |
+| 11 | Google Translate | `com.google.android.apps.translate` | 202 | #337 | — |
+| 12 | App Cloner Premium & Add-ons | `com.applisto.appcloner.premium` | 201 | #487 | — |
+| 13 | KWGT Kustom Widget Pro Key | `org.kustom.widget.pro` | 187 | #525 | ran |
+| 14 | TP-Link Tapo | `com.tplink.iot` | 184 | #620 | ran |
+| 15 | SimpleLogin \| Anti-spam | `io.simplelogin.android` | 178 | #413 | — |
+| 16 | Google Lens | `com.google.ar.lens` | 175 | #248 | — |
 | 17 | Grammarly-AI Writing Assistant | `com.grammarly.android.keyboard` | 168 | #427 | — |
 | 18 | Call of Duty®: Mobile | `com.activision.callofduty.shooter` | 167 | #560 | — |
 | 19 | Snapseed | `com.niksoftware.snapseed` | 160 | #299 | — |
-| 20 | Thunderbird: Free Your Inbox | `net.thunderbird.android` | 158 | #440 | ran |
-| 21 | Soul Knight | `com.ChillyRoom.DungeonShooter` | 157 | #490 | — |
+| 20 | Thunderbird: Free Your Inbox | `net.thunderbird.android` | 159 | #440 | ran |
+| 21 | Soul Knight | `com.ChillyRoom.DungeonShooter` | 158 | #490 | — |
 | 22 | Temp Mail - Temporary Email | `com.tempmail` | 157 | #1349 | ran |
 | 23 | Microsoft Copilot | `com.microsoft.office.officehubrow` | 148 | #355 | — |
 | 24 | Temu: Shop Like a Billionaire | `com.einnovation.temu` | 132 | #574 | — |
 | 25 | AdGuard Mail & Temp Mail | `com.adguard.email` | 126 | #613 | — |
 | 26 | Subway Surfers City | `com.sybogames.subway.surfers.game` | 124 | #402 | — |
 | 27 | Swiggy: Food Instamart Dineout | `in.swiggy.android` | 123 | #631 | — |
-| 28 | AnyDesk Remote Desktop | `com.anydesk.anydeskandroid` | 119 | #439 | — |
-| 29 | Google Opinion Rewards | `com.google.android.apps.paidtasks` | 119 | #241 | — |
+| 28 | Google Opinion Rewards | `com.google.android.apps.paidtasks` | 120 | #241 | — |
+| 29 | AnyDesk Remote Desktop | `com.anydesk.anydeskandroid` | 119 | #439 | — |
 | 30 | Notion: AI Workspace | `notion.id` | 113 | #290 | — |
 | 31 | YouTube Studio | `com.google.android.apps.youtube.creator` | 113 | #391 | — |
-| 32 | Dead Cells | `com.playdigious.deadcells.mobile` | 110 | #435 | — |
-| 33 | bilibili - Anime · Video HD | `com.bilibili.app.in` | 108 | #397 | — |
-| 34 | Character AI: Chat, Talk, Text | `ai.character.app` | 108 | #507 | — |
+| 32 | Dead Cells | `com.playdigious.deadcells.mobile` | 111 | #435 | — |
+| 33 | Character AI: Chat, Talk, Text | `ai.character.app` | 110 | #507 | — |
+| 34 | bilibili - Anime · Video HD | `com.bilibili.app.in` | 108 | #397 | — |
 | 35 | Microsoft PowerPoint | `com.microsoft.office.powerpoint` | 105 | #519 | — |
 | 36 | Virtual Master - Android Clone | `com.clone.android.dual.space` | 105 | #189 | ran |
 | 37 | Google Assistant | `com.google.android.apps.googleassistant` | 103 | #233 | — |
-| 38 | Wallpaper Engine | `io.wallpaperengine.weclient` | 98 | #185 | ran |
-| 39 | Google Keep - Notes and lists | `com.google.android.keep` | 97 | #272 | — |
+| 38 | Google Keep - Notes and lists | `com.google.android.keep` | 98 | #272 | — |
+| 39 | Wallpaper Engine | `io.wallpaperengine.weclient` | 98 | #185 | ran |
 | 40 | USB Audio Player PRO | `com.extreamsd.usbaudioplayerpro` | 96 | #491 | ran |
 | 41 | WorldBox - Sandbox God Sim | `com.mkarpenko.worldbox` | 96 | #479 | ran |
 | 42 | VSCodroid: Code Editor & IDE | `com.vscodroid` | 95 | #495 | ran |
@@ -69,33 +69,33 @@ it and moves down the list, and it starts nothing while an agent run is active.
 | 56 | Aloha Browser - Private VPN | `com.aloha.browser` | 78 | #1353 | ran |
 | 57 | Bike Indoor, Corrida, Pilates | `com.weflowoficial.weflowapp` | 77 | #315 | ran |
 | 58 | Uber: Rides, eats, hotels | `com.ubercab` | 75 | #346 | — |
-| 59 | JioSaavn - Music & Podcasts | `com.jio.media.jiobeats` | 74 | #608 | — |
-| 60 | PDLUP - Padel Matchmaker | `com.pdlup.app` | 74 | #545 | — |
-| 61 | addy.io | `host.stjin.anonaddy` | 73 | #323 | — |
-| 62 | Getcontact | `app.source.getcontact` | 72 | #634 | — |
-| 63 | Notewise - AI Notes, PDF, Docs | `com.yygg.note.app` | 72 | #538 | — |
-| 64 | Web Video Cast \| Browser to TV | `com.instantbits.cast.webvideo` | 72 | #314 | — |
+| 59 | addy.io | `host.stjin.anonaddy` | 74 | #323 | — |
+| 60 | JioSaavn - Music & Podcasts | `com.jio.media.jiobeats` | 74 | #608 | — |
+| 61 | PDLUP - Padel Matchmaker | `com.pdlup.app` | 74 | #545 | — |
+| 62 | Web Video Cast \| Browser to TV | `com.instantbits.cast.webvideo` | 73 | #314 | — |
+| 63 | Getcontact | `app.source.getcontact` | 72 | #634 | — |
+| 64 | Notewise - AI Notes, PDF, Docs | `com.yygg.note.app` | 72 | #538 | — |
 | 65 | Google Meet | `com.google.android.apps.tachyon` | 69 | #596 | — |
 | 66 | Stumble Guys | `com.kitkagames.fallbuddies` | 67 | #367 | — |
 | 67 | ELSA Speak: English Learning | `us.nobarriers.elsa` | 66 | #481 | — |
 | 68 | Kagi | `com.kagi.search` | 66 | #322 | — |
-| 69 | Gallery | `com.google.android.apps.photosgo` | 65 | #235 | — |
-| 70 | Google Earth | `com.google.earth` | 65 | #245 | — |
-| 71 | PREQUEL: Photo Editor, Filters | `com.prequel.app` | 65 | #599 | — |
-| 72 | Xiaomi Home | `com.xiaomi.smarthome` | 65 | #380 | — |
-| 73 | Enter the Gungeon DEMO | `com.devolverdigital.enterthegungeon` | 62 | #593 | — |
-| 74 | BALL x PIT | `com.devolverdigital.ballxpit` | 61 | #522 | — |
+| 69 | Xiaomi Home | `com.xiaomi.smarthome` | 66 | #380 | — |
+| 70 | Gallery | `com.google.android.apps.photosgo` | 65 | #235 | — |
+| 71 | Google Earth | `com.google.earth` | 65 | #245 | — |
+| 72 | PREQUEL: Photo Editor, Filters | `com.prequel.app` | 65 | #599 | — |
+| 73 | BALL x PIT | `com.devolverdigital.ballxpit` | 62 | #522 | — |
+| 74 | Enter the Gungeon DEMO | `com.devolverdigital.enterthegungeon` | 62 | #593 | — |
 | 75 | Coursera: Grow your career | `org.coursera.android` | 60 | #176 | — |
 | 76 | Zepto: Groceries in minutes | `com.zeptoconsumerapp` | 60 | #629 | — |
 | 77 | PW - India's Learning Platform | `xyz.penpencil.physicswala` | 59 | #433 | — |
-| 78 | Steam Chat | `com.valvesoftware.android.steam.friendsui` | 58 | #285 | — |
-| 79 | Steam Link | `com.valvesoftware.steamlink` | 58 | #284 | — |
+| 78 | Steam Link | `com.valvesoftware.steamlink` | 59 | #284 | — |
+| 79 | Steam Chat | `com.valvesoftware.android.steam.friendsui` | 58 | #285 | — |
 | 80 | eFootBase: DB & Community | `com.wildpluto.efbase` | 57 | #592 | — |
 | 81 | Vinted: Shop & sell pre-loved | `fr.vinted` | 57 | #426 | ran |
-| 82 | KMPlayer - All Video Player | `com.kmplayer` | 56 | #615 | — |
-| 83 | Mobolist: Phone Prices & Specs | `com.mobolist` | 56 | #586 | — |
-| 84 | Amazon Kindle: Reading App | `com.amazon.kindle` | 55 | #220 | — |
-| 85 | Bumble For Friends: Meet IRL | `com.bumblebff.app` | 55 | #210 | — |
+| 82 | Bumble For Friends: Meet IRL | `com.bumblebff.app` | 56 | #210 | — |
+| 83 | KMPlayer - All Video Player | `com.kmplayer` | 56 | #615 | — |
+| 84 | Mobolist: Phone Prices & Specs | `com.mobolist` | 56 | #586 | — |
+| 85 | Amazon Kindle: Reading App | `com.amazon.kindle` | 55 | #220 | — |
 | 86 | Quillbot: AI Writing Assistant | `com.quillbot.mobile` | 55 | #591 | — |
 | 87 | Google Tasks | `com.google.android.apps.tasks` | 54 | #243 | — |
 | 88 | The Catapult 2 : bone masters | `com.byv.TheCatapult2` | 54 | #142 | — |
@@ -114,7 +114,7 @@ it and moves down the list, and it starts nothing while an agent run is active.
 | 101 | Instant Mail - disposable mail | `com.temporary.email.pro` | 48 | #643 | — |
 | 102 | Migii JLPT: JLPT test N5-N1 | `com.eup.mytest` | 48 | #499 | — |
 | 103 | MiXplorer Silver File Manager | `com.mixplorer.silver` | 48 | #149 | — |
-| 104 | PikPak-Safe Cloud, Video Saver | `com.pikcloud.pikpak` | 47 | #624 | — |
+| 104 | PikPak-Safe Cloud, Video Saver | `com.pikcloud.pikpak` | 48 | #624 | — |
 | 105 | Qobuz: Music & Editorial | `com.qobuz.music` | 47 | #419 | — |
 | 106 | Calculator | `com.google.android.calculator` | 46 | #234 | — |
 | 107 | Google’s Find Hub | `com.google.android.apps.adm` | 46 | #251 | — |
@@ -168,11 +168,11 @@ it and moves down the list, and it starts nothing while an agent run is active.
 | 155 | Sniper 3D：Gun Shooting Games | `com.fungames.sniper3d` | 33 | #301 | — |
 | 156 | Vice 6 Companion | `com.vice6.companion` | 33 | #298 | — |
 | 157 | Yomu Yomu: Read&Learn Japanese | `org.sinamon.yomuyomu` | 33 | #510 | — |
-| 158 | LightElf | `com.canwin.lightelf` | 32 | #40 | — |
-| 159 | MuseScore: Music Chords & Tabs | `com.musescore.playerlite` | 32 | #489 | — |
-| 160 | Rdio Scanner | `solutions.saubeo.rdioScanner` | 32 | #122 | — |
-| 161 | Windy.app - Enhanced forecast | `co.windyapp.android` | 32 | #610 | — |
-| 162 | Zepp | `com.huami.watch.hmwatchmanager` | 32 | #458 | — |
+| 158 | Zepp | `com.huami.watch.hmwatchmanager` | 33 | #458 | — |
+| 159 | LightElf | `com.canwin.lightelf` | 32 | #40 | — |
+| 160 | MuseScore: Music Chords & Tabs | `com.musescore.playerlite` | 32 | #489 | — |
+| 161 | Rdio Scanner | `solutions.saubeo.rdioScanner` | 32 | #122 | — |
+| 162 | Windy.app - Enhanced forecast | `co.windyapp.android` | 32 | #610 | — |
 | 163 | Any.do - To do list & Calendar | `com.anydo` | 31 | #585 | — |
 | 164 | Arivihan:10th-12th Board, NEET | `arivihan.technologies.doubtbuzzter2` | 31 | #13 | — |
 | 165 | BuzzKill Notification Manager | `com.samruston.buzzkill` | 31 | #445 | — |
@@ -196,16 +196,16 @@ it and moves down the list, and it starts nothing while an agent run is active.
 | 183 | DailyArt - Daily Dose of Art | `com.moiseum.dailyart2` | 28 | #464 | — |
 | 184 | Google Go | `com.google.android.apps.searchlite` | 28 | #236 | — |
 | 185 | NetShort - Popular Dramas & TV | `com.netshort.abroad` | 28 | #590 | — |
-| 186 | PW Books NCERT Books Solutions | `ai.ncert.physicswala` | 28 | #632 | — |
-| 187 | Simply Guitar - Learn Guitar | `com.joytunes.simplyguitar` | 28 | #174 | ran |
-| 188 | Tarteel: AI Quran Memorization | `com.mmmoussa.iqra` | 28 | #644 | — |
-| 189 | Bingers: TV & Movie Tracker | `app.bingers` | 27 | #636 | — |
-| 190 | Expressive Island | `app.expressiveisland` | 27 | #1322 | — |
-| 191 | Fable: Track & Discuss Books | `co.fable.fable` | 27 | #203 | — |
-| 192 | FujiStyle - Film Recipes Frame | `com.fujistylelead.global` | 27 | #496 | — |
-| 193 | Google Chat | `com.google.android.apps.dynamite` | 27 | #239 | — |
-| 194 | Mondly: Learn 41 Languages | `com.atistudios.mondly.languages` | 27 | #374 | — |
-| 195 | Notability: AI & PDF Notes | `com.gingerlabs.notability` | 27 | #254 | — |
+| 186 | Notability: AI & PDF Notes | `com.gingerlabs.notability` | 28 | #254 | — |
+| 187 | PW Books NCERT Books Solutions | `ai.ncert.physicswala` | 28 | #632 | — |
+| 188 | Simply Guitar - Learn Guitar | `com.joytunes.simplyguitar` | 28 | #174 | ran |
+| 189 | Tarteel: AI Quran Memorization | `com.mmmoussa.iqra` | 28 | #644 | — |
+| 190 | Bingers: TV & Movie Tracker | `app.bingers` | 27 | #636 | — |
+| 191 | Expressive Island | `app.expressiveisland` | 27 | #1322 | — |
+| 192 | Fable: Track & Discuss Books | `co.fable.fable` | 27 | #203 | — |
+| 193 | FujiStyle - Film Recipes Frame | `com.fujistylelead.global` | 27 | #496 | — |
+| 194 | Google Chat | `com.google.android.apps.dynamite` | 27 | #239 | — |
+| 195 | Mondly: Learn 41 Languages | `com.atistudios.mondly.languages` | 27 | #374 | — |
 | 196 | Pano Scrobbler for LastFM | `com.arn.scrobble` | 27 | #579 | — |
 | 197 | Rosetta Stone Classic (2024) | `air.com.rosettastone.mobile.CoursePlayer` | 27 | #92 | — |
 | 198 | V380 Pro | `com.macrovideo.v380pro` | 27 | #488 | — |
@@ -286,17 +286,17 @@ it and moves down the list, and it starts nothing while an agent run is active.
 | 273 | SHEIN-Shopping Online | `com.zzkko` | 17 | #392 | — |
 | 274 | Shopee: Black Friday 2026 | `com.shopee.br` | 17 | #468 | — |
 | 275 | 红果短剧 - 好内容多品类随心看 | `com.phoenix.read.oversea.gp` | 17 | #99 | — |
-| 276 | Daily Mail: Breaking News | `com.dailymail.online` | 16 | #561 | — |
-| 277 | Justin Guitar Lessons & Songs | `net.musopia.fourchordsjustin` | 16 | #461 | — |
-| 278 | Skritter: Write Chinese | `com.inkren.skritter.chinese` | 16 | #328 | — |
-| 279 | Speak: Language Learning | `com.selabs.speak` | 16 | #78 | — |
-| 280 | 3B Meteo - Weather Forecasts | `com.Meteosolutions.Meteo3b` | 15 | #403 | — |
-| 281 | 5G Only Network Mode | `com.hunteralex.fivegonly` | 15 | #358 | — |
-| 282 | Action Notch: Touch The Notch | `com.androxus.touchthenotch` | 15 | #69 | — |
-| 283 | AlfredCamera Home Security app | `com.ivuu` | 15 | #441 | — |
-| 284 | AppKiller: close apps | `com.redsoft.appkiller` | 15 | #394 | — |
-| 285 | Atoms - from Atomic Habits | `app.getatoms.android` | 15 | #198 | — |
-| 286 | Cross Stitch: Color by Number | `com.inapp.cross.stitch` | 15 | #621 | — |
+| 276 | Cross Stitch: Color by Number | `com.inapp.cross.stitch` | 16 | #621 | — |
+| 277 | Daily Mail: Breaking News | `com.dailymail.online` | 16 | #561 | — |
+| 278 | Justin Guitar Lessons & Songs | `net.musopia.fourchordsjustin` | 16 | #461 | — |
+| 279 | Skritter: Write Chinese | `com.inkren.skritter.chinese` | 16 | #328 | — |
+| 280 | Speak: Language Learning | `com.selabs.speak` | 16 | #78 | — |
+| 281 | 3B Meteo - Weather Forecasts | `com.Meteosolutions.Meteo3b` | 15 | #403 | — |
+| 282 | 5G Only Network Mode | `com.hunteralex.fivegonly` | 15 | #358 | — |
+| 283 | Action Notch: Touch The Notch | `com.androxus.touchthenotch` | 15 | #69 | — |
+| 284 | AlfredCamera Home Security app | `com.ivuu` | 15 | #441 | — |
+| 285 | AppKiller: close apps | `com.redsoft.appkiller` | 15 | #394 | — |
+| 286 | Atoms - from Atomic Habits | `app.getatoms.android` | 15 | #198 | — |
 | 287 | Digital Wellbeing | `com.samsung.android.wellbeing` | 15 | #65 | — |
 | 288 | DuoCards - Vocabulary Builder | `com.duocards.app` | 15 | #407 | — |
 | 289 | Farm Heroes Saga | `com.king.farmheroessaga` | 15 | #417 | — |
@@ -421,48 +421,48 @@ it and moves down the list, and it starts nothing while an agent run is active.
 | 408 | Tomb Raider Reloaded | `com.squareenix.oko` | 10 | #1332 | — |
 | 409 | Trailforks | `com.pinkbike.trailforks` | 10 | #534 | — |
 | 410 | Widgetable: Besties & Couples | `com.widgetable.theme.android` | 10 | #668 | ran |
-| 411 | Yoga \| Down Dog | `com.downdogapp` | 10 | #618 | — |
-| 412 | 2048 | `com.tpcstld.twozerogame` | 9 | #405 | — |
-| 413 | Al Quran Indonesia | `com.andi.alquran.id` | 9 | #477 | — |
-| 414 | AlifBee - Learn Arabic Easily | `tr.com.arabeeworld.arabee` | 9 | #193 | — |
-| 415 | Audio Remote | `com.samsung.samsungband` | 9 | #60 | — |
-| 416 | Capybara Go! | `com.habby.capybara` | 9 | #548 | — |
-| 417 | Careem: Taxi, Food & Delivery | `com.careem.acma` | 9 | #177 | — |
-| 418 | DailyBean: Simplest Journal | `com.bluesignum.bluediary` | 9 | #169 | — |
-| 419 | Decibel X - Pro Sound Meter | `com.skypaw.decibel` | 9 | #550 | — |
-| 420 | Dividend Tracker: Stock Market | `com.divtracker.stockapp` | 9 | #442 | — |
-| 421 | Gumtree – Buy & Sell | `com.gumtree.android` | 9 | #216 | — |
-| 422 | HappyScribe: AI Notetaker | `com.happyscribe.mobile` | 9 | #319 | — |
-| 423 | Jibreel: Learn Islam App | `com.jibreel.jibreel` | 9 | #263 | — |
-| 424 | Jolt : Phone App | `com.icubeaccess.phoneapp` | 9 | #642 | — |
-| 425 | Learn Urdu - Beginners | `com.breboucas.urduparaviajar` | 9 | #91 | — |
-| 426 | Meb : หนังสือดี นิยายดัง | `com.askmedia.meb` | 9 | #326 | — |
-| 427 | Medito: Meditation & Sleep | `meditofoundation.medito` | 9 | #281 | — |
-| 428 | Musicboard: Letterbox of Music | `com.musicboard` | 9 | #549 | — |
-| 429 | MusWall: Music Album Wallpaper | `com.automan.albumwallpaper` | 9 | #1328 | — |
-| 430 | MyDramaList - Asian Drama DB | `com.mydramalist.app` | 9 | #334 | — |
-| 431 | Navionics® Boating | `it.navionics.singleAppMarineLakesHD` | 9 | #344 | — |
-| 432 | NetWall - No VPN/ROOT Firewall | `com.ysy.app.firewall` | 9 | #94 | ran |
-| 433 | Nike Training Club | `com.nike.ntc` | 9 | #166 | — |
-| 434 | PENUP – Drawing-sharing SNS | `com.sec.penup` | 9 | #227 | — |
-| 435 | PlayStation Messages - Check your online friends | `com.playstation.mobilemessenger` | 9 | #70 | — |
-| 436 | Pocket: Save. Read. Grow. | `com.ideashower.readitlater.pro` | 9 | #73 | — |
-| 437 | QuickLyric - Instant Lyrics | `com.geecko.QuickLyric` | 9 | #63 | — |
-| 438 | Rabit: Habit Tracker & Planner | `com.blu.rabito` | 9 | #145 | — |
-| 439 | RenderZ: FC Mobile Database | `com.fifarenderz.fifarenderzapp` | 9 | #305 | — |
-| 440 | Samsung Level | `com.sec.samsungsoundphone` | 9 | #61 | — |
-| 441 | Samsung Shop: Black Friday | `com.samsung.ecomm.global.gbr` | 9 | #231 | — |
-| 442 | Samsung Tips | `com.samsung.android.app.tips` | 9 | #59 | — |
-| 443 | Satori Reader | `com.braksoftware.SatoriReader` | 9 | #531 | — |
-| 444 | Score! Hero | `com.firsttouchgames.story` | 9 | #665 | ran |
-| 445 | Speech Recognition & Synthesis | `com.google.android.tts` | 9 | #121 | — |
-| 446 | StepUp Pedometer Step Counter | `com.thestepupapp.stepup` | 9 | #533 | — |
-| 447 | Tile Club - Match Puzzle Games | `com.gamovation.tileclub` | 9 | #103 | — |
-| 448 | Unfold: Story & Reels Maker | `com.moonlab.unfold` | 9 | #124 | — |
-| 449 | uTalk - Learn 150+ Languages | `com.eurotalk.uTalk` | 9 | #77 | — |
-| 450 | Veicolo | `it.talimac.veicolo` | 9 | #1314 | ran |
-| 451 | Voidpet Garden: Mental Health | `com.voidpet` | 9 | #90 | — |
-| 452 | Wikiloc - Trails of the World | `com.wikiloc.wikilocandroid` | 9 | #376 | — |
+| 411 | Wikiloc - Trails of the World | `com.wikiloc.wikilocandroid` | 10 | #376 | — |
+| 412 | Yoga \| Down Dog | `com.downdogapp` | 10 | #618 | — |
+| 413 | 2048 | `com.tpcstld.twozerogame` | 9 | #405 | — |
+| 414 | Al Quran Indonesia | `com.andi.alquran.id` | 9 | #477 | — |
+| 415 | AlifBee - Learn Arabic Easily | `tr.com.arabeeworld.arabee` | 9 | #193 | — |
+| 416 | Audio Remote | `com.samsung.samsungband` | 9 | #60 | — |
+| 417 | Capybara Go! | `com.habby.capybara` | 9 | #548 | — |
+| 418 | Careem: Taxi, Food & Delivery | `com.careem.acma` | 9 | #177 | — |
+| 419 | DailyBean: Simplest Journal | `com.bluesignum.bluediary` | 9 | #169 | — |
+| 420 | Decibel X - Pro Sound Meter | `com.skypaw.decibel` | 9 | #550 | — |
+| 421 | Dividend Tracker: Stock Market | `com.divtracker.stockapp` | 9 | #442 | — |
+| 422 | Gumtree – Buy & Sell | `com.gumtree.android` | 9 | #216 | — |
+| 423 | HappyScribe: AI Notetaker | `com.happyscribe.mobile` | 9 | #319 | — |
+| 424 | Jibreel: Learn Islam App | `com.jibreel.jibreel` | 9 | #263 | — |
+| 425 | Jolt : Phone App | `com.icubeaccess.phoneapp` | 9 | #642 | — |
+| 426 | Learn Urdu - Beginners | `com.breboucas.urduparaviajar` | 9 | #91 | — |
+| 427 | Meb : หนังสือดี นิยายดัง | `com.askmedia.meb` | 9 | #326 | — |
+| 428 | Medito: Meditation & Sleep | `meditofoundation.medito` | 9 | #281 | — |
+| 429 | Musicboard: Letterbox of Music | `com.musicboard` | 9 | #549 | — |
+| 430 | MusWall: Music Album Wallpaper | `com.automan.albumwallpaper` | 9 | #1328 | — |
+| 431 | MyDramaList - Asian Drama DB | `com.mydramalist.app` | 9 | #334 | — |
+| 432 | Navionics® Boating | `it.navionics.singleAppMarineLakesHD` | 9 | #344 | — |
+| 433 | NetWall - No VPN/ROOT Firewall | `com.ysy.app.firewall` | 9 | #94 | ran |
+| 434 | Nike Training Club | `com.nike.ntc` | 9 | #166 | — |
+| 435 | PENUP – Drawing-sharing SNS | `com.sec.penup` | 9 | #227 | — |
+| 436 | PlayStation Messages - Check your online friends | `com.playstation.mobilemessenger` | 9 | #70 | — |
+| 437 | Pocket: Save. Read. Grow. | `com.ideashower.readitlater.pro` | 9 | #73 | — |
+| 438 | QuickLyric - Instant Lyrics | `com.geecko.QuickLyric` | 9 | #63 | — |
+| 439 | Rabit: Habit Tracker & Planner | `com.blu.rabito` | 9 | #145 | — |
+| 440 | RenderZ: FC Mobile Database | `com.fifarenderz.fifarenderzapp` | 9 | #305 | — |
+| 441 | Samsung Level | `com.sec.samsungsoundphone` | 9 | #61 | — |
+| 442 | Samsung Shop: Black Friday | `com.samsung.ecomm.global.gbr` | 9 | #231 | — |
+| 443 | Samsung Tips | `com.samsung.android.app.tips` | 9 | #59 | — |
+| 444 | Satori Reader | `com.braksoftware.SatoriReader` | 9 | #531 | — |
+| 445 | Score! Hero | `com.firsttouchgames.story` | 9 | #665 | ran |
+| 446 | Speech Recognition & Synthesis | `com.google.android.tts` | 9 | #121 | — |
+| 447 | StepUp Pedometer Step Counter | `com.thestepupapp.stepup` | 9 | #533 | — |
+| 448 | Tile Club - Match Puzzle Games | `com.gamovation.tileclub` | 9 | #103 | — |
+| 449 | Unfold: Story & Reels Maker | `com.moonlab.unfold` | 9 | #124 | — |
+| 450 | uTalk - Learn 150+ Languages | `com.eurotalk.uTalk` | 9 | #77 | — |
+| 451 | Veicolo | `it.talimac.veicolo` | 9 | #1314 | ran |
+| 452 | Voidpet Garden: Mental Health | `com.voidpet` | 9 | #90 | — |
 | 453 | Al Quran (Tafsir & by Word) | `com.greentech.quran` | 8 | #278 | — |
 | 454 | Bobble AI Keyboard Memes, Gifs | `com.touchtalent.bobbleapp` | 8 | #484 | — |
 | 455 | BritBox: Home of British TV | `com.britbox.us` | 8 | #85 | — |
@@ -484,35 +484,35 @@ it and moves down the list, and it starts nothing while an agent run is active.
 | 471 | PlayStation Family | `com.playstation.ohana.android` | 8 | #181 | — |
 | 472 | Quran for Android - Quran.com | `com.quran.labs.androidquran` | 8 | #219 | — |
 | 473 | Randonautica | `com.randonautica.app` | 8 | #296 | — |
-| 474 | Tiny Decisions | `com.nixwang.tinydecisions` | 8 | #93 | — |
-| 475 | 멜론(Melon) | `com.iloen.melon` | 8 | #552 | — |
-| 476 | AccuRadio | `com.slipstream.accuradio` | 7 | #86 | — |
-| 477 | Alta Daily: Digital AI Closet | `com.alta` | 7 | #218 | — |
-| 478 | Blackbook: SSC English Vocab+ | `in.qmaths.blackbook` | 7 | #329 | — |
-| 479 | DataBody: Weight Tracker | `com.dencreak.weightwar` | 7 | #82 | — |
-| 480 | Deepstash: Smarter Every Day! | `com.deepstash` | 7 | #1363 | — |
-| 481 | DraStic | `com.dsemu.drastic` | 7 | #74 | — |
-| 482 | Gauth: AI Study Companion | `com.education.android.h.intelligence` | 7 | #375 | — |
-| 483 | Gold Digger FRVR | `com.frvr.golddigger` | 7 | #1370 | — |
-| 484 | GoodShort - Short Dramas Hub | `com.newreading.goodreels` | 7 | #1326 | — |
-| 485 | JKUpdates Jobs, JK News, Mocks | `in.jkupdates.JKUpdates` | 7 | #651 | ran |
-| 486 | Just Eat: Food and Shops | `com.justeat.app.uk` | 7 | #264 | — |
-| 487 | KFC UKI – Order and Delivery | `com.yum.colonelsclub` | 7 | #639 | — |
-| 488 | Krakio: Daily Trivia Dive | `com.krillion.app` | 7 | #424 | — |
-| 489 | Lean: AI Macro Tracker | `ai.calorie.tracker` | 7 | #265 | — |
-| 490 | Lojong: Meditation & Sleep | `br.com.lojong` | 7 | #357 | — |
-| 491 | ManaBox MTG | `skilldevs.com.manabox` | 7 | #609 | — |
-| 492 | Masterstrap | `com.masterstrap.app` | 7 | #666 | ran |
-| 493 | MYTVOnline+ IPTV Player | `m.formuler.mol.plus` | 7 | #494 | — |
-| 494 | Nuki Smart Lock | `io.nuki` | 7 | #217 | — |
-| 495 | OLED Control: LG TV Remote | `com.tully.ohledcontrol` | 7 | #81 | — |
-| 496 | Pillars: Prayer Times & Qibla | `com.pillars.pillars` | 7 | #421 | — |
-| 497 | Postman Mini- API Testing Tool | `com.ace.minipostman` | 7 | #148 | — |
-| 498 | Samsung Kids | `com.sec.android.app.kidshome` | 7 | #49 | — |
-| 499 | Save, earn, thrive with TOTUM | `com.totum.student` | 7 | #38 | — |
-| 500 | SET: Card Game & Brain Puzzle | `com.zigdonliad.Sets` | 7 | #132 | — |
-| 501 | Silq - Learn Languages Now | `com.ios.dari.app` | 7 | #157 | — |
-| 502 | Skool | `com.skool.skoolcommunities` | 7 | #88 | — |
+| 474 | Skool | `com.skool.skoolcommunities` | 8 | #88 | — |
+| 475 | Tiny Decisions | `com.nixwang.tinydecisions` | 8 | #93 | — |
+| 476 | 멜론(Melon) | `com.iloen.melon` | 8 | #552 | — |
+| 477 | AccuRadio | `com.slipstream.accuradio` | 7 | #86 | — |
+| 478 | Alta Daily: Digital AI Closet | `com.alta` | 7 | #218 | — |
+| 479 | Blackbook: SSC English Vocab+ | `in.qmaths.blackbook` | 7 | #329 | — |
+| 480 | DataBody: Weight Tracker | `com.dencreak.weightwar` | 7 | #82 | — |
+| 481 | Deepstash: Smarter Every Day! | `com.deepstash` | 7 | #1363 | — |
+| 482 | DraStic | `com.dsemu.drastic` | 7 | #74 | — |
+| 483 | Gauth: AI Study Companion | `com.education.android.h.intelligence` | 7 | #375 | — |
+| 484 | Gold Digger FRVR | `com.frvr.golddigger` | 7 | #1370 | — |
+| 485 | GoodShort - Short Dramas Hub | `com.newreading.goodreels` | 7 | #1326 | — |
+| 486 | JKUpdates Jobs, JK News, Mocks | `in.jkupdates.JKUpdates` | 7 | #651 | ran |
+| 487 | Just Eat: Food and Shops | `com.justeat.app.uk` | 7 | #264 | — |
+| 488 | KFC UKI – Order and Delivery | `com.yum.colonelsclub` | 7 | #639 | — |
+| 489 | Krakio: Daily Trivia Dive | `com.krillion.app` | 7 | #424 | — |
+| 490 | Lean: AI Macro Tracker | `ai.calorie.tracker` | 7 | #265 | — |
+| 491 | Lojong: Meditation & Sleep | `br.com.lojong` | 7 | #357 | — |
+| 492 | ManaBox MTG | `skilldevs.com.manabox` | 7 | #609 | — |
+| 493 | Masterstrap | `com.masterstrap.app` | 7 | #666 | ran |
+| 494 | MYTVOnline+ IPTV Player | `m.formuler.mol.plus` | 7 | #494 | — |
+| 495 | Nuki Smart Lock | `io.nuki` | 7 | #217 | — |
+| 496 | OLED Control: LG TV Remote | `com.tully.ohledcontrol` | 7 | #81 | — |
+| 497 | Pillars: Prayer Times & Qibla | `com.pillars.pillars` | 7 | #421 | — |
+| 498 | Postman Mini- API Testing Tool | `com.ace.minipostman` | 7 | #148 | — |
+| 499 | Samsung Kids | `com.sec.android.app.kidshome` | 7 | #49 | — |
+| 500 | Save, earn, thrive with TOTUM | `com.totum.student` | 7 | #38 | — |
+| 501 | SET: Card Game & Brain Puzzle | `com.zigdonliad.Sets` | 7 | #132 | — |
+| 502 | Silq - Learn Languages Now | `com.ios.dari.app` | 7 | #157 | — |
 | 503 | Spoke Route Planner | `com.underwood.route_optimiser` | 7 | #584 | — |
 | 504 | Subway - UK & I | `com.subway.mobile.emea.tuki` | 7 | #638 | — |
 | 505 | Whatnot: Shop, Sell, Connect | `com.whatnot_mobile` | 7 | #79 | — |
