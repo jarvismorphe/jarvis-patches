@@ -2,7 +2,8 @@
 """Helpers for the AI patch workflow.
 
 Subcommands:
-  gate             Decide whether this run may start: synced community requests need approval.
+  gate             Decide whether this run may start: synced community requests need approval,
+                   and a package the site already patches is closed instead of run.
   prepare          Parse the triggering issue, provide the APK URL and paths, and write the task file.
   validate         Reject changes outside the allowed patch source tree.
   verify           Optionally apply the built patch bundle to the APK with Morphe CLI.
@@ -53,6 +54,8 @@ DOWNLOAD_SOURCES = (
     "APKCombo",
 )
 FEED_LABEL = "request-feed"
+# The site's catalogue of patched apps, keyed by package. A package on it needs no run.
+CATALOG_URL = "https://morphe-patches.software/data/apps.json"
 # The gate adds this label as soon as a run is approved, so the queue never starts a second
 # run for the same app. See .github/workflows/ai-patch-queue.yml.
 RUN_LABEL = "ai-patch-ran"
@@ -219,6 +222,80 @@ def feed_request_fields(issue: dict) -> tuple[str, str]:
             )
         app_name = app_name.strip()
     return app_name, package
+
+
+def site_catalogue() -> dict[str, dict]:
+    """The packages morphe-patches.software already patches, keyed by package."""
+    request = urllib.request.Request(
+        CATALOG_URL,
+        headers={
+            "User-Agent": "MorphePatchesAIPatch/1.0 "
+            "(+https://github.com/jarvismorphe/jarvis-patches)"
+        },
+    )
+    with urllib.request.urlopen(request, timeout=30) as response:
+        data = json.load(response)
+    if isinstance(data, dict):
+        return {
+            str(package): entry if isinstance(entry, dict) else {}
+            for package, entry in data.items()
+        }
+    if isinstance(data, list):
+        return {
+            str(entry["pkg"]): entry
+            for entry in data
+            if isinstance(entry, dict) and entry.get("pkg")
+        }
+    return {}
+
+
+def issue_package(issue: dict) -> str:
+    """The package an issue asks for, from its form or its synced summary."""
+    package = get_field(parse_form(issue.get("body") or ""), "package_name")
+    if package:
+        return package
+    _, feed_package = feed_request_fields(issue)
+    return feed_package
+
+
+def close_already_patched(issue: dict, package: str, info: dict) -> None:
+    """Close a new request for a package the site already patches."""
+    number = int(issue["number"])
+    labels = {label.get("name", "") for label in issue.get("labels") or []}
+    app_name = str(info.get("n") or info.get("name") or "").strip()
+    if not app_name:
+        app_name = (issue.get("title") or "").strip()
+    titles = [
+        str(title).strip() for title in info.get("p") or [] if str(title).strip()
+    ]
+    what = f"{len(titles)} patches" if len(titles) > 1 else "a patch"
+    details = ""
+    if titles:
+        details = "\n\nPatches include:\n" + "\n".join(
+            f"- {title}" for title in titles[:8]
+        )
+    page = "https://morphe-patches.software/?app=" + urllib.parse.quote(
+        package, safe=""
+    ) + "#apps"
+    body = (
+        f"Closing automatically: morphe-patches.software already publishes {what} for "
+        f"**{app_name}** (`{package}`).{details}\n\n"
+        f"See the app: {page}\n\n"
+        "This repository tracks one request per app, so a package the site already patches "
+        "does not need a second issue. Reopen the issue if none of the existing patches "
+        "does what you asked for."
+    )
+    if FEED_LABEL in labels:
+        # Add this before closing so the hourly sync never reopens the mirrored request.
+        ensure_label(
+            "request-retired",
+            "6E7781",
+            "Closed on purpose: the sync will not mirror this request again",
+        )
+        gh("issue", "edit", str(number), "--add-label", "request-retired", check=False)
+    gh("issue", "comment", str(number), "--body-file", "-", input_text=body)
+    gh("issue", "close", str(number), "--reason", "completed")
+    log(f"Closed issue #{number}: {package} already has patches on morphe-patches.software")
 
 
 def fetch_comment_objects(issue_number: int) -> list[dict]:
@@ -647,6 +724,11 @@ def offpeak_module():
 def cmd_gate() -> None:
     """Skip the whole run for a community request until a maintainer approves it.
 
+    A newly opened issue for a package the site already patches is closed instead of run:
+    the catalogue is the site's list of patched apps, so a second issue cannot add anything,
+    even when it asks for a different patch. The check covers `issues: opened` only, so a
+    `worked` reply on an existing run still reaches its handler.
+
     A queued community request is also held while DeepSeek bills peak rates, before it is
     labelled: the request stays approved and unlabelled, so the queue starts it in the next
     off-peak window. A hand-created issue or a manual dispatch runs straight away, because
@@ -654,6 +736,20 @@ def cmd_gate() -> None:
     """
     event, issue, event_name = issue_from_event()
     labels = {label.get("name", "") for label in issue.get("labels") or []}
+
+    if event_name == "issues" and event.get("action") == "opened":
+        package = issue_package(issue)
+        if package:
+            try:
+                catalogue = site_catalogue()
+            except Exception as error:  # noqa: BLE001 - never block a request on the site
+                log(f"::warning::Could not read {CATALOG_URL}; running normally: {error}")
+                catalogue = {}
+            entry = catalogue.get(package)
+            if entry is not None:
+                close_already_patched(issue, package, entry)
+                write_output("run", "false")
+                return
 
     if FEED_LABEL not in labels:
         write_output("run", "true")
@@ -1305,6 +1401,29 @@ def verify_summary() -> str:
     return f"⚠️ {detail}"
 
 
+def patched_apk_section() -> str:
+    """Markdown link to this run's patched-APK artifact, or "" when there is none."""
+    if not RUN_ID:
+        return ""
+    try:
+        data = gh_json(f"repos/{REPO}/actions/runs/{RUN_ID}/artifacts?per_page=100")
+    except Exception as error:  # noqa: BLE001 - the comment can go out without the link
+        log(f"::warning::Could not list this run's artifacts: {error}")
+        return ""
+
+    for artifact in data.get("artifacts") or []:
+        name = artifact.get("name") or ""
+        if name.endswith("-patched.apk") and not artifact.get("expired"):
+            url = f"{SERVER}/{REPO}/actions/runs/{RUN_ID}/artifacts/{artifact['id']}"
+            return (
+                "### Patched APK\n\n"
+                f"This run's already-patched APK is attached to the run: [`{name}`]({url}). "
+                "Install it to test the patch without rebuilding anything. "
+                "The artifact expires after 7 days.\n"
+            )
+    return ""
+
+
 def cmd_comment_success() -> None:
     meta = load_meta()
     number = int(meta["issue_number"])
@@ -1354,6 +1473,7 @@ def cmd_comment_success() -> None:
 """
 
     body += f"""
+{patched_apk_section()}
 ### How to test
 
 1. Download the newest `dev` pre-release `.mpp` from the [Releases page]({SERVER}/{REPO}/releases).

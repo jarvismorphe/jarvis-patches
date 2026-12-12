@@ -13,8 +13,10 @@ name: Sync community requests
 # run, so a first sync creates the whole backlog.
 #
 # The board reports `exists` once a patch for that app exists; the sync closes the matching
-# issue with a comment instead of leaving it open for someone to approve. Issues the agent
-# has locked mid-run are left alone until the run finishes.
+# issue with a comment instead of leaving it open for someone to approve. The site's patch
+# catalogue is checked the same way: a package it already patches is closed, or never opened,
+# even when the request asked for a different patch. Issues the agent has locked mid-run are
+# left alone until the run finishes.
 #
 # The sync also rewrites requests-ranking.md, the open requests highest votes first, and
 # commits it. .github/workflows/ai-patch-queue.yml reads that ranking and starts the AI
@@ -34,7 +36,7 @@ on:
         type: boolean
         default: false
       close_exists:
-        description: "Close tracked issues the board already lists as having a patch"
+        description: "Close tracked issues the board or the site's catalogue already settles"
         type: boolean
         default: true
 
